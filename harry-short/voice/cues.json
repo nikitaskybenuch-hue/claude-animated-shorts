@@ -1,0 +1,794 @@
+[
+ {
+  "i": 0,
+  "text": "Twelve publishers rejected Harry Potter. The thirteenth said yes because of an eight-year-old girl.",
+  "start": 0.0,
+  "end": 6.016,
+  "words": [
+   {
+    "w": "Twelve",
+    "t": 0.0
+   },
+   {
+    "w": "publishers",
+    "t": 0.422
+   },
+   {
+    "w": "rejected",
+    "t": 1.055
+   },
+   {
+    "w": "Harry",
+    "t": 1.583
+   },
+   {
+    "w": "Potter.",
+    "t": 1.953
+   },
+   {
+    "w": "The",
+    "t": 2.428
+   },
+   {
+    "w": "thirteenth",
+    "t": 2.691
+   },
+   {
+    "w": "said",
+    "t": 3.325
+   },
+   {
+    "w": "yes",
+    "t": 3.641
+   },
+   {
+    "w": "because",
+    "t": 3.905
+   },
+   {
+    "w": "of",
+    "t": 4.38
+   },
+   {
+    "w": "an",
+    "t": 4.591
+   },
+   {
+    "w": "eight-year-old",
+    "t": 4.802
+   },
+   {
+    "w": "girl.",
+    "t": 5.647
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "text": "It's 1996, and a broke single mom is writing in an Edinburgh cafe while her baby naps beside her.",
+  "start": 6.366,
+  "end": 13.854,
+  "words": [
+   {
+    "w": "It's",
+    "t": 6.366
+   },
+   {
+    "w": "1996,",
+    "t": 6.75
+   },
+   {
+    "w": "and",
+    "t": 7.198
+   },
+   {
+    "w": "a",
+    "t": 7.518
+   },
+   {
+    "w": "broke",
+    "t": 7.71
+   },
+   {
+    "w": "single",
+    "t": 8.158
+   },
+   {
+    "w": "mom",
+    "t": 8.67
+   },
+   {
+    "w": "is",
+    "t": 8.99
+   },
+   {
+    "w": "writing",
+    "t": 9.246
+   },
+   {
+    "w": "in",
+    "t": 9.822
+   },
+   {
+    "w": "an",
+    "t": 10.078
+   },
+   {
+    "w": "Edinburgh",
+    "t": 10.334
+   },
+   {
+    "w": "cafe",
+    "t": 11.038
+   },
+   {
+    "w": "while",
+    "t": 11.422
+   },
+   {
+    "w": "her",
+    "t": 11.87
+   },
+   {
+    "w": "baby",
+    "t": 12.19
+   },
+   {
+    "w": "naps",
+    "t": 12.574
+   },
+   {
+    "w": "beside",
+    "t": 12.958
+   },
+   {
+    "w": "her.",
+    "t": 13.47
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "text": "She finishes the book about a boy wizard and mails it out. Twelve times, the answer is no.",
+  "start": 14.134,
+  "end": 19.574,
+  "words": [
+   {
+    "w": "She",
+    "t": 14.134
+   },
+   {
+    "w": "finishes",
+    "t": 14.384
+   },
+   {
+    "w": "the",
+    "t": 14.883
+   },
+   {
+    "w": "book",
+    "t": 15.132
+   },
+   {
+    "w": "about",
+    "t": 15.432
+   },
+   {
+    "w": "a",
+    "t": 15.781
+   },
+   {
+    "w": "boy",
+    "t": 15.931
+   },
+   {
+    "w": "wizard",
+    "t": 16.18
+   },
+   {
+    "w": "and",
+    "t": 16.58
+   },
+   {
+    "w": "mails",
+    "t": 16.829
+   },
+   {
+    "w": "it",
+    "t": 17.178
+   },
+   {
+    "w": "out.",
+    "t": 17.378
+   },
+   {
+    "w": "Twelve",
+    "t": 17.677
+   },
+   {
+    "w": "times,",
+    "t": 18.077
+   },
+   {
+    "w": "the",
+    "t": 18.476
+   },
+   {
+    "w": "answer",
+    "t": 18.726
+   },
+   {
+    "w": "is",
+    "t": 19.125
+   },
+   {
+    "w": "no.",
+    "t": 19.324
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "text": "Then it lands on the desk of the boss at Bloomsbury, who hands the first chapter to his eight-year-old daughter, Alice.",
+  "start": 19.854,
+  "end": 26.702,
+  "words": [
+   {
+    "w": "Then",
+    "t": 19.854
+   },
+   {
+    "w": "it",
+    "t": 20.145
+   },
+   {
+    "w": "lands",
+    "t": 20.34
+   },
+   {
+    "w": "on",
+    "t": 20.68
+   },
+   {
+    "w": "the",
+    "t": 20.874
+   },
+   {
+    "w": "desk",
+    "t": 21.117
+   },
+   {
+    "w": "of",
+    "t": 21.408
+   },
+   {
+    "w": "the",
+    "t": 21.602
+   },
+   {
+    "w": "boss",
+    "t": 21.845
+   },
+   {
+    "w": "at",
+    "t": 22.137
+   },
+   {
+    "w": "Bloomsbury,",
+    "t": 22.331
+   },
+   {
+    "w": "who",
+    "t": 22.962
+   },
+   {
+    "w": "hands",
+    "t": 23.205
+   },
+   {
+    "w": "the",
+    "t": 23.545
+   },
+   {
+    "w": "first",
+    "t": 23.788
+   },
+   {
+    "w": "chapter",
+    "t": 24.128
+   },
+   {
+    "w": "to",
+    "t": 24.565
+   },
+   {
+    "w": "his",
+    "t": 24.759
+   },
+   {
+    "w": "eight-year-old",
+    "t": 25.002
+   },
+   {
+    "w": "daughter,",
+    "t": 25.779
+   },
+   {
+    "w": "Alice.",
+    "t": 26.313
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "text": "An hour later, she storms back out and demands the rest.",
+  "start": 26.982,
+  "end": 30.374,
+  "words": [
+   {
+    "w": "An",
+    "t": 26.982
+   },
+   {
+    "w": "hour",
+    "t": 27.182
+   },
+   {
+    "w": "later,",
+    "t": 27.481
+   },
+   {
+    "w": "she",
+    "t": 27.88
+   },
+   {
+    "w": "storms",
+    "t": 28.129
+   },
+   {
+    "w": "back",
+    "t": 28.528
+   },
+   {
+    "w": "out",
+    "t": 28.828
+   },
+   {
+    "w": "and",
+    "t": 29.077
+   },
+   {
+    "w": "demands",
+    "t": 29.326
+   },
+   {
+    "w": "the",
+    "t": 29.775
+   },
+   {
+    "w": "rest.",
+    "t": 30.025
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "text": "So the publisher says yes, but he doesn't believe it. They print just five hundred copies.",
+  "start": 30.654,
+  "end": 35.795,
+  "words": [
+   {
+    "w": "So",
+    "t": 30.654
+   },
+   {
+    "w": "the",
+    "t": 30.846
+   },
+   {
+    "w": "publisher",
+    "t": 31.086
+   },
+   {
+    "w": "says",
+    "t": 31.615
+   },
+   {
+    "w": "yes,",
+    "t": 31.903
+   },
+   {
+    "w": "but",
+    "t": 32.192
+   },
+   {
+    "w": "he",
+    "t": 32.432
+   },
+   {
+    "w": "doesn't",
+    "t": 32.624
+   },
+   {
+    "w": "believe",
+    "t": 33.056
+   },
+   {
+    "w": "it.",
+    "t": 33.489
+   },
+   {
+    "w": "They",
+    "t": 33.729
+   },
+   {
+    "w": "print",
+    "t": 34.017
+   },
+   {
+    "w": "just",
+    "t": 34.354
+   },
+   {
+    "w": "five",
+    "t": 34.642
+   },
+   {
+    "w": "hundred",
+    "t": 34.93
+   },
+   {
+    "w": "copies.",
+    "t": 35.363
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "text": "And he tells her to use initials, because boys might not read a book by a woman.",
+  "start": 36.075,
+  "end": 40.854,
+  "words": [
+   {
+    "w": "And",
+    "t": 36.075
+   },
+   {
+    "w": "he",
+    "t": 36.319
+   },
+   {
+    "w": "tells",
+    "t": 36.514
+   },
+   {
+    "w": "her",
+    "t": 36.856
+   },
+   {
+    "w": "to",
+    "t": 37.099
+   },
+   {
+    "w": "use",
+    "t": 37.294
+   },
+   {
+    "w": "initials,",
+    "t": 37.538
+   },
+   {
+    "w": "because",
+    "t": 38.075
+   },
+   {
+    "w": "boys",
+    "t": 38.513
+   },
+   {
+    "w": "might",
+    "t": 38.806
+   },
+   {
+    "w": "not",
+    "t": 39.147
+   },
+   {
+    "w": "read",
+    "t": 39.391
+   },
+   {
+    "w": "a",
+    "t": 39.684
+   },
+   {
+    "w": "book",
+    "t": 39.83
+   },
+   {
+    "w": "by",
+    "t": 40.123
+   },
+   {
+    "w": "a",
+    "t": 40.318
+   },
+   {
+    "w": "woman.",
+    "t": 40.464
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "text": "She has no middle name, so she borrows the K from her grandmother Kathleen.",
+  "start": 41.134,
+  "end": 45.593,
+  "words": [
+   {
+    "w": "She",
+    "t": 41.134
+   },
+   {
+    "w": "has",
+    "t": 41.382
+   },
+   {
+    "w": "no",
+    "t": 41.629
+   },
+   {
+    "w": "middle",
+    "t": 41.828
+   },
+   {
+    "w": "name,",
+    "t": 42.224
+   },
+   {
+    "w": "so",
+    "t": 42.571
+   },
+   {
+    "w": "she",
+    "t": 42.769
+   },
+   {
+    "w": "borrows",
+    "t": 43.017
+   },
+   {
+    "w": "the",
+    "t": 43.462
+   },
+   {
+    "w": "K",
+    "t": 43.71
+   },
+   {
+    "w": "from",
+    "t": 43.859
+   },
+   {
+    "w": "her",
+    "t": 44.156
+   },
+   {
+    "w": "grandmother",
+    "t": 44.404
+   },
+   {
+    "w": "Kathleen.",
+    "t": 45.048
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "text": "You see, grown-ups can only guess what will sell, but a kid can't fake being hooked. Ever begged for just one more page? That is the test.",
+  "start": 45.873,
+  "end": 54.001,
+  "words": [
+   {
+    "w": "You",
+    "t": 45.873
+   },
+   {
+    "w": "see,",
+    "t": 46.117
+   },
+   {
+    "w": "grown-ups",
+    "t": 46.411
+   },
+   {
+    "w": "can",
+    "t": 46.95
+   },
+   {
+    "w": "only",
+    "t": 47.195
+   },
+   {
+    "w": "guess",
+    "t": 47.488
+   },
+   {
+    "w": "what",
+    "t": 47.831
+   },
+   {
+    "w": "will",
+    "t": 48.125
+   },
+   {
+    "w": "sell,",
+    "t": 48.419
+   },
+   {
+    "w": "but",
+    "t": 48.762
+   },
+   {
+    "w": "a",
+    "t": 49.006
+   },
+   {
+    "w": "kid",
+    "t": 49.153
+   },
+   {
+    "w": "can't",
+    "t": 49.398
+   },
+   {
+    "w": "fake",
+    "t": 49.741
+   },
+   {
+    "w": "being",
+    "t": 50.035
+   },
+   {
+    "w": "hooked.",
+    "t": 50.377
+   },
+   {
+    "w": "Ever",
+    "t": 50.818
+   },
+   {
+    "w": "begged",
+    "t": 51.112
+   },
+   {
+    "w": "for",
+    "t": 51.504
+   },
+   {
+    "w": "just",
+    "t": 51.748
+   },
+   {
+    "w": "one",
+    "t": 52.042
+   },
+   {
+    "w": "more",
+    "t": 52.287
+   },
+   {
+    "w": "page?",
+    "t": 52.581
+   },
+   {
+    "w": "That",
+    "t": 52.923
+   },
+   {
+    "w": "is",
+    "t": 53.217
+   },
+   {
+    "w": "the",
+    "t": 53.413
+   },
+   {
+    "w": "test.",
+    "t": 53.658
+   }
+  ]
+ },
+ {
+  "i": 9,
+  "text": "Today those five hundred copies have become six hundred million books.",
+  "start": 54.281,
+  "end": 58.249,
+  "words": [
+   {
+    "w": "Today",
+    "t": 54.281
+   },
+   {
+    "w": "those",
+    "t": 54.619
+   },
+   {
+    "w": "five",
+    "t": 54.958
+   },
+   {
+    "w": "hundred",
+    "t": 55.248
+   },
+   {
+    "w": "copies",
+    "t": 55.684
+   },
+   {
+    "w": "have",
+    "t": 56.071
+   },
+   {
+    "w": "become",
+    "t": 56.361
+   },
+   {
+    "w": "six",
+    "t": 56.749
+   },
+   {
+    "w": "hundred",
+    "t": 56.991
+   },
+   {
+    "w": "million",
+    "t": 57.426
+   },
+   {
+    "w": "books.",
+    "t": 57.862
+   }
+  ]
+ },
+ {
+  "i": 10,
+  "text": "Twelve adults said no. One kid said, more.",
+  "start": 58.529,
+  "end": 61.366,
+  "words": [
+   {
+    "w": "Twelve",
+    "t": 58.529
+   },
+   {
+    "w": "adults",
+    "t": 58.974
+   },
+   {
+    "w": "said",
+    "t": 59.419
+   },
+   {
+    "w": "no.",
+    "t": 59.753
+   },
+   {
+    "w": "One",
+    "t": 60.031
+   },
+   {
+    "w": "kid",
+    "t": 60.309
+   },
+   {
+    "w": "said,",
+    "t": 60.587
+   },
+   {
+    "w": "more.",
+    "t": 60.977
+   }
+  ]
+ }
+]
