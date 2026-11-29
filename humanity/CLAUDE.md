@@ -27,3 +27,15 @@ same project and MUST follow the permanent visual identity below. Full detail: t
 - Audio pipeline: `tools/build_audio.py` (voice splice, word timings, original score, mix to `public/audio.wav`).
 - Deliverable: `HUMANITY_Episode<N>.mp4`, H.264 High, yuv420p, AAC 256k 48 kHz, `+faststart`, loudness -16 LUFS, peak <= -1.5 dBFS, exactly 60.000 s.
 - Do not rebuild finished episodes unless asked. `out/` and `node_modules/` are gitignored.
+
+## Permanent editorial direction
+HUMANITY is a documentary channel about everything related to humanity and our world: wars, conflicts and peace; ancient and modern
+civilizations; history and major events; science, technology and AI; space and discoveries; society, culture and economics; world
+events; and the future of humanity. Full rules and the production workflow: the `humanity-editorial` skill
+(`../.claude/skills/humanity-editorial/SKILL.md`). Summary:
+- **Every episode has a different, interesting topic.** Check `episodes/INDEX.md` first; log each episode there.
+- **Same permanent 2D visual identity for every episode, whatever the subject.**
+- **Research factual topics carefully. Never invent facts and never present speculation as confirmed.** Every claim goes in an episode `facts.md` with a
+  tier (A established, B estimate, C contested, D speculation) and at least 2 reliable sources; narration wording must match the tier.
+- Sensitive subjects (war, atrocity, disaster): dignified, no gore, no identifiable real people, neutral and attributed.
+- Episode 1 is frozen; new episodes get their own folder `episodes/epNN-slug/` and composition `HumanityEpNN`.

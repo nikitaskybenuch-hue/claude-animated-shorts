@@ -1,0 +1,21 @@
+# HUMANITY episode index
+Rules: every episode has a different topic and angle. Check this file before choosing. Spread categories; no two in a row from the same category.
+
+| # | slug | title | category | angle | status | date |
+|---|---|---|---|---|---|---|
+| 1 | ep01 (legacy, root src) | The Story of Humanity | history / civilizations (overview) | one-minute overview of human history | ready (delivered) | 2026-11-29 |
+
+## Note on Episode 1
+Episode 1 is frozen and was made before this editorial workflow. Its script is a broad, simplified overview and its claims were **not** source-logged
+(e.g. "300,000 years ago" and "ten thousand years ago" are round approximations; "stories turned strangers into tribes" is an interpretive idea,
+not a measured fact). It is not changed. If it is ever republished or monetised, run it through step 1-3 of the workflow first.
+
+## Idea backlog (UNRESEARCHED prompts, not facts - verify everything before use)
+- Wars, conflicts, peace: the Christmas Truce of 1914; how the Marshall Plan rebuilt Europe; the Cuban Missile Crisis as a near-miss.
+- Civilizations: how the Indus Valley cities planned their streets; Rome's road and water systems; the Maya and their calendar.
+- History: how the printing press changed Europe; the Black Death and its consequences; the fall of Constantinople.
+- Science, tech, AI: how electricity reached homes; the invention of the transistor; how modern AI systems learn (explained, not hyped).
+- Space: the first Moon landing as an engineering story; how astronomers found exoplanets; the Voyager probes.
+- Society, culture, economics: the invention of money; the Silk Road; how cities grew after the Industrial Revolution.
+- Major world events: the eradication of smallpox; the fall of the Berlin Wall; the Apollo 13 rescue.
+- Future: scenarios for energy, ageing, or AI - always labelled as projections with named forecasters.
