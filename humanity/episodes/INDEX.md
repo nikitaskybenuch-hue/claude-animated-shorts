@@ -4,6 +4,7 @@ Rules: every episode has a different topic and angle. Check this file before cho
 | # | slug | title | category | angle | status | date |
 |---|---|---|---|---|---|---|
 | 1 | ep01 (legacy, root src) | The Story of Humanity | history / civilizations (overview) | one-minute overview of human history | ready (delivered) | 2026-11-29 |
+| 2 | ep02-voyager | Voyager: Still Talking | space and discoveries | Voyager probes: 1977 launch, golden record, light-day milestone | scripted; awaiting approval (primary NASA pages unreadable) | 2026-11-29 |
 
 ## Note on Episode 1
 Episode 1 is frozen and was made before this editorial workflow. Its script is a broad, simplified overview and its claims were **not** source-logged
