@@ -9,8 +9,8 @@ import {Scene7, Scene8a, Scene8b, Scene9} from './scenes/c';
 
 // scene start (seconds) -> synced to the narration
 const S = [
-  {c: Scene1, a: 0, b: 9.4}, {c: Scene2, a: 9.4, b: 16.5}, {c: Scene3, a: 16.5, b: 23.6}, {c: Scene4, a: 23.6, b: 27.6},
-  {c: Scene5, a: 27.6, b: 30.0}, {c: Scene6, a: 30.0, b: 34.4}, {c: Scene7, a: 34.4, b: 40.4}, {c: Scene8a, a: 40.4, b: 44.0},
+  {c: Scene1, a: 0, b: 9.4}, {c: Scene2, a: 9.4, b: 16.5}, {c: Scene3, a: 16.5, b: 23.6}, {c: Scene4, a: 23.6, b: 27.9},
+  {c: Scene5, a: 27.9, b: 30.0}, {c: Scene6, a: 30.0, b: 34.4}, {c: Scene7, a: 34.4, b: 40.4}, {c: Scene8a, a: 40.4, b: 44.0},
   {c: Scene8b, a: 44.0, b: 47.5}, {c: Scene9, a: 47.5, b: 60},
 ];
 const XF = 14; // crossfade frames
