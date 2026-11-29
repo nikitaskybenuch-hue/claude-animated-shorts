@@ -1,0 +1,29 @@
+# HUMANITY - permanent project rules
+
+HUMANITY is a series of 60 s vertical (1080x1920, 30 fps, 9:16) English documentary shorts.
+Episode 1, "The Story of Humanity", is finished and lives in this folder. Every future episode is built in this
+same project and MUST follow the permanent visual identity below. Full detail: the `humanity-visuals` skill
+(`../.claude/skills/humanity-visuals/SKILL.md`). Read it before making or changing any visual.
+
+## Permanent visual identity (non-negotiable)
+- **2D cartoon characters only**, minimalist designs, drawn as flat SVG shapes.
+- **Dark navy blue environments** (night cities and landscapes). Cinematic 2D backgrounds.
+- **Golden yellow lights and glowing windows** are the only warm light source in the frame.
+- **Smooth 2D character animation** (rig in `src/Person.tsx`, driven by time, never a still image).
+- **Subtle 2D parallax camera movements** (`Layer` + `camAt` in `src/theme.ts`).
+- **Bold white and yellow subtitles** (`src/Subtitles.tsx`).
+- **Consistent character designs across episodes**: reuse `Person` and `OUTFITS`; never redesign the cast.
+
+## Never
+- No 3D characters, 3D worlds or 3D rendering. No three.js, `@remotion/three`, WebGL scenes or Blender renders.
+- No photorealistic scenes, stock footage, photos, or AI-generated photoreal imagery.
+- No mixed 3D/2D styles, and no static images standing in for animation.
+- Do NOT use the repo-root `SKILL.md` (cartoon-3d-short) or `../templates/bridge`, or the 3D look in `../references`,
+  for HUMANITY. That is a different, 3D project. Its audio tools may be studied, but are not part of this style.
+
+## Project facts
+- Stack: Remotion + React + SVG. Source in `src/`, timeline in `src/Humanity.tsx`, scenes in `src/scenes/`.
+- Voice: ElevenLabs "Adrian - Cinematic History Storyteller" (`eQ3CIG9xw3bKocVQVkg2`), model `eleven_v4`. Keep it for every episode.
+- Audio pipeline: `tools/build_audio.py` (voice splice, word timings, original score, mix to `public/audio.wav`).
+- Deliverable: `HUMANITY_Episode<N>.mp4`, H.264 High, yuv420p, AAC 256k 48 kHz, `+faststart`, loudness -16 LUFS, peak <= -1.5 dBFS, exactly 60.000 s.
+- Do not rebuild finished episodes unless asked. `out/` and `node_modules/` are gitignored.
