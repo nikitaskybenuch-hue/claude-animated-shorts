@@ -90,3 +90,19 @@ accents (pale green sprouts, cool screen-blue) are allowed only sparingly.
 - Is every character a flat 2D `Person`? Is navy the dominant colour? Are lights and windows golden and glowing?
 - Is there any 3D, photographic or stock element? If yes, remove it.
 - Are subtitles bold, white/yellow, and legible? Does the camera feel subtle and 2D?
+
+## Premium-quality additions (from the Episode 1 remaster; apply to every new episode)
+- **Hook first.** Frame 0 is already the payoff or a striking image, never a black frame or a title card. The first 3 s pose a question.
+- **Subtitles v2** (`src/ep01hq/Subs.tsx`, word times from a real transcript, not estimates): max TWO lines, 90 px side margins, block at y 1325-1575
+  (the lower 20% of the frame is the TikTok/Shorts UI zone: no essential content below y 1580). White text, golden-yellow keywords, the current
+  word pops slightly. All words of a page are visible; unspoken words are dimmed. Font size is fitted per page so it never wraps to a third line,
+  and a page never lingers after its words (no ghosts).
+- **Layout:** lift the whole world by `SH = -230` (see `ep01hq/Comp.tsx`) so characters stand around y 1100-1250 and the lower third is free.
+- **Character life (backward-compatible `Person` props):** `alive` (blinking), `look`, `mouth` (smile/open/o/flat), `headTilt` (negative = looks up,
+  positive = looks down), `sitK` (smooth stand-to-sit), `armsOv`, `leanOv`. Use them to show reactions: wonder, smiles, awe.
+- **Transitions:** vary them with the story: ember iris out of a light source, diagonal gold light-sweep, iris through a lit window, vertical lift
+  to orbit, ghost double-exposure. Not one repeated crossfade. Implemented in `ep01hq/Comp.tsx`.
+- **Depth and atmosphere:** 3-5 parallax layers, drifting `Fog`, rising `Motes` (embers, dust), big soft foreground bokeh, light `Rays`, and a vignette.
+- **Emotional structure:** hook, smallness, turning point, escalation, a quiet beat, a release, a climax, a warm full-circle ending. Use silence on purpose.
+- **Audio:** narration clear first (voice at least about 10 dB above the music/SFX during speech, sidechain-ducked); music and SFX built from event times
+  stored in one timeline file so picture, music and effects cannot drift; key change or lift at the emotional release.

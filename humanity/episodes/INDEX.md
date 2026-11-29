@@ -4,10 +4,11 @@ Rules: every episode has a different topic and angle. Check this file before cho
 | # | slug | title | category | angle | status | date |
 |---|---|---|---|---|---|---|
 | 1 | ep01 (legacy, root src) | The Story of Humanity | history / civilizations (overview) | one-minute overview of human history | ready (delivered) | 2026-11-29 |
+| 1R | ep01-remaster | The Story of Humanity (remaster) | history / civilizations (overview) | quality upgrade of Episode 1, sourced script, new hook, composition Episode1HQ | ready (delivered: releases/HUMANITY_Episode1_v2_Remaster.mp4) | 2026-11-29 |
 | 2 | ep02-voyager | Voyager: Still Talking | space and discoveries | Voyager probes: 1977 launch, golden record, light-day milestone | scripted; awaiting approval (primary NASA pages unreadable) | 2026-11-29 |
 
 ## Note on Episode 1
-Episode 1 is frozen and was made before this editorial workflow. Its script is a broad, simplified overview and its claims were **not** source-logged
+Episode 1 (original v1) was made before this editorial workflow and is kept untouched (`releases/HUMANITY_Episode1_v1_original.mp4`, tag `ep1-v1-original`). The remaster (row 1R, composition `Episode1HQ`) replaces its script with a fully sourced one (see `ep01-remaster/facts.md`). Its script is a broad, simplified overview and its claims were **not** source-logged
 (e.g. "300,000 years ago" and "ten thousand years ago" are round approximations; "stories turned strangers into tribes" is an interpretive idea,
 not a measured fact). It is not changed. If it is ever republished or monetised, run it through step 1-3 of the workflow first.
 

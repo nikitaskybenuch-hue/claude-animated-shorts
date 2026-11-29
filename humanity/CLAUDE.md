@@ -38,4 +38,4 @@ events; and the future of humanity. Full rules and the production workflow: the 
 - **Research factual topics carefully. Never invent facts and never present speculation as confirmed.** Every claim goes in an episode `facts.md` with a
   tier (A established, B estimate, C contested, D speculation) and at least 2 reliable sources; narration wording must match the tier.
 - Sensitive subjects (war, atrocity, disaster): dignified, no gore, no identifiable real people, neutral and attributed.
-- Episode 1 is frozen; new episodes get their own folder `episodes/epNN-slug/` and composition `HumanityEpNN`.
+- Finished episodes are not rebuilt unless the user asks. Episode 1 exists twice: the original (`Humanity`, `releases/HUMANITY_Episode1_v1_original.mp4`, git tag `ep1-v1-original`) and the remaster (`Episode1HQ`, code in `src/ep01hq/`, research in `episodes/ep01-remaster/`). Never overwrite either. New episodes get their own folder `episodes/epNN-slug/` and a composition `HumanityEpNN` built like `ep01hq` (timeline.json driven by a real transcript).

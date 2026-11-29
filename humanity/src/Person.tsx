@@ -6,6 +6,8 @@ export type PersonProps = {
   x: number; y: number; s?: number; dir?: 1 | -1; pose?: Pose; t: number; phase?: number;
   body?: string; skin?: string; hair?: string; hairStyle?: 'none' | 'short' | 'bun' | 'long' | 'cap' | 'hood' | 'tophat' | 'hat' | 'helmet';
   outfit?: 'tunic' | 'fur' | 'robe' | 'coat' | 'dress' | 'modern'; light?: 1 | -1 | 0; rim?: number; speed?: number; back?: boolean;
+  // v2 additions (all optional, default = v1 look): expressive life + smooth posing
+  alive?: boolean; mouth?: 'smile' | 'open' | 'o' | 'flat'; look?: number; headTilt?: number; sitK?: number; armsOv?: [[number, number], [number, number]]; leanOv?: number; ghost?: boolean;
 };
 const P = (a: number, l: number, x: number, y: number): [number, number] => [x + Math.sin(a) * l, y + Math.cos(a) * l];
 const poly = (pts: [number, number][]) => pts.map((p) => p.join(',')).join(' ');
@@ -13,7 +15,7 @@ const poly = (pts: [number, number][]) => pts.map((p) => p.join(',')).join(' ');
 // Minimalist 2D cartoon person: feet at (0,0), ~200 units tall. Flat shapes, golden rim light.
 export const Person: React.FC<PersonProps> = ({
   x, y, s = 1, dir = 1, pose = 'stand', t, phase = 0, body = '#3d5399', skin = '#e9b98c', hair = '#14142b',
-  hairStyle = 'short', outfit = 'tunic', light = 0, rim = 0.85, speed = 7, back = false,
+  hairStyle = 'short', outfit = 'tunic', light = 0, rim = 0.85, speed = 7, back = false, alive = false, mouth, look = 0, headTilt = 0, sitK = 0, armsOv, leanOv,
 }) => {
   let hipY = -96, lean = 0, bob = 0;
   let legs: [number, number][] = [[0, 0], [0, 0]];
@@ -49,6 +51,13 @@ export const Person: React.FC<PersonProps> = ({
   } else {
     bob = Math.sin(t * 1.8 + phase) * 1.4; arms = [[0.12 + 0.04 * Math.sin(t * 1.8 + phase), 0.1], [-0.12, 0.1]];
   }
+  if (sitK > 0) {
+    const sl: [number, number][] = [[1.25, 2.55], [0.85, 2.3]];
+    hipY = hipY + (-34 - hipY) * sitK; bob *= 1 - sitK;
+    legs = legs.map((l, i) => [l[0] + (sl[i][0] - l[0]) * sitK, l[1] + (sl[i][1] - l[1]) * sitK]) as [number, number][];
+  }
+  if (armsOv) arms = armsOv;
+  if (leanOv !== undefined) lean = leanOv;
   const hy = hipY + bob;
   const sh: [number, number] = [Math.sin(lean) * 52, hy - 54 * Math.cos(lean)]; // shoulder
   const hd: [number, number] = [sh[0] + Math.sin(lean) * 26, sh[1] - 30];     // head centre
@@ -91,6 +100,7 @@ export const Person: React.FC<PersonProps> = ({
           <line x1={lr * 17 * (dir)} y1={hy - 4} x2={sh[0] + lr * 17 * dir} y2={sh[1]} stroke={gold} strokeWidth={3.5} strokeLinecap="round" transform={`scale(${dir} 1)`} />
         </g>
       )}
+      <g transform={headTilt ? `rotate(${headTilt * 57.3} ${hd[0]} ${hd[1] + 22})` : undefined}>
       {/* head */}
       <rect x={hd[0] - 6} y={hd[1] + 14} width={12} height={14} rx={5} fill={shade(skin, 0.85)} />
       {hairStyle === 'long' && <ellipse cx={hd[0] - 3} cy={hd[1] + 8} rx={27} ry={34} fill={hair} />}
@@ -104,8 +114,20 @@ export const Person: React.FC<PersonProps> = ({
       {hairStyle === 'hat' && <g><ellipse cx={hd[0]} cy={hd[1] - 14} rx={36} ry={7} fill="#2b2230" /><path d={`M ${hd[0] - 20} ${hd[1] - 14} L ${hd[0] - 14} ${hd[1] - 42} L ${hd[0] + 14} ${hd[1] - 42} L ${hd[0] + 20} ${hd[1] - 14} Z`} fill="#2b2230" /></g>}
       {hairStyle === 'tophat' && <g><rect x={hd[0] - 34} y={hd[1] - 20} width={68} height={7} rx={3} fill="#12121f" /><rect x={hd[0] - 21} y={hd[1] - 62} width={42} height={44} rx={4} fill="#12121f" /><rect x={hd[0] - 21} y={hd[1] - 32} width={42} height={7} fill={gold} opacity={0.8} /></g>}
       {hairStyle === 'helmet' && <path d={`M ${hd[0] - 29} ${hd[1] + 4} A 29 29 0 0 1 ${hd[0] + 29} ${hd[1] + 4} Z`} fill="#c9a24a" />}
-      {showFace && <g fill="#14142b"><circle cx={hd[0] + 9} cy={hd[1] + 2} r={2.8} /><circle cx={hd[0] + 20} cy={hd[1] + 2} r={2.8} /></g>}
+      {showFace && !alive && <g fill="#14142b"><circle cx={hd[0] + 9} cy={hd[1] + 2} r={2.8} /><circle cx={hd[0] + 20} cy={hd[1] + 2} r={2.8} /></g>}
+      {showFace && alive && (() => {
+        const bt = (t + phase * 1.3) % (3.1 + (Math.abs(phase) % 1)); const bk = bt < 0.14 ? 1 - Math.abs(bt - 0.07) / 0.07 : 0;
+        const ry = 2.9 * (1 - 0.88 * bk); const lx = look * 2.6;
+        return (<g fill="#14142b">
+          <ellipse cx={hd[0] + 9 + lx} cy={hd[1] + 2} rx={2.9} ry={ry} /><ellipse cx={hd[0] + 20 + lx} cy={hd[1] + 2} rx={2.9} ry={ry} />
+          {mouth === 'smile' && <path d={`M ${hd[0] + 10} ${hd[1] + 13} Q ${hd[0] + 15} ${hd[1] + 19} ${hd[0] + 21} ${hd[1] + 12}`} fill="none" stroke="#14142b" strokeWidth={2.4} strokeLinecap="round" />}
+          {mouth === 'open' && <ellipse cx={hd[0] + 15} cy={hd[1] + 14} rx={4} ry={4.6} />}
+          {mouth === 'o' && <circle cx={hd[0] + 15} cy={hd[1] + 14} r={3.2} />}
+          {mouth === 'flat' && <line x1={hd[0] + 11} y1={hd[1] + 14} x2={hd[0] + 19} y2={hd[1] + 14} stroke="#14142b" strokeWidth={2.4} strokeLinecap="round" />}
+        </g>);
+      })()}
       {light !== 0 && <path d={`M ${hd[0] + lr * dir * 0} ${hd[1] - 25} A 25 25 0 0 ${lr * dir > 0 ? 1 : 0} ${hd[0]} ${hd[1] + 25}`} fill="none" stroke={gold} strokeWidth={3.2} strokeLinecap="round" opacity={rim} transform={`scale(${dir} 1)`} />}
+      </g>
       {sleeveF}{armF}
       {pose === 'phone' && <rect x={hd[0] + 14} y={hd[1] + 6} width={9} height={15} rx={2} fill="#bfe4ff" />}
     </g>
