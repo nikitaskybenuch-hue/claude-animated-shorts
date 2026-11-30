@@ -247,17 +247,19 @@ def reverb(x, secs, decay, wet_norm=True, seed=0):
     ir = lp(ir, 6000)
     L = 1 << int(np.ceil(np.log2(len(x) + n)))
     return np.fft.irfft(np.fft.rfft(x, L) * np.fft.rfft(ir, L), L)[:len(x)] / np.sqrt(np.sum(ir ** 2))
+import sys; sys.path.insert(0, os.path.join(ROOT, "tools")); from score import make_score
+bus["music"] = make_score(TOTAL, SR, 1, "gentle"); bus["sub"] = np.zeros(N)
 music = bus["music"] / (np.abs(bus["music"]).max() + 1e-9)
 mL = music * .55 + reverb(music, 3.2, 1.7, seed=1) * .5
 mR = music * .55 + reverb(music, 3.2, 1.7, seed=2) * .5
-fx = bus["fx"]; fx = fx / (np.abs(fx).max() + 1e-9)
+fx = lp(bus["fx"], 6500, 2); fx = fx / (np.abs(fx).max() + 1e-9)
 sub = bus["sub"]; sub = sub / (np.abs(sub).max() + 1e-9)
 # sidechain duck from voice
-env = smooth_env(voice, .18); duck = 1 - .80 * np.clip(env / .05, 0, 1)
+env = smooth_env(voice, .18); duck = 1 - .55 * np.clip(env / .05, 0, 1)
 duck_fx = 1 - .55 * np.clip(env / .05, 0, 1)
 vL = voice + reverb(voice, .9, 6.0, seed=3) * .06; vR = voice + reverb(voice, .9, 6.0, seed=4) * .06
-mixL = vL * 1.0 + mL * .50 * duck + fx * .30 * duck_fx + sub * .36 * duck
-mixR = vR * 1.0 + mR * .50 * duck + fx * .30 * duck_fx + sub * .36 * duck
+mixL = vL * 1.0 + mL * .30 * duck + fx * .20 * duck_fx + sub * .36 * duck
+mixR = vR * 1.0 + mR * .30 * duck + fx * .20 * duck_fx + sub * .36 * duck
 st = np.stack([mixL, mixR], 1)
 fade = np.clip(t_ax / .05, 0, 1) * np.clip((TOTAL - t_ax) / 1.4, 0, 1)
 st *= fade[:, None]

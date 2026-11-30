@@ -302,12 +302,14 @@ np.save("/tmp/ep02_voice_final.npy", voice)
 def reverb(x, secs, decay, seed=0):
     r = np.random.default_rng(seed); n = int(secs * SR); ir = r.normal(0, 1, n) * np.exp(-np.arange(n) / SR * decay); ir[:int(.02 * SR)] *= np.linspace(0, 1, int(.02 * SR)); ir = lp(ir, 6000)
     L = 1 << int(np.ceil(np.log2(len(x) + n))); return np.fft.irfft(np.fft.rfft(x, L) * np.fft.rfft(ir, L), L)[:len(x)] / np.sqrt(np.sum(ir ** 2))
+import sys; sys.path.insert(0, os.path.join(ROOT, "tools")); from score import make_score
+bus["music"] = make_score(TOTAL, SR, 2, "bright"); bus["sub"] = np.zeros(N)
 music = bus["music"] / (np.abs(bus["music"]).max() + 1e-9)
 mL = music * .55 + reverb(music, 3.4, 1.6, seed=1) * .5; mR = music * .55 + reverb(music, 3.4, 1.6, seed=2) * .5
-fx = bus["fx"]; fx = fx / (np.abs(fx).max() + 1e-9); sub = bus["sub"]; sub = sub / (np.abs(sub).max() + 1e-9)
-env = smooth_env(voice, .18); duck = 1 - .80 * np.clip(env / .05, 0, 1); duck_fx = 1 - .55 * np.clip(env / .05, 0, 1)
+fx = lp(bus["fx"], 6500, 2); fx = fx / (np.abs(fx).max() + 1e-9); sub = bus["sub"]; sub = sub / (np.abs(sub).max() + 1e-9)
+env = smooth_env(voice, .18); duck = 1 - .55 * np.clip(env / .05, 0, 1); duck_fx = 1 - .55 * np.clip(env / .05, 0, 1)
 vL = voice + reverb(voice, .9, 6.0, seed=3) * .06; vR = voice + reverb(voice, .9, 6.0, seed=4) * .06
-mixL = vL + mL * .50 * duck + fx * .30 * duck_fx + sub * .36 * duck; mixR = vR + mR * .50 * duck + fx * .30 * duck_fx + sub * .36 * duck
+mixL = vL + mL * .30 * duck + fx * .20 * duck_fx + sub * .36 * duck; mixR = vR + mR * .30 * duck + fx * .20 * duck_fx + sub * .36 * duck
 st = np.stack([mixL, mixR], 1); fade = np.clip(t_ax / .05, 0, 1) * np.clip((TOTAL - t_ax) / 1.6, 0, 1); st *= fade[:, None]; st /= max(1.0, np.abs(st).max() / 0.7)
 os.makedirs("public/ep02rome", exist_ok=True)
 with wave.open("public/ep02rome/audio.wav", "wb") as w:
