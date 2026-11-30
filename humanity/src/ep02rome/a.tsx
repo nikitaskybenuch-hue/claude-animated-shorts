@@ -1,7 +1,7 @@
 import React from 'react';
 import {Layer, GY, W, lerp, clamp, rngOf, sp} from '../theme';
 import {Ridge, Ground, Fire, Glow, Lamp, Building, genCity} from '../World';
-import {Person, OUTFITS} from '../Person';
+import {Person, OUTFITS} from '../Person2';
 import {M, EV, useT, Cam, NightSky, Fog, Motes, Rays, Hut, Grass, e3, ei3, eio, pr, RomeMap, MapPanel, YearChip, ROME, P, Temple, Column, Arcade, Fasces, Eagle, Legionary} from './kit2';
 
 type SP = {from: number};

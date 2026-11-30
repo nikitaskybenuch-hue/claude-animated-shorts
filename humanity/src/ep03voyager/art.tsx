@@ -1,6 +1,6 @@
 import React from 'react';
 import {Glow} from '../World';
-import {Person} from '../Person';
+import {Person} from '../Person2';
 import {C} from './timeline';
 
 export const clamp = (v: number, a = 0, b = 1) => Math.min(b, Math.max(a, v));

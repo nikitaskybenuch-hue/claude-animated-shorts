@@ -1,7 +1,7 @@
 import React from 'react';
 import {Layer, GY, W, lerp, clamp, rngOf} from '../theme';
 import {Ridge, Ground, Fire, Glow, Lamp, Building} from '../World';
-import {Person, OUTFITS} from '../Person';
+import {Person, OUTFITS} from '../Person2';
 import {M, EV, useT, Cam, NightSky, Hut, MFAR, MMID, MNEAR, Grass, Fog, Motes, Rays, e3, ei3, eio, pr} from './kit';
 import {sp} from '../theme';
 

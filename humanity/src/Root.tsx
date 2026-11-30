@@ -1,5 +1,6 @@
 import React from 'react';
 import {Composition} from 'remotion';
+import {CharSheet} from './CharSheet';
 import {Humanity} from './Humanity';
 import {Episode1HQ} from './ep01hq/Comp';
 import {Episode2Rome} from './ep02rome/Comp';
@@ -10,6 +11,8 @@ import {TOTAL as TOTAL4} from './ep04voyager2/timeline';
 import {TOTAL as TOTAL3, FPS as FPS3} from './ep03voyager/timeline';
 export const Root: React.FC = () => (
   <>
+    <Composition id="CharPoses" component={CharSheet} durationInFrames={90} fps={30} width={1080} height={1920} />
+    <Composition id="CharOutfits" component={CharSheet} defaultProps={{mode: 'outfits'}} durationInFrames={90} fps={30} width={1080} height={1920} />
     <Composition id="Humanity" component={Humanity} durationInFrames={1800} fps={30} width={1080} height={1920} />
     <Composition id="Episode1HQ" component={Episode1HQ} durationInFrames={1800} fps={30} width={1080} height={1920} />
     <Composition id="Episode2Rome" component={Episode2Rome} durationInFrames={(TL2 as any).frames} fps={30} width={1080} height={1920} />

@@ -3,7 +3,7 @@ import {useCurrentFrame} from 'remotion';
 import TL from './timeline.json';
 import {clamp, lerp, rngOf, W} from '../theme';
 import {Glow} from '../World';
-import {Person} from '../Person';
+import {Person} from '../Person2';
 export {Cam, Fog, Motes, Rays, Grass, Hut, Defs2, e3, ei3, eio, pr, FPS, SH} from '../ep01hq/kit';
 import {NightSky as BaseSky} from '../ep01hq/kit';
 // night sky with the gradient continued smoothly below the horizon (no hard edge on map/water scenes)
