@@ -4,10 +4,13 @@ import {Humanity} from './Humanity';
 import {Episode1HQ} from './ep01hq/Comp';
 import {Episode2Rome} from './ep02rome/Comp';
 import TL2 from './ep02rome/timeline.json';
+import {Episode3Voyager} from './ep03voyager/Comp';
+import {TOTAL as TOTAL3, FPS as FPS3} from './ep03voyager/timeline';
 export const Root: React.FC = () => (
   <>
     <Composition id="Humanity" component={Humanity} durationInFrames={1800} fps={30} width={1080} height={1920} />
     <Composition id="Episode1HQ" component={Episode1HQ} durationInFrames={1800} fps={30} width={1080} height={1920} />
     <Composition id="Episode2Rome" component={Episode2Rome} durationInFrames={(TL2 as any).frames} fps={30} width={1080} height={1920} />
+    <Composition id="Episode3Voyager" component={Episode3Voyager} durationInFrames={TOTAL3 * FPS3} fps={FPS3} width={1080} height={1920} />
   </>
 );

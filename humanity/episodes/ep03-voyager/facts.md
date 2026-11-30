@@ -34,3 +34,24 @@ Tiers: A established | B best estimate | C contested | D speculation
 ## Residual uncertainty
 - Voyager 1's status is fast-moving (an Oct 2026 communications pause and a thruster switch were reported). Narration is true as of 29 Nov 2026; re-check before publishing.
 - Primary NASA pages not opened (see limits).
+
+---
+## Addendum: claims of the FINAL script (v2, 2026-11-30)
+Verification level unchanged: WebSearch result excerpts (NASA/JPL pages quoted in results, plus Wikipedia, Space.com, Scientific American, Phys.org, ScienceDaily, Sky at Night, Earth.com). NASA primary pages are not reachable from this environment.
+
+| ID | Claim in the v2 narration | Tier | Evidence / caveat |
+|---|---|---|---|
+| V1 | Voyager 1, launched in 1977 | A | NASA fact sheet excerpt: 5 Sep 1977 |
+| V2 | "almost twenty-six billion kilometers" / one light-day | A | NASA status excerpt: 25.902 billion km on 18 Nov 2026 = one light-day (one outlet said 13 Nov; the day is not stated) |
+| V3 | A message sent today arrives tomorrow, reply takes another day | A | Definition of a light-day: one-way signal about 24 h, round trip about 48 h |
+| V4 | Built for Jupiter and Saturn; kept going | A | Voyager 1 flybys of Jupiter (1979) and Saturn (1980); Grand Tour history (NASA history SP-4219, Wikipedia) |
+| V5 | 2012: first human-made object in interstellar space | A | Crossed the heliopause 25 Aug 2012; confirmed and announced 2013 (NASA, Space.com, Britannica) |
+| V6 | Golden record: greetings in dozens of languages, rain, a train, a kiss | A | NASA/JPL: 55 languages (a 1977 document says about 60 -> "dozens"); sounds include rain, a train, a kiss |
+| V7 | Plutonium power source fades by about four watts every year | A | JPL via Phys.org/ScienceDaily 2026: both probes lose about 4 W per year |
+| V8 | By spring, seven of its ten instruments were already dark | A (snapshot) | LECP shut off 17 Apr 2026; 7 of 10 instrument sets off on Voyager 1 at that time. Later changes (e.g. the September 2026 device swap) may alter the count |
+| V9 | Then, in October... nothing. No signal. Engineers waited. Hours turned into days. | B | NASA blog 29 Oct 2026 "Voyager 1 Conserves Power, Resolves Brief Communications Pause"; Earth.com reports the silence lasted about two days. "Hours turned into days" is a deliberately loose paraphrase. |
+| V10 | And then... it answered. A backup thruster had switched on. | B | NASA (via search): after contact returned, one thruster group was found offline and a backup group on |
+| V11 | It may keep talking into the early 2030s | B | NASA engineers estimate operations could continue into the early 2030s if power is carefully managed; stated with "may" |
+| V12 | In forty thousand years, passes another star | B | About 40,000 years to approach another star (Gliese 445 / AC+79 3888 in NASA wording); estimates 40-44 ky, 1.6-1.7 ly |
+| V13 | "What will Voyager tell us?" | editorial | A question, not a claim |
+Cut/softened: no named star, no speed figure, no "Big Bang" device swap (details unclear), no statement that the October silence had one confirmed cause beyond the thruster note.
