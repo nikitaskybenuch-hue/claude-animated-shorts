@@ -318,8 +318,8 @@ export const SCENES: ShotDef[][] = [
         <div style={{position: 'absolute', left: 540, top: 1190, width: 520, textAlign: 'center', opacity: b, transform: `scale(${pop(b)})`, color: '#4a8aff', font: '900 190px Inter', lineHeight: 1}}>Б<div style={{color: '#fff', font: '900 72px Inter', marginTop: 10, textShadow: '0 4px 20px #000'}}>ЗАЩИТИТЬ<br />ДЕБРУ</div></div>
         <Frame dust="#fff" vig={0.8}><div /></Frame>
       </Stage>);}},
-    {w: 3.4, intro: 'dip', render: ({t, d}) => {
-      const k = interpolate(t, [4, 16], [0, 1], clamp), out = interpolate(t, [d - 14, d - 1], [0, 1], clamp);
+    {w: 3.4, render: ({t, d}) => {
+      const k = interpolate(t, [0, 8], [0.35, 1], clamp), out = interpolate(t, [d - 14, d - 1], [0, 1], clamp);
       const g = Math.floor(t / 3) % 11 === 0 ? 8 : 0;
       return (<Stage t={t} dur={d} c0={{z: 1}} c1={{z: 1.1}} bg="#000">
         <L par={0.1}><AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 50%, #260509, #000 70%)'}} /></L>

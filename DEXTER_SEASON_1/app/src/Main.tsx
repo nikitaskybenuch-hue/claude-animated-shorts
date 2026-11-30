@@ -37,7 +37,7 @@ const Subs: React.FC = () => {
   return (
     <div style={{position: 'absolute', left: 60, width: 960, top, height: 330, display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center', transform: `scale(${sc})`, opacity: k}}>
       <div style={{font: '900 92px Inter', lineHeight: 1.08, textTransform: 'uppercase', letterSpacing: 1, WebkitTextStroke: '10px #000', paintOrder: 'stroke fill', textShadow: '0 8px 30px rgba(0,0,0,.85)'}}>
-        {c.ws.map((w, i) => <span key={i} style={{color: colorOf(w.w, false), marginRight: 22, display: 'inline-block'}}>{w.w.replace(/[.,]$/, '')}</span>)}
+        {c.ws.filter((w) => norm(w.w) !== '').map((w, i) => <span key={i} style={{color: colorOf(w.w, false), marginRight: 22, display: 'inline-block'}}>{w.w.replace(/[.,]$/, '')}</span>)}
       </div>
     </div>
   );
