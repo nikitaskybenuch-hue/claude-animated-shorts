@@ -110,7 +110,7 @@ export const Silence: React.FC<P> = ({t}) => {
     <g>
       <ControlRoom t={t} flat={1} spike={0} cheer={0} />
       <circle cx={540} cy={490} r={30 + ping * 520} fill="none" stroke={C.goldHot} strokeWidth={5} opacity={(1 - ping) * 0.35} />
-      {day.map((d, i) => { const u = pr(t, d, d + 0.5); return u > 0 ? <Txt key={i} x={540} y={760 + i * 0} size={96} op={i === 0 ? easeOut(u) * (t > day[1] ? 0 : 1) : easeOut(u)}>{i === 0 ? 'HOURS…' : 'DAYS…'}</Txt> : null; })}
+      {day.map((d, i) => { const u = pr(t, d, d + 0.5); return u > 0 ? <Txt key={i} x={540} y={792} size={74} op={i === 0 ? easeOut(u) * (t > day[1] ? 0 : 1) : easeOut(u)}>{i === 0 ? 'HOURS…' : 'DAYS…'}</Txt> : null; })}
     </g>
   );
 };

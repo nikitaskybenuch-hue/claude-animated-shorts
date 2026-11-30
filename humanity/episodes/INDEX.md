@@ -23,3 +23,5 @@ not a measured fact). It is not changed. If it is ever republished or monetised,
 - Society, culture, economics: the invention of money; the Silk Road; how cities grew after the Industrial Revolution.
 - Major world events: the eradication of smallpox; the fall of the Berlin Wall; the Apollo 13 rescue.
 - Future: scenarios for energy, ageing, or AI - always labelled as projections with named forecasters.
+
+| 5 | VOYAGER: THE FULL STORY (long cut, 3:26) | Episode5Full, src/ep05full/, tools/ep05full/ | delivered |
