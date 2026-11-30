@@ -106,3 +106,10 @@ accents (pale green sprouts, cool screen-blue) are allowed only sparingly.
 - **Emotional structure:** hook, smallness, turning point, escalation, a quiet beat, a release, a climax, a warm full-circle ending. Use silence on purpose.
 - **Audio:** narration clear first (voice at least about 10 dB above the music/SFX during speech, sidechain-ducked); music and SFX built from event times
   stored in one timeline file so picture, music and effects cannot drift; key change or lift at the emotional release.
+
+## Camera timing rule (learned the hard way in Episode 2)
+- `camAt(keys, t)` interpolates by the `t` it is given. **Pass scene-local time** (`t - sceneStart`) and write the keys in scene-local seconds.
+  Passing absolute film time with local keys makes the camera snap to the last key and never move. Check with two stills of the same scene
+  (start vs end): framing must visibly differ.
+- Episode 1's remaster (`src/ep01hq/`) was built before this rule: in most of its scenes the camera sits at the last key (only a slow drift
+  moves it). It is delivered and frozen; a future camera pass could fix it if the user asks.

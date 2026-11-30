@@ -1,4 +1,4 @@
-# Script - Episode 2: Voyager - Still Talking (target 60 s)
+# Script - Episode 3: Voyager - Still Talking (target 60 s)
 Narration (one take, ElevenLabs "Adrian", eleven_v4):
 
 "In 1977, humanity launched two small spacecraft. Their mission: visit the giant planets. They flew past Jupiter and Saturn, and sent home pictures. Voyager 2 went on to Uranus and Neptune. Then both kept going. Each carries a golden record, with greetings in dozens of languages, music from across Earth, and the sounds of rain, a train, and a kiss. In 2012, Voyager 1 became the first human-made object to enter interstellar space. Voyager 2 followed in 2018. In November 2026, Voyager 1 passed one light-day from Earth. A radio signal now needs a full day to reach it. Its power is fading, and most of its instruments are switched off. Yet it still answers. In about forty thousand years, it will drift past another star. A small machine, carrying Earth's greeting into the dark."

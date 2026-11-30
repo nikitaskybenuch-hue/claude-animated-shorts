@@ -4,8 +4,8 @@ import {clamp} from './theme';
 export type Pose = 'stand' | 'walk' | 'sit' | 'talk' | 'point' | 'sow' | 'work' | 'cheer' | 'back' | 'phone' | 'dance';
 export type PersonProps = {
   x: number; y: number; s?: number; dir?: 1 | -1; pose?: Pose; t: number; phase?: number;
-  body?: string; skin?: string; hair?: string; hairStyle?: 'none' | 'short' | 'bun' | 'long' | 'cap' | 'hood' | 'tophat' | 'hat' | 'helmet';
-  outfit?: 'tunic' | 'fur' | 'robe' | 'coat' | 'dress' | 'modern'; light?: 1 | -1 | 0; rim?: number; speed?: number; back?: boolean;
+  body?: string; skin?: string; hair?: string; hairStyle?: 'none' | 'short' | 'bun' | 'long' | 'cap' | 'hood' | 'tophat' | 'hat' | 'helmet' | 'crest' | 'laurel';
+  outfit?: 'tunic' | 'fur' | 'robe' | 'coat' | 'dress' | 'modern' | 'toga' | 'armor'; light?: 1 | -1 | 0; rim?: number; speed?: number; back?: boolean;
   // v2 additions (all optional, default = v1 look): expressive life + smooth posing
   alive?: boolean; mouth?: 'smile' | 'open' | 'o' | 'flat'; look?: number; headTilt?: number; sitK?: number; armsOv?: [[number, number], [number, number]]; leanOv?: number; ghost?: boolean;
 };
@@ -68,7 +68,7 @@ export const Person: React.FC<PersonProps> = ({
     return <polyline points={poly([from, k, e])} fill="none" stroke={col} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" />;
   };
   const dark = shade(body, 0.72);
-  const legCol = outfit === 'dress' || outfit === 'robe' ? shade(body, 0.6) : shade(body, 0.55);
+  const legCol = outfit === 'dress' || outfit === 'robe' || outfit === 'toga' ? shade(body, 0.6) : shade(body, 0.55);
   const showFace = !back;
   const gold = '#ffc95a';
   const lr = light * dir; // light side relative to character flip (+ = front)
@@ -85,13 +85,15 @@ export const Person: React.FC<PersonProps> = ({
       {armB}{sleeveB}
       {limb([6, hy], legs[1][0], legs[1][1], 48, 48, 15, shade(legCol, 0.8))}
       {/* torso / outfit */}
-      {outfit === 'robe' || outfit === 'dress' ? (
+      {outfit === 'robe' || outfit === 'dress' || outfit === 'toga' ? (
         <path d={`M ${-22 + sh[0] * 0.5} ${sh[1]} L ${22 + sh[0] * 0.5} ${sh[1]} L ${38} ${-14 + bob * 0.3} L ${-38} ${-14 + bob * 0.3} Z`} fill={body} stroke={body} strokeWidth={6} strokeLinejoin="round" />
       ) : (
         <line x1={0} y1={hy} x2={sh[0]} y2={sh[1]} stroke={body} strokeWidth={torsoW} strokeLinecap="round" />
       )}
       {outfit === 'fur' && <path d={`M ${sh[0] - 24} ${sh[1] + 4} L ${sh[0] + 24} ${sh[1] + 4} L ${sh[0] + 16} ${sh[1] + 20} L ${sh[0] + 6} ${sh[1] + 12} L ${sh[0] - 4} ${sh[1] + 24} L ${sh[0] - 14} ${sh[1] + 12} Z`} fill={shade(body, 1.35)} />}
       {outfit === 'coat' && <line x1={0} y1={hy + 6} x2={sh[0] * 0.2} y2={hy + 34} stroke={body} strokeWidth={torsoW + 6} strokeLinecap="round" />}
+      {outfit === 'toga' && <g><path d={`M ${sh[0] - 24} ${sh[1] + 2} L ${sh[0] + 22} ${sh[1] + 34} L ${sh[0] + 22} ${sh[1] + 52} L ${sh[0] - 24} ${sh[1] + 16} Z`} fill={shade(body, 1.12)} /><path d={`M ${sh[0] - 24} ${sh[1] + 2} L ${sh[0] + 22} ${sh[1] + 34}`} stroke="#c9a24a" strokeWidth={3.5} strokeLinecap="round" /></g>}
+      {outfit === 'armor' && <g><line x1={sh[0] * 0.15} y1={hy - 4} x2={sh[0] * 0.95} y2={sh[1] + 8} stroke="#b9953f" strokeWidth={torsoW - 8} strokeLinecap="round" /><line x1={-14} y1={hy + 6} x2={14} y2={hy + 6} stroke="#8a6a2a" strokeWidth={9} strokeLinecap="round" /></g>}
       {outfit === 'modern' && <line x1={sh[0] * 0.8} y1={sh[1] + 8} x2={sh[0] * 0.8} y2={hy - 6} stroke={shade(body, 1.3)} strokeWidth={5} strokeLinecap="round" opacity={0.7} />}
       {limb([-6, hy], legs[0][0], legs[0][1], 48, 48, 15, legCol)}
       {/* rim light along lit side */}
@@ -107,13 +109,15 @@ export const Person: React.FC<PersonProps> = ({
       {hairStyle === 'bun' && <circle cx={hd[0] - 18} cy={hd[1] - 22} r={11} fill={hair} />}
       <circle cx={hd[0]} cy={hd[1]} r={25} fill={skin} />
       {hairStyle === 'hood' && <path d={`M ${hd[0] - 29} ${hd[1] + 6} A 29 29 0 1 1 ${hd[0] + 29} ${hd[1] + 6} Q ${hd[0] + 8} ${hd[1] - 18} ${hd[0] - 29} ${hd[1] + 6} Z`} fill={shade(body, 0.8)} />}
-      {hairStyle !== 'none' && hairStyle !== 'hood' && hairStyle !== 'tophat' && hairStyle !== 'hat' && hairStyle !== 'helmet' && hairStyle !== 'cap' && (
+      {hairStyle !== 'none' && hairStyle !== 'hood' && hairStyle !== 'tophat' && hairStyle !== 'hat' && hairStyle !== 'helmet' && hairStyle !== 'crest' && hairStyle !== 'cap' && (
         <path d={`M ${hd[0] - 25} ${hd[1] - 2} A 25 25 0 0 1 ${hd[0] + 25} ${hd[1] - 2} Q ${hd[0] + 6} ${hd[1] - 16} ${hd[0] - 25} ${hd[1] - 2} Z`} fill={hair} />
       )}
       {hairStyle === 'cap' && <g><path d={`M ${hd[0] - 26} ${hd[1] - 4} A 26 24 0 0 1 ${hd[0] + 26} ${hd[1] - 4} Z`} fill="#202a52" /><rect x={hd[0] + 4} y={hd[1] - 7} width={28} height={6} rx={3} fill="#202a52" /></g>}
       {hairStyle === 'hat' && <g><ellipse cx={hd[0]} cy={hd[1] - 14} rx={36} ry={7} fill="#2b2230" /><path d={`M ${hd[0] - 20} ${hd[1] - 14} L ${hd[0] - 14} ${hd[1] - 42} L ${hd[0] + 14} ${hd[1] - 42} L ${hd[0] + 20} ${hd[1] - 14} Z`} fill="#2b2230" /></g>}
       {hairStyle === 'tophat' && <g><rect x={hd[0] - 34} y={hd[1] - 20} width={68} height={7} rx={3} fill="#12121f" /><rect x={hd[0] - 21} y={hd[1] - 62} width={42} height={44} rx={4} fill="#12121f" /><rect x={hd[0] - 21} y={hd[1] - 32} width={42} height={7} fill={gold} opacity={0.8} /></g>}
       {hairStyle === 'helmet' && <path d={`M ${hd[0] - 29} ${hd[1] + 4} A 29 29 0 0 1 ${hd[0] + 29} ${hd[1] + 4} Z`} fill="#c9a24a" />}
+      {hairStyle === 'crest' && <g><path d={`M ${hd[0] - 18} ${hd[1] - 22} Q ${hd[0]} ${hd[1] - 58} ${hd[0] + 20} ${hd[1] - 20} Z`} fill="#8a5a2a" /><path d={`M ${hd[0] - 28} ${hd[1] + 5} A 28 28 0 0 1 ${hd[0] + 28} ${hd[1] + 5} Z`} fill="#c9a24a" /><rect x={hd[0] - 29} y={hd[1] + 1} width={58} height={6} rx={3} fill="#a88332" /></g>}
+      {hairStyle === 'laurel' && <g>{[-70, -48, -26, -4, 18, 40, 62].map((a, i) => <ellipse key={i} cx={hd[0] + Math.sin((a * Math.PI) / 180) * 26} cy={hd[1] - Math.cos((a * Math.PI) / 180) * 24} rx={9} ry={4.2} fill="#d9b85a" transform={`rotate(${a + 90} ${hd[0] + Math.sin((a * Math.PI) / 180) * 26} ${hd[1] - Math.cos((a * Math.PI) / 180) * 24})`} />)}</g>}
       {showFace && !alive && <g fill="#14142b"><circle cx={hd[0] + 9} cy={hd[1] + 2} r={2.8} /><circle cx={hd[0] + 20} cy={hd[1] + 2} r={2.8} /></g>}
       {showFace && alive && (() => {
         const bt = (t + phase * 1.3) % (3.1 + (Math.abs(phase) % 1)); const bk = bt < 0.14 ? 1 - Math.abs(bt - 0.07) / 0.07 : 0;

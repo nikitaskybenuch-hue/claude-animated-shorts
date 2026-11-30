@@ -1,4 +1,4 @@
-# Fact log - Episode 2 (Voyager)  - as of 2026-11-29
+# Fact log - Episode 3 (Voyager, drafted earlier as Episode 2)  - as of 2026-11-29
 Tiers: A established | B best estimate | C contested | D speculation
 
 ## VERIFICATION LIMITS (read first)

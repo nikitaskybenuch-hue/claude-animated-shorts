@@ -1,4 +1,4 @@
-# Episode 2 - Voyager: Still Talking
+# Episode 3 (planned; was drafted as Episode 2) - Voyager: Still Talking
 - Category: space and discoveries (Episode 1 was history/civilizations overview, so a different category)
 - Topic and angle: Two 1977 spacecraft built for a planetary tour are still operating, carry a golden record, and Voyager 1 just passed one light-day from Earth.
 - Hook (true): "In 1977, humanity launched two small spacecraft."
