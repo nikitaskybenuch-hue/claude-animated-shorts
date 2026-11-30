@@ -9,7 +9,7 @@ PROG = {  # chord = (bass midi, triad midi tones); each lasts 2 bars
 SCALE = (62, 64, 66, 67, 69, 71, 73, 74, 76, 78, 79, 81, 83, 85, 86)   # D major
 
 
-def make_score(total, sr, seed=7, mood="bright", bpm=76):
+def make_score(total, sr, seed=7, mood="bright", bpm=76, hook=True, end_t=None):
     rng = np.random.default_rng(seed)
     n = int(total * sr)
     out = np.zeros(n)
@@ -84,6 +84,16 @@ def make_score(total, sr, seed=7, mood="bright", bpm=76):
             add(bell(midi(SCALE[idx] + 12), 3.0, .13 + .1 * inten(tb)), tb + beat * .5)
         t += chord_len; ci += 1
 
+    def chime(f, dur, vel):
+        m = int(dur * sr); x = np.arange(m) / sr
+        s = sum(a * np.sin(2 * np.pi * f * k * x) * np.exp(-x * d) for k, a, d in ((1, 1, 1.1), (2, .5, 1.6), (3, .3, 2.4), (5.04, .15, 3.4)))
+        return s * np.minimum(1, x / .003) * vel
+    if hook:   # bright rising D-major shimmer into the first word, then a warm swell
+        for k, mm in enumerate((74, 78, 81, 86, 90)): add(chime(midi(mm), 2.6, .5), .02 + k * .075)
+        add(strings([midi(m) for m in (50, 57, 62, 66)], 3.2, .55), 0.0)
+    if end_t is not None and end_t < total - 1:   # resolving chord + sparkle for the call-to-action
+        for k, mm in enumerate((62, 66, 69, 74, 78, 81)): add(chime(midi(mm + 12 if k > 2 else mm), 3.2, .38), end_t + k * .09)
+        add(strings([midi(m) for m in (50, 57, 62, 66)], min(4.0, total - end_t), .6), end_t)
     # warm tone: soften highs a touch
     X = np.fft.rfft(out); f = np.fft.rfftfreq(n, 1 / sr); out = np.fft.irfft(X / (1 + (f / 6500) ** 4), n)
     out /= (np.abs(out).max() + 1e-9)

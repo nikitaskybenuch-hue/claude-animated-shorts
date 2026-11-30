@@ -245,7 +245,7 @@ for kk, m in enumerate((86, 89, 93, 89)): put("music", musicbox(midi(m), 1.8, .5
 put("fx", click(.9), voice_end + .6 + 1.7); put("fx", static(.35, .5) * np.linspace(1, 0, int(.35 * SR)), voice_end + .6 + 1.7)  # last radio blip
 
 # ---------- voice ----------
-subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "public/ep03voyager/voice.mp3", "-ac", "1", "-ar", str(SR), "-af", "atempo=%.3f" % SPEED, "/tmp/ep03_voice.wav"], check=True)
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "public/ep03voyager/voice.mp3", "-ac", "1", "-ar", str(SR), "-af", "atempo=%.3f,%s" % (SPEED, "highpass=f=75,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3200:t=q:w=1:g=2,equalizer=f=9500:t=h:w=2000:g=-1.5,acompressor=threshold=0.08:ratio=3:attack=8:release=180:makeup=2"), "/tmp/ep03_voice.wav"], check=True)
 with wave.open("/tmp/ep03_voice.wav") as wv: v = np.frombuffer(wv.readframes(wv.getnframes()), dtype=np.int16).astype(np.float32) / 32768
 voice = np.zeros(N, np.float32); bounds = [0.0] + [c for c, _, _ in cuts] + [len(v) / SR]
 for i in range(len(bounds) - 1):
@@ -257,7 +257,7 @@ def reverb(x, secs, decay, seed=0):
     r = np.random.default_rng(seed); n = int(secs * SR); ir = r.normal(0, 1, n) * np.exp(-np.arange(n) / SR * decay); ir[:int(.02 * SR)] *= np.linspace(0, 1, int(.02 * SR)); ir = lp(ir, 6000)
     L = 1 << int(np.ceil(np.log2(len(x) + n))); return np.fft.irfft(np.fft.rfft(x, L) * np.fft.rfft(ir, L), L)[:len(x)] / np.sqrt(np.sum(ir ** 2))
 import sys; sys.path.insert(0, os.path.join(ROOT, "tools")); from score import make_score
-bus["music"] = make_score(TOTAL, SR, 3, "bright"); bus["sub"] = np.zeros(N)
+bus["music"] = make_score(TOTAL, SR, 3, "bright", hook=True, end_t=voice_end + .35); bus["sub"] = np.zeros(N)
 music = bus["music"] / (np.abs(bus["music"]).max() + 1e-9)
 mL = music * .55 + reverb(music, 3.4, 1.6, seed=1) * .5; mR = music * .55 + reverb(music, 3.4, 1.6, seed=2) * .5
 fx = lp(bus["fx"], 6500, 2); fx = fx / (np.abs(fx).max() + 1e-9); sub = bus["sub"]; sub = sub / (np.abs(sub).max() + 1e-9)

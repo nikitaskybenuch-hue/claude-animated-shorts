@@ -9,7 +9,7 @@ os.chdir(ROOT)
 SR = 44100
 LEAD = 0.5
 SPEED = 1.07          # gentle pitch-preserving tempo lift so the episode lands under 90 s
-END_CARD = 3.9        # seconds after the last word for the closing image + title
+END_CARD = 4.8        # seconds after the last word for the closing image + title
 raw = json.load(open("tools/ep02rome/words_raw.json"))
 
 # ---- dramatic pauses (centre of a real silence in the ORIGINAL voice file, seconds; extra gap added after it, seconds) ----
@@ -288,7 +288,7 @@ put("music", bell(midi(86), 6.0, .24), e["did"] + .6); put("music", bell(midi(93
 put("fx", whoosh(1.2, .5), ea - .6)
 
 # ---------- voice (tempo-lifted, spliced with dramatic pauses) ----------
-subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "public/ep02rome/voice.mp3", "-ac", "1", "-ar", str(SR), "-af", "atempo=%.3f" % SPEED, "/tmp/ep02_voice.wav"], check=True)
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "public/ep02rome/voice.mp3", "-ac", "1", "-ar", str(SR), "-af", "atempo=%.3f,%s" % (SPEED, "highpass=f=75,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3200:t=q:w=1:g=2,equalizer=f=9500:t=h:w=2000:g=-1.5,acompressor=threshold=0.08:ratio=3:attack=8:release=180:makeup=2"), "/tmp/ep02_voice.wav"], check=True)
 with wave.open("/tmp/ep02_voice.wav") as w: v = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
 voice = np.zeros(N, np.float32)
 bounds = [0.0] + [c for c, _ in CUTS_S] + [len(v) / SR]
@@ -296,6 +296,8 @@ for i in range(len(bounds) - 1):
     a, b = bounds[i], bounds[i + 1]; seg = v[int(a * SR):int(b * SR)]
     st = int(tf((a + 1e-6) * SPEED) * SR); voice[st:st + len(seg)] += seg[:max(0, N - st)] if st < N else 0
 voice = voice / (np.abs(voice).max() + 1e-9) * 0.9
+with wave.open("public/tease/ep2_next.wav") as _w: _tz = np.frombuffer(_w.readframes(_w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
+_tz = _tz / (np.abs(_tz).max() + 1e-9) * 0.85; _s0 = int((voice_end + .35) * SR); voice[_s0:_s0 + len(_tz)] += _tz[:max(0, N - _s0)]
 np.save("/tmp/ep02_voice_final.npy", voice)
 
 # ---------- reverb + mix ----------
@@ -303,7 +305,7 @@ def reverb(x, secs, decay, seed=0):
     r = np.random.default_rng(seed); n = int(secs * SR); ir = r.normal(0, 1, n) * np.exp(-np.arange(n) / SR * decay); ir[:int(.02 * SR)] *= np.linspace(0, 1, int(.02 * SR)); ir = lp(ir, 6000)
     L = 1 << int(np.ceil(np.log2(len(x) + n))); return np.fft.irfft(np.fft.rfft(x, L) * np.fft.rfft(ir, L), L)[:len(x)] / np.sqrt(np.sum(ir ** 2))
 import sys; sys.path.insert(0, os.path.join(ROOT, "tools")); from score import make_score
-bus["music"] = make_score(TOTAL, SR, 2, "bright"); bus["sub"] = np.zeros(N)
+bus["music"] = make_score(TOTAL, SR, 2, "bright", hook=True, end_t=voice_end + .3); bus["sub"] = np.zeros(N)
 music = bus["music"] / (np.abs(bus["music"]).max() + 1e-9)
 mL = music * .55 + reverb(music, 3.4, 1.6, seed=1) * .5; mR = music * .55 + reverb(music, 3.4, 1.6, seed=2) * .5
 fx = lp(bus["fx"], 6500, 2); fx = fx / (np.abs(fx).max() + 1e-9); sub = bus["sub"]; sub = sub / (np.abs(sub).max() + 1e-9)

@@ -3,6 +3,7 @@ import {AbsoluteFill, Audio, staticFile, useCurrentFrame} from 'remotion';
 import {Defs, Stars} from '../World';
 import {BEATS, C, FPS, PAGES, TOTAL, Beat} from './timeline';
 import {SCENES, EndCard} from './scenes';
+import {Dust, HookCard} from '../shared/Polish';
 import {clamp, ease, FONT} from '../ep03voyager/art';
 
 const TR = 0.5;                       // transition length (s): incoming beat enters over [a-0.35, a+0.15]
@@ -68,7 +69,9 @@ export const Episode4Voyager2: React.FC = () => {
         if (b.tr === 'iris') return <AbsoluteFill key={b.id}><svg width={1080} height={1920}><circle cx={540} cy={700} r={k * 1700} fill="none" stroke={C.goldHot} strokeWidth={10} opacity={(1 - k) * 0.9} /></svg></AbsoluteFill>;
         return null; })}
       <AbsoluteFill><svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{position: 'absolute', inset: 0}}><Defs /><EndCard t={t} /></svg></AbsoluteFill>
+      <Dust t={t} />
       <Subs t={t} />
+      <HookCard t={t} lines={['A GOLDEN RECORD.', 'FOR WHOEVER FINDS IT.']} y={330} />
       <AbsoluteFill style={{background: C.navy0, opacity: fade}} />
     </AbsoluteFill>
   );

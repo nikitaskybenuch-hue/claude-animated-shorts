@@ -230,7 +230,7 @@ for a, m in ((54.6, 93), (55.4, 98), (56.2, 90), (57.0, 93)): put("music", bell(
 put("fx", whoosh(1.3, .5), fi - .6)
 
 # ---------- voice splice ----------
-subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "public/ep01hq/voice.mp3", "-ac", "1", "-ar", str(SR), "/tmp/ep01hq_voice.wav"], check=True)
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", "public/ep01hq/voice.mp3", "-ac", "1", "-ar", str(SR), "-af", "highpass=f=75,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3200:t=q:w=1:g=2,equalizer=f=9500:t=h:w=2000:g=-1.5,acompressor=threshold=0.08:ratio=3:attack=8:release=180:makeup=2", "/tmp/ep01hq_voice.wav"], check=True)
 with wave.open("/tmp/ep01hq_voice.wav") as w:
     v = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
 voice = np.zeros(N, np.float32)
@@ -239,6 +239,8 @@ for i in range(len(bounds) - 1):
     a, b = bounds[i], bounds[i + 1]; seg = v[int(a * SR):int(b * SR)]
     st = int(tf(a + 1e-6) * SR); voice[st:st + len(seg)] += seg
 voice = voice / (np.abs(voice).max() + 1e-9) * 0.9
+with wave.open("public/tease/ep1_next.wav") as _w: _tz = np.frombuffer(_w.readframes(_w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
+_tz = _tz / (np.abs(_tz).max() + 1e-9) * 0.85; _s0 = int((55.6) * SR); voice[_s0:_s0 + len(_tz)] += _tz[:max(0, N - _s0)]
 
 # ---------- reverb (cathedral-ish for music, short plate for voice) ----------
 def reverb(x, secs, decay, wet_norm=True, seed=0):
@@ -248,7 +250,7 @@ def reverb(x, secs, decay, wet_norm=True, seed=0):
     L = 1 << int(np.ceil(np.log2(len(x) + n)))
     return np.fft.irfft(np.fft.rfft(x, L) * np.fft.rfft(ir, L), L)[:len(x)] / np.sqrt(np.sum(ir ** 2))
 import sys; sys.path.insert(0, os.path.join(ROOT, "tools")); from score import make_score
-bus["music"] = make_score(TOTAL, SR, 1, "gentle"); bus["sub"] = np.zeros(N)
+bus["music"] = make_score(TOTAL, SR, 1, "gentle", hook=True, end_t=54.5); bus["sub"] = np.zeros(N)
 music = bus["music"] / (np.abs(bus["music"]).max() + 1e-9)
 mL = music * .55 + reverb(music, 3.2, 1.7, seed=1) * .5
 mR = music * .55 + reverb(music, 3.2, 1.7, seed=2) * .5

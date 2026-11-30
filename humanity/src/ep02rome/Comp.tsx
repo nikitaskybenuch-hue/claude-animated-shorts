@@ -8,6 +8,7 @@ import {Hook, Tradition, Republic, Legions} from './a';
 import {Hannibal, Battle, Refuse, Carthage, Gaul} from './b';
 import {Rubicon, Civil, Ides, Augustus} from './c';
 import {Height, Legacy, Ending} from './d';
+import {Dust, HookCard, NextCard} from '../shared/Polish';
 
 const D = 20;
 type Tr = {type: 'iris'; x: number; y: number} | {type: 'wipe'; dir: 1 | -1} | {type: 'fade'} | {type: 'dark'} | null;
@@ -30,6 +31,10 @@ const SCENES: {id: string; a: number; b: number; C: React.FC<{from: number}>; tr
   {id: 'ending', a: M.ending, b: TOTAL, C: Ending, tr: {type: 'wipe', dir: 1}},
 ];
 
+const Push: React.FC<{dur: number; children: React.ReactNode}> = ({dur, children}) => {
+  const f = useCurrentFrame(); const k = Math.min(1, f / Math.max(1, dur));
+  return <AbsoluteFill style={{transform: `scale(${1 + 0.045 * k}) translateY(${-10 * k}px)`, transformOrigin: '50% 46%'}}>{children}</AbsoluteFill>;
+};
 const Transition: React.FC<{tr: Tr; children: React.ReactNode}> = ({tr, children}) => {
   const f = useCurrentFrame(); const k = tr ? eio(f / D) : 1;
   if (!tr || k >= 1) return <AbsoluteFill>{children}</AbsoluteFill>;
@@ -59,16 +64,19 @@ export const Episode2Rome: React.FC = () => {
         const from = Math.round(s.a * FPS) - (i ? D : 0); const dur = Math.round(s.b * FPS) - from; const C = s.C;
         return (
           <Sequence key={s.id} from={from} durationInFrames={dur} layout="none">
-            <Transition tr={s.tr}>
+            <Transition tr={s.tr}><Push dur={dur}>
               <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{position: 'absolute', inset: 0}}><Defs /><Defs2 /><g transform={`translate(0 ${SH})`}><C from={from} /></g></svg>
-            </Transition>
+            </Push></Transition>
             <TrEdge tr={s.tr} />
           </Sequence>
         );
       })}
       <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 46%, rgba(0,0,0,0) 48%, rgba(2,4,16,.6) 100%)'}} />
       <AbsoluteFill style={{background: 'linear-gradient(to bottom, rgba(2,4,16,0) 66%, rgba(2,4,16,.5) 100%)'}} />
+      <Dust t={t} />
       <Subs />
+      <HookCard t={t} lines={['ONE SMALL CITY.', 'THREE CONTINENTS.']} y={300} />
+      <NextCard t={t} at={EV.voiceEnd + 0.9} title={['THE MACHINE THAT', 'WENT SILENT']} y={1000} />
       {titleIn > 0 && (
         <AbsoluteFill style={{alignItems: 'center', top: 360, height: 400}}>
           <div style={{fontFamily: 'Inter, sans-serif', fontWeight: 900, fontSize: 132, letterSpacing: 18 - titleIn * 4, color: '#ffe6a3', opacity: titleIn, marginLeft: 18, textShadow: '0 0 60px rgba(255,190,60,.95), 0 0 150px rgba(255,160,40,.55)'}}>HUMANITY</div>
