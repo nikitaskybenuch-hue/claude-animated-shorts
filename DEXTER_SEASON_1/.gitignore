@@ -1,0 +1,5 @@
+voice/voice_raw.f32
+voice/mix_pre.wav
+app/public/mix.wav
+final_video/*_raw.mp4
+app/node_modules

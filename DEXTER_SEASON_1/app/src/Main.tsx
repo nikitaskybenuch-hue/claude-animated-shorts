@@ -1,0 +1,81 @@
+import React from 'react';
+import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
+import timeline from '../public/timeline.json';
+import words from './words.json';
+import {SCENES} from './shots';
+import {Stage} from './fx';
+
+const FPS = 30;
+type Wd = {w: string; s: number; e: number};
+const RED = ['убийств', 'убийц', 'убийст', 'совершает', 'охотится', 'кодекс', 'маньяк', 'ловушк', 'убивает', 'похищает', 'смерть', 'убьём', 'льдом', 'охлаждён', 'подозревает', 'послания', 'игра', 'клинике'];
+const YEL = ['декстер', 'морган', 'гарри', 'дебр', 'рит', 'доакс', 'руди', 'купер', 'брайан', 'мозер', 'брат', 'родной', 'а', 'б'];
+const norm = (w: string) => w.toLowerCase().replace(/[^а-яё]/g, '');
+const colorOf = (w: string, strict: boolean) => {const n = norm(w); if (!n) return '#fff'; if (RED.some((r) => n.startsWith(r))) return '#ff3a4a'; if (YEL.some((r) => (r.length < 2 ? n === r : n.startsWith(r)))) return strict ? '#ffd23a' : '#ffd23a'; return '#fff';};
+
+// ---- subtitle chunks (absolute seconds)
+type Chunk = {s: number; e: number; ws: Wd[]; scene: number};
+const chunks: Chunk[] = [];
+timeline.scenes.forEach((sc) => {
+  const ws = (words as Record<string, {words: Wd[]}>)[String(sc.n)].words;
+  let cur: Wd[] = [];
+  const flush = () => {if (cur.length) {chunks.push({s: sc.voiceAt + cur[0].s, e: sc.voiceAt + cur[cur.length - 1].e, ws: cur, scene: sc.n}); cur = [];}};
+  ws.forEach((w, i) => {
+    cur.push(w);
+    const last = /[.!?:]$/.test(w.w) || w.w.endsWith('—');
+    if (cur.length >= 3 || last || (cur.length >= 2 && /[,]$/.test(w.w)) || (w.w === 'А' || w.w === 'Б') && i > 3) flush();
+  });
+  flush();
+});
+
+const Subs: React.FC = () => {
+  const f = useCurrentFrame(); const t = f / FPS;
+  const idx = chunks.findIndex((c, i) => t >= c.s - 0.04 && t < (chunks[i + 1] && chunks[i + 1].s - 0.04 < c.e + 0.18 ? chunks[i + 1].s - 0.04 : c.e + 0.18));
+  if (idx < 0) return null;
+  const c = chunks[idx]; const k = interpolate(t - (c.s - 0.04), [0, 0.14], [0, 1], {extrapolateRight: 'clamp'});
+  const sc = 0.78 + 0.22 * k + Math.sin(k * Math.PI) * 0.07;
+  const top = c.scene === 14 && c.s > timeline.scenes[13].start + 2.6 ? 90 : 1215;
+  return (
+    <div style={{position: 'absolute', left: 60, width: 960, top, height: 330, display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center', transform: `scale(${sc})`, opacity: k}}>
+      <div style={{font: '900 92px Inter', lineHeight: 1.08, textTransform: 'uppercase', letterSpacing: 1, WebkitTextStroke: '10px #000', paintOrder: 'stroke fill', textShadow: '0 8px 30px rgba(0,0,0,.85)'}}>
+        {c.ws.map((w, i) => <span key={i} style={{color: colorOf(w.w, false), marginRight: 22, display: 'inline-block'}}>{w.w.replace(/[.,]$/, '')}</span>)}
+      </div>
+    </div>
+  );
+};
+
+const Scene: React.FC<{n: number; dur: number; voiceOff: number}> = ({n, dur, voiceOff}) => {
+  const defs = SCENES[n - 1]; const tot = defs.reduce((a, s) => a + s.w, 0);
+  const ws = (words as Record<string, {words: Wd[]}>)[String(n)].words;
+  const vt = (i: number) => Math.round((voiceOff + ws[i].s) * FPS);
+  let at = 0;
+  return <>{defs.map((s, i) => {
+    const d = i === defs.length - 1 ? dur - at : Math.round(dur * s.w / tot); const from = at; at += d;
+    return <Sequence key={i} from={from} durationInFrames={d}><ShotRun def={s} d={d} vt={(k) => vt(k) - from} /></Sequence>;
+  })}</>;
+};
+const ShotRun: React.FC<{def: (typeof SCENES)[0][0]; d: number; vt: (i: number) => number}> = ({def, d, vt}) => {
+  const t = useCurrentFrame();
+  return <AbsoluteFill>{def.render({t, d, vt})}{def.intro && def.intro !== 'cut' ? <IntroFx kind={def.intro} t={t} /> : null}</AbsoluteFill>;
+};
+const IntroFx: React.FC<{kind: string; t: number}> = ({kind, t}) => {
+  if (kind === 'flash') return <AbsoluteFill style={{background: '#fff', opacity: interpolate(t, [0, 5], [0.5, 0], {extrapolateRight: 'clamp'})}} />;
+  if (kind === 'dip') return <AbsoluteFill style={{background: '#000', opacity: interpolate(t, [0, 6], [0.9, 0], {extrapolateRight: 'clamp'})}} />;
+  if (kind === 'whip') return <AbsoluteFill style={{background: 'linear-gradient(90deg, transparent, rgba(255,255,255,.25), transparent)', opacity: interpolate(t, [0, 7], [1, 0], {extrapolateRight: 'clamp'}), transform: `translateX(${interpolate(t, [0, 7], [-600, 700], {extrapolateRight: 'clamp'})}px)`}} />;
+  return null;
+};
+
+export const Main: React.FC = () => {
+  const f = useCurrentFrame();
+  const fadeOut = interpolate(f, [Math.round(timeline.total * FPS) - 10, Math.round(timeline.total * FPS) - 1], [0, 1], {extrapolateLeft: 'clamp'});
+  return (
+    <AbsoluteFill style={{background: '#000'}}>
+      <Audio src={staticFile('mix.wav')} />
+      {timeline.scenes.map((sc) => (
+        <Sequence key={sc.n} from={Math.round(sc.start * FPS)} durationInFrames={Math.round(sc.dur * FPS)}><Scene n={sc.n} dur={Math.round(sc.dur * FPS)} voiceOff={sc.voiceAt - sc.start} /></Sequence>
+      ))}
+      <Subs />
+      <AbsoluteFill style={{background: '#000', opacity: fadeOut}} />
+    </AbsoluteFill>
+  );
+};
+export const TOTAL_FRAMES = Math.round(timeline.total * FPS);
