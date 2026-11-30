@@ -1,8 +1,8 @@
 import React from 'react';
-import {AbsoluteFill, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Audio, staticFile, useCurrentFrame} from 'remotion';
 import {Defs, Stars} from '../World';
 import {BEATS, C, FPS, PAGES, TOTAL, Beat} from './timeline';
-import {SCENES} from './scenes';
+import {SCENES, EndCard} from './scenes';
 import {clamp, ease, FONT} from './art';
 
 const TR = 0.5;                       // transition length (s): incoming beat enters over [a-0.35, a+0.15]
@@ -42,10 +42,11 @@ export const Episode3Voyager: React.FC = () => {
   const t = useCurrentFrame() / FPS;
   const idx = BEATS.findIndex((b, i) => t >= b.a - (i ? 0.35 : 0) && t < (BEATS[i + 1]?.a ?? 99) + 0.15 - (BEATS[i + 1] ? 0 : 99));
   const live = BEATS.map((b, i) => ({b, i})).filter(({b, i}) => t >= b.a - (i ? 0.35 : 0) && t < (BEATS[i + 1] ? BEATS[i + 1].a + 0.15 : 99));
-  const fade = clamp((t - (TOTAL - 0.5)) / 0.5);
+  const fade = clamp((t - (TOTAL - 0.6)) / 0.6);
   // tension shake during the silent beat's last second and on the answer drop
   return (
     <AbsoluteFill style={{background: C.navy0}}>
+      <Audio src={staticFile('ep03voyager/audio.wav')} />
       {live.map(({b, i}) => {
         const next = BEATS[i + 1]; const kIn = i ? ease((t - (b.a - 0.35)) / TR) : 1; const kOut = next ? ease((t - (next.a - 0.35)) / TR) : 0;
         const cam = camOf(b); const z = cam.z0 + (cam.z1 - cam.z0) * clamp((t - b.a) / (b.b - b.a)); const S = SCENES[b.id];
@@ -66,6 +67,7 @@ export const Episode3Voyager: React.FC = () => {
         if (b.tr === 'glitch') return <AbsoluteFill key={b.id} style={{opacity: m}}>{Array.from({length: 18}).map((_, j) => <div key={j} style={{position: 'absolute', left: ((j * 97 + Math.floor(t * 30) * 53) % 400) - 100, width: 700 + (j % 5) * 120, top: (j * 109) % 1900, height: 10 + (j % 4) * 14, background: j % 2 ? 'rgba(143,166,224,.65)' : 'rgba(255,201,90,.6)'}} />)}</AbsoluteFill>;
         if (b.tr === 'iris') return <AbsoluteFill key={b.id}><svg width={1080} height={1920}><circle cx={540} cy={700} r={k * 1700} fill="none" stroke={C.goldHot} strokeWidth={10} opacity={(1 - k) * 0.9} /></svg></AbsoluteFill>;
         return null; })}
+      <AbsoluteFill><svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{position: 'absolute', inset: 0}}><Defs /><EndCard t={t} /></svg></AbsoluteFill>
       <Subs t={t} />
       <AbsoluteFill style={{background: C.navy0, opacity: fade}} />
     </AbsoluteFill>

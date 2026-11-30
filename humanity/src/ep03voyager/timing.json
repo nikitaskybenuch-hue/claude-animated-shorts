@@ -1,0 +1,1091 @@
+{
+ "total": 78.5,
+ "voiceEnd": 74.272,
+ "endCard": 74.622,
+ "beats": {
+  "hook": {
+   "a": 0.0,
+   "b": 5.373
+  },
+  "distance": {
+   "a": 5.373,
+   "b": 12.336
+  },
+  "lightday": {
+   "a": 12.336,
+   "b": 17.965
+  },
+  "interstellar": {
+   "a": 17.965,
+   "b": 25.299
+  },
+  "record": {
+   "a": 25.299,
+   "b": 34.511
+  },
+  "dying": {
+   "a": 34.511,
+   "b": 40.215
+  },
+  "instruments": {
+   "a": 40.215,
+   "b": 47.33
+  },
+  "silence": {
+   "a": 47.33,
+   "b": 55.123
+  },
+  "answer": {
+   "a": 55.123,
+   "b": 59.076
+  },
+  "future": {
+   "a": 59.076,
+   "b": 66.537
+  },
+  "cliff": {
+   "a": 66.537,
+   "b": 74.772
+  }
+ },
+ "words": [
+  {
+   "w": "The",
+   "s": 0.35,
+   "e": 0.498,
+   "beat": "hook"
+  },
+  {
+   "w": "farthest",
+   "s": 0.572,
+   "e": 0.943,
+   "beat": "hook"
+  },
+  {
+   "w": "machine",
+   "s": 1.165,
+   "e": 1.387,
+   "beat": "hook"
+  },
+  {
+   "w": "humans",
+   "s": 1.461,
+   "e": 1.831,
+   "beat": "hook"
+  },
+  {
+   "w": "ever",
+   "s": 1.98,
+   "e": 2.202,
+   "beat": "hook"
+  },
+  {
+   "w": "built...",
+   "s": 2.276,
+   "e": 3.239,
+   "beat": "hook"
+  },
+  {
+   "w": "just",
+   "s": 3.313,
+   "e": 3.461,
+   "beat": "hook"
+  },
+  {
+   "w": "went",
+   "s": 3.572,
+   "e": 3.683,
+   "beat": "hook"
+  },
+  {
+   "w": "silent.",
+   "s": 3.757,
+   "e": 4.276,
+   "beat": "hook"
+  },
+  {
+   "w": "Voyager",
+   "s": 5.493,
+   "e": 5.863,
+   "beat": "distance"
+  },
+  {
+   "w": "1.",
+   "s": 6.011,
+   "e": 6.53,
+   "beat": "distance"
+  },
+  {
+   "w": "Launched",
+   "s": 6.752,
+   "e": 7.122,
+   "beat": "distance"
+  },
+  {
+   "w": "in",
+   "s": 7.196,
+   "e": 7.27,
+   "beat": "distance"
+  },
+  {
+   "w": "1977.",
+   "s": 7.344,
+   "e": 8.9,
+   "beat": "distance"
+  },
+  {
+   "w": "Now",
+   "s": 9.048,
+   "e": 9.196,
+   "beat": "distance"
+  },
+  {
+   "w": "almost",
+   "s": 9.344,
+   "e": 9.641,
+   "beat": "distance"
+  },
+  {
+   "w": "26",
+   "s": 9.715,
+   "e": 10.381,
+   "beat": "distance"
+  },
+  {
+   "w": "billion",
+   "s": 10.604,
+   "e": 10.9,
+   "beat": "distance"
+  },
+  {
+   "w": "kilometers",
+   "s": 10.974,
+   "e": 11.493,
+   "beat": "distance"
+  },
+  {
+   "w": "from",
+   "s": 11.567,
+   "e": 11.715,
+   "beat": "distance"
+  },
+  {
+   "w": "home.",
+   "s": 11.789,
+   "e": 12.085,
+   "beat": "distance"
+  },
+  {
+   "w": "That's",
+   "s": 12.456,
+   "e": 12.752,
+   "beat": "lightday"
+  },
+  {
+   "w": "one",
+   "s": 12.826,
+   "e": 12.974,
+   "beat": "lightday"
+  },
+  {
+   "w": "light-day.",
+   "s": 13.048,
+   "e": 13.567,
+   "beat": "lightday"
+  },
+  {
+   "w": "A",
+   "s": 13.863,
+   "e": 13.937,
+   "beat": "lightday"
+  },
+  {
+   "w": "message",
+   "s": 14.011,
+   "e": 14.307,
+   "beat": "lightday"
+  },
+  {
+   "w": "sent",
+   "s": 14.419,
+   "e": 14.53,
+   "beat": "lightday"
+  },
+  {
+   "w": "today",
+   "s": 14.752,
+   "e": 14.974,
+   "beat": "lightday"
+  },
+  {
+   "w": "arrives",
+   "s": 15.122,
+   "e": 15.419,
+   "beat": "lightday"
+  },
+  {
+   "w": "tomorrow,",
+   "s": 15.493,
+   "e": 16.159,
+   "beat": "lightday"
+  },
+  {
+   "w": "and",
+   "s": 16.196,
+   "e": 16.233,
+   "beat": "lightday"
+  },
+  {
+   "w": "the",
+   "s": 16.307,
+   "e": 16.344,
+   "beat": "lightday"
+  },
+  {
+   "w": "reply",
+   "s": 16.381,
+   "e": 16.826,
+   "beat": "lightday"
+  },
+  {
+   "w": "takes",
+   "s": 16.9,
+   "e": 17.122,
+   "beat": "lightday"
+  },
+  {
+   "w": "another",
+   "s": 17.27,
+   "e": 17.419,
+   "beat": "lightday"
+  },
+  {
+   "w": "day.",
+   "s": 17.493,
+   "e": 17.715,
+   "beat": "lightday"
+  },
+  {
+   "w": "Built",
+   "s": 18.085,
+   "e": 18.233,
+   "beat": "interstellar"
+  },
+  {
+   "w": "for",
+   "s": 18.307,
+   "e": 18.456,
+   "beat": "interstellar"
+  },
+  {
+   "w": "Jupiter",
+   "s": 18.53,
+   "e": 18.9,
+   "beat": "interstellar"
+  },
+  {
+   "w": "and",
+   "s": 18.974,
+   "e": 19.048,
+   "beat": "interstellar"
+  },
+  {
+   "w": "Saturn,",
+   "s": 19.122,
+   "e": 19.715,
+   "beat": "interstellar"
+  },
+  {
+   "w": "it",
+   "s": 19.789,
+   "e": 19.863,
+   "beat": "interstellar"
+  },
+  {
+   "w": "kept",
+   "s": 19.937,
+   "e": 20.159,
+   "beat": "interstellar"
+  },
+  {
+   "w": "going.",
+   "s": 20.233,
+   "e": 20.752,
+   "beat": "interstellar"
+  },
+  {
+   "w": "In",
+   "s": 20.9,
+   "e": 20.974,
+   "beat": "interstellar"
+  },
+  {
+   "w": "2012,",
+   "s": 21.048,
+   "e": 21.789,
+   "beat": "interstellar"
+  },
+  {
+   "w": "it",
+   "s": 21.826,
+   "e": 21.863,
+   "beat": "interstellar"
+  },
+  {
+   "w": "became",
+   "s": 21.937,
+   "e": 22.159,
+   "beat": "interstellar"
+  },
+  {
+   "w": "the",
+   "s": 22.233,
+   "e": 22.381,
+   "beat": "interstellar"
+  },
+  {
+   "w": "first",
+   "s": 22.53,
+   "e": 22.678,
+   "beat": "interstellar"
+  },
+  {
+   "w": "human-made",
+   "s": 22.752,
+   "e": 23.27,
+   "beat": "interstellar"
+  },
+  {
+   "w": "object",
+   "s": 23.344,
+   "e": 23.715,
+   "beat": "interstellar"
+  },
+  {
+   "w": "in",
+   "s": 23.789,
+   "e": 23.863,
+   "beat": "interstellar"
+  },
+  {
+   "w": "interstellar",
+   "s": 23.937,
+   "e": 24.53,
+   "beat": "interstellar"
+  },
+  {
+   "w": "space.",
+   "s": 24.604,
+   "e": 25.233,
+   "beat": "interstellar"
+  },
+  {
+   "w": "On",
+   "s": 25.419,
+   "e": 25.493,
+   "beat": "record"
+  },
+  {
+   "w": "its",
+   "s": 25.567,
+   "e": 25.641,
+   "beat": "record"
+  },
+  {
+   "w": "side:",
+   "s": 25.715,
+   "e": 26.307,
+   "beat": "record"
+  },
+  {
+   "w": "a",
+   "s": 26.344,
+   "e": 26.381,
+   "beat": "record"
+  },
+  {
+   "w": "golden",
+   "s": 26.456,
+   "e": 26.826,
+   "beat": "record"
+  },
+  {
+   "w": "record.",
+   "s": 26.9,
+   "e": 27.419,
+   "beat": "record"
+  },
+  {
+   "w": "Greetings",
+   "s": 27.567,
+   "e": 27.937,
+   "beat": "record"
+  },
+  {
+   "w": "in",
+   "s": 28.011,
+   "e": 28.159,
+   "beat": "record"
+  },
+  {
+   "w": "dozens",
+   "s": 28.233,
+   "e": 28.604,
+   "beat": "record"
+  },
+  {
+   "w": "of",
+   "s": 28.641,
+   "e": 28.678,
+   "beat": "record"
+  },
+  {
+   "w": "languages.",
+   "s": 28.752,
+   "e": 29.344,
+   "beat": "record"
+  },
+  {
+   "w": "Rain.",
+   "s": 29.715,
+   "e": 30.159,
+   "beat": "record"
+  },
+  {
+   "w": "A",
+   "s": 30.456,
+   "e": 30.53,
+   "beat": "record"
+  },
+  {
+   "w": "train.",
+   "s": 30.604,
+   "e": 31.048,
+   "beat": "record"
+  },
+  {
+   "w": "A",
+   "s": 31.344,
+   "e": 31.419,
+   "beat": "record"
+  },
+  {
+   "w": "kiss.",
+   "s": 31.493,
+   "e": 32.048,
+   "beat": "record"
+  },
+  {
+   "w": "Humanity's",
+   "s": 32.233,
+   "e": 32.826,
+   "beat": "record"
+  },
+  {
+   "w": "message",
+   "s": 32.9,
+   "e": 33.27,
+   "beat": "record"
+  },
+  {
+   "w": "in",
+   "s": 33.344,
+   "e": 33.419,
+   "beat": "record"
+  },
+  {
+   "w": "a",
+   "s": 33.493,
+   "e": 33.53,
+   "beat": "record"
+  },
+  {
+   "w": "bottle.",
+   "s": 33.567,
+   "e": 33.937,
+   "beat": "record"
+  },
+  {
+   "w": "But",
+   "s": 34.631,
+   "e": 34.78,
+   "beat": "dying"
+  },
+  {
+   "w": "Voyager",
+   "s": 34.854,
+   "e": 35.298,
+   "beat": "dying"
+  },
+  {
+   "w": "is",
+   "s": 35.372,
+   "e": 35.52,
+   "beat": "dying"
+  },
+  {
+   "w": "dying.",
+   "s": 35.594,
+   "e": 36.039,
+   "beat": "dying"
+  },
+  {
+   "w": "Its",
+   "s": 36.335,
+   "e": 36.483,
+   "beat": "dying"
+  },
+  {
+   "w": "plutonium",
+   "s": 36.557,
+   "e": 37.002,
+   "beat": "dying"
+  },
+  {
+   "w": "power",
+   "s": 37.076,
+   "e": 37.298,
+   "beat": "dying"
+  },
+  {
+   "w": "source",
+   "s": 37.446,
+   "e": 37.669,
+   "beat": "dying"
+  },
+  {
+   "w": "fades",
+   "s": 37.817,
+   "e": 38.039,
+   "beat": "dying"
+  },
+  {
+   "w": "by",
+   "s": 38.113,
+   "e": 38.187,
+   "beat": "dying"
+  },
+  {
+   "w": "about",
+   "s": 38.261,
+   "e": 38.483,
+   "beat": "dying"
+  },
+  {
+   "w": "four",
+   "s": 38.631,
+   "e": 38.854,
+   "beat": "dying"
+  },
+  {
+   "w": "watts",
+   "s": 38.928,
+   "e": 39.224,
+   "beat": "dying"
+  },
+  {
+   "w": "every",
+   "s": 39.372,
+   "e": 39.594,
+   "beat": "dying"
+  },
+  {
+   "w": "year.",
+   "s": 39.669,
+   "e": 39.965,
+   "beat": "dying"
+  },
+  {
+   "w": "So",
+   "s": 40.335,
+   "e": 40.557,
+   "beat": "instruments"
+  },
+  {
+   "w": "NASA",
+   "s": 40.78,
+   "e": 41.076,
+   "beat": "instruments"
+  },
+  {
+   "w": "is",
+   "s": 41.15,
+   "e": 41.298,
+   "beat": "instruments"
+  },
+  {
+   "w": "switching",
+   "s": 41.409,
+   "e": 41.594,
+   "beat": "instruments"
+  },
+  {
+   "w": "it",
+   "s": 41.631,
+   "e": 41.669,
+   "beat": "instruments"
+  },
+  {
+   "w": "off,",
+   "s": 41.743,
+   "e": 42.261,
+   "beat": "instruments"
+  },
+  {
+   "w": "piece",
+   "s": 42.335,
+   "e": 42.557,
+   "beat": "instruments"
+  },
+  {
+   "w": "by",
+   "s": 42.706,
+   "e": 42.854,
+   "beat": "instruments"
+  },
+  {
+   "w": "piece.",
+   "s": 43.039,
+   "e": 43.409,
+   "beat": "instruments"
+  },
+  {
+   "w": "By",
+   "s": 43.594,
+   "e": 43.669,
+   "beat": "instruments"
+  },
+  {
+   "w": "spring,",
+   "s": 43.743,
+   "e": 44.409,
+   "beat": "instruments"
+  },
+  {
+   "w": "seven",
+   "s": 44.557,
+   "e": 44.706,
+   "beat": "instruments"
+  },
+  {
+   "w": "of",
+   "s": 44.743,
+   "e": 44.78,
+   "beat": "instruments"
+  },
+  {
+   "w": "its",
+   "s": 44.854,
+   "e": 45.002,
+   "beat": "instruments"
+  },
+  {
+   "w": "ten",
+   "s": 45.076,
+   "e": 45.224,
+   "beat": "instruments"
+  },
+  {
+   "w": "instruments",
+   "s": 45.298,
+   "e": 45.743,
+   "beat": "instruments"
+  },
+  {
+   "w": "were",
+   "s": 45.817,
+   "e": 45.965,
+   "beat": "instruments"
+  },
+  {
+   "w": "already",
+   "s": 46.039,
+   "e": 46.335,
+   "beat": "instruments"
+  },
+  {
+   "w": "dark.",
+   "s": 46.409,
+   "e": 46.78,
+   "beat": "instruments"
+  },
+  {
+   "w": "Then,",
+   "s": 47.45,
+   "e": 47.969,
+   "beat": "silence"
+  },
+  {
+   "w": "in",
+   "s": 48.006,
+   "e": 48.043,
+   "beat": "silence"
+  },
+  {
+   "w": "October...",
+   "s": 48.117,
+   "e": 49.704,
+   "beat": "silence"
+  },
+  {
+   "w": "nothing.",
+   "s": 49.778,
+   "e": 50.148,
+   "beat": "silence"
+  },
+  {
+   "w": "No",
+   "s": 50.593,
+   "e": 50.667,
+   "beat": "silence"
+  },
+  {
+   "w": "signal.",
+   "s": 50.815,
+   "e": 51.185,
+   "beat": "silence"
+  },
+  {
+   "w": "Engineers",
+   "s": 51.556,
+   "e": 52.0,
+   "beat": "silence"
+  },
+  {
+   "w": "waited.",
+   "s": 52.074,
+   "e": 52.444,
+   "beat": "silence"
+  },
+  {
+   "w": "Hours",
+   "s": 52.815,
+   "e": 53.259,
+   "beat": "silence"
+  },
+  {
+   "w": "turned",
+   "s": 53.333,
+   "e": 53.481,
+   "beat": "silence"
+  },
+  {
+   "w": "into",
+   "s": 53.556,
+   "e": 53.704,
+   "beat": "silence"
+  },
+  {
+   "w": "days.",
+   "s": 53.852,
+   "e": 54.296,
+   "beat": "silence"
+  },
+  {
+   "w": "And",
+   "s": 55.243,
+   "e": 55.391,
+   "beat": "answer"
+  },
+  {
+   "w": "then...",
+   "s": 55.539,
+   "e": 56.131,
+   "beat": "answer"
+  },
+  {
+   "w": "it",
+   "s": 56.206,
+   "e": 56.28,
+   "beat": "answer"
+  },
+  {
+   "w": "answered.",
+   "s": 56.502,
+   "e": 56.798,
+   "beat": "answer"
+  },
+  {
+   "w": "A",
+   "s": 57.344,
+   "e": 57.419,
+   "beat": "answer"
+  },
+  {
+   "w": "backup",
+   "s": 57.493,
+   "e": 57.789,
+   "beat": "answer"
+  },
+  {
+   "w": "thruster",
+   "s": 57.863,
+   "e": 58.159,
+   "beat": "answer"
+  },
+  {
+   "w": "had",
+   "s": 58.233,
+   "e": 58.307,
+   "beat": "answer"
+  },
+  {
+   "w": "switched",
+   "s": 58.381,
+   "e": 58.678,
+   "beat": "answer"
+  },
+  {
+   "w": "on.",
+   "s": 58.789,
+   "e": 58.974,
+   "beat": "answer"
+  },
+  {
+   "w": "It",
+   "s": 59.196,
+   "e": 59.344,
+   "beat": "future"
+  },
+  {
+   "w": "may",
+   "s": 59.419,
+   "e": 59.493,
+   "beat": "future"
+  },
+  {
+   "w": "keep",
+   "s": 59.567,
+   "e": 59.715,
+   "beat": "future"
+  },
+  {
+   "w": "talking",
+   "s": 59.789,
+   "e": 60.085,
+   "beat": "future"
+  },
+  {
+   "w": "into",
+   "s": 60.159,
+   "e": 60.307,
+   "beat": "future"
+  },
+  {
+   "w": "the",
+   "s": 60.381,
+   "e": 60.456,
+   "beat": "future"
+  },
+  {
+   "w": "early",
+   "s": 60.53,
+   "e": 60.752,
+   "beat": "future"
+  },
+  {
+   "w": "2030s.",
+   "s": 60.826,
+   "e": 61.715,
+   "beat": "future"
+  },
+  {
+   "w": "Then",
+   "s": 61.863,
+   "e": 62.085,
+   "beat": "future"
+  },
+  {
+   "w": "it",
+   "s": 62.233,
+   "e": 62.307,
+   "beat": "future"
+  },
+  {
+   "w": "drifts",
+   "s": 62.381,
+   "e": 62.678,
+   "beat": "future"
+  },
+  {
+   "w": "on,",
+   "s": 62.789,
+   "e": 63.122,
+   "beat": "future"
+  },
+  {
+   "w": "and",
+   "s": 63.196,
+   "e": 63.27,
+   "beat": "future"
+  },
+  {
+   "w": "in",
+   "s": 63.381,
+   "e": 63.493,
+   "beat": "future"
+  },
+  {
+   "w": "forty",
+   "s": 63.604,
+   "e": 63.826,
+   "beat": "future"
+  },
+  {
+   "w": "thousand",
+   "s": 63.937,
+   "e": 64.233,
+   "beat": "future"
+  },
+  {
+   "w": "years,",
+   "s": 64.381,
+   "e": 64.826,
+   "beat": "future"
+  },
+  {
+   "w": "passes",
+   "s": 65.011,
+   "e": 65.196,
+   "beat": "future"
+  },
+  {
+   "w": "another",
+   "s": 65.27,
+   "e": 65.567,
+   "beat": "future"
+  },
+  {
+   "w": "star.",
+   "s": 65.641,
+   "e": 66.472,
+   "beat": "future"
+  },
+  {
+   "w": "The",
+   "s": 66.657,
+   "e": 66.731,
+   "beat": "cliff"
+  },
+  {
+   "w": "golden",
+   "s": 66.806,
+   "e": 67.102,
+   "beat": "cliff"
+  },
+  {
+   "w": "record",
+   "s": 67.25,
+   "e": 67.398,
+   "beat": "cliff"
+  },
+  {
+   "w": "was",
+   "s": 67.472,
+   "e": 67.62,
+   "beat": "cliff"
+  },
+  {
+   "w": "built",
+   "s": 67.694,
+   "e": 67.843,
+   "beat": "cliff"
+  },
+  {
+   "w": "to",
+   "s": 67.917,
+   "e": 67.991,
+   "beat": "cliff"
+  },
+  {
+   "w": "last",
+   "s": 68.065,
+   "e": 68.287,
+   "beat": "cliff"
+  },
+  {
+   "w": "a",
+   "s": 68.361,
+   "e": 68.509,
+   "beat": "cliff"
+  },
+  {
+   "w": "billion",
+   "s": 68.546,
+   "e": 68.88,
+   "beat": "cliff"
+  },
+  {
+   "w": "years.",
+   "s": 69.028,
+   "e": 69.694,
+   "beat": "cliff"
+  },
+  {
+   "w": "If",
+   "s": 69.769,
+   "e": 69.843,
+   "beat": "cliff"
+  },
+  {
+   "w": "someone",
+   "s": 69.991,
+   "e": 70.139,
+   "beat": "cliff"
+  },
+  {
+   "w": "finds",
+   "s": 70.287,
+   "e": 70.472,
+   "beat": "cliff"
+  },
+  {
+   "w": "it...",
+   "s": 70.509,
+   "e": 71.378,
+   "beat": "cliff"
+  },
+  {
+   "w": "what",
+   "s": 71.452,
+   "e": 71.526,
+   "beat": "cliff"
+  },
+  {
+   "w": "will",
+   "s": 71.563,
+   "e": 71.6,
+   "beat": "cliff"
+  },
+  {
+   "w": "they",
+   "s": 71.674,
+   "e": 71.822,
+   "beat": "cliff"
+  },
+  {
+   "w": "hear",
+   "s": 71.933,
+   "e": 72.044,
+   "beat": "cliff"
+  },
+  {
+   "w": "first?",
+   "s": 72.267,
+   "e": 73.198,
+   "beat": "cliff"
+  },
+  {
+   "w": "Part",
+   "s": 73.457,
+   "e": 73.606,
+   "beat": "cliff"
+  },
+  {
+   "w": "two.",
+   "s": 73.754,
+   "e": 74.272,
+   "beat": "cliff"
+  }
+ ]
+}

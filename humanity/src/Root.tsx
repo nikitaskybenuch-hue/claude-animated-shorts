@@ -11,6 +11,6 @@ export const Root: React.FC = () => (
     <Composition id="Humanity" component={Humanity} durationInFrames={1800} fps={30} width={1080} height={1920} />
     <Composition id="Episode1HQ" component={Episode1HQ} durationInFrames={1800} fps={30} width={1080} height={1920} />
     <Composition id="Episode2Rome" component={Episode2Rome} durationInFrames={(TL2 as any).frames} fps={30} width={1080} height={1920} />
-    <Composition id="Episode3Voyager" component={Episode3Voyager} durationInFrames={TOTAL3 * FPS3} fps={FPS3} width={1080} height={1920} />
+    <Composition id="Episode3Voyager" component={Episode3Voyager} durationInFrames={Math.round(TOTAL3 * FPS3)} fps={FPS3} width={1080} height={1920} />
   </>
 );

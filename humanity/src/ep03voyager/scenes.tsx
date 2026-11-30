@@ -1,6 +1,6 @@
 import React from 'react';
 import {Glow} from '../World';
-import {BEATS, C, wordAt} from './timeline';
+import {BEATS, C, wordAt, wordEnd, END_CARD, TOTAL} from './timeline';
 import {Probe, Earth, Jupiter, Saturn, Star8, Signal, Clock24, RecordDisc, Badge, InstrumentWindow, Battery, ControlRoom, Txt, clamp, lerp, ease, easeOut} from './art';
 
 type P = {t: number};
@@ -23,7 +23,7 @@ export const Hook: React.FC<P> = ({t}) => {
 };
 // 0:03 DISTANCE - counter locks at 25.9 billion km with a shake
 export const Distance: React.FC<P> = ({t}) => {
-  const b = beat('distance'); const start = b.a + 0.5, lock = b.a + 3.9; const v = 25.9 * ease(pr(t, start, lock));
+  const b = beat('distance'); const start = wordAt('distance', 'Voyager') + 0.35, lock = wordAt('distance', 'kilometers') + 0.2; const v = 25.9 * ease(pr(t, start, lock));
   const sh = t > lock ? Math.exp(-(t - lock) * 8) * Math.sin(t * 80) * 14 : 0;
   const pxp = lerp(300, 880, ease(pr(t, b.a, lock)));
   return (
@@ -39,9 +39,8 @@ export const Distance: React.FC<P> = ({t}) => {
 };
 // 0:08 LIGHT-DAY - a signal needs a whole day each way
 export const LightDay: React.FC<P> = ({t}) => {
-  const b = beat('lightday'); const t1 = b.a + 1.0, t2 = b.a + 3.4, t3 = b.a + 3.7, t4 = b.a + 6.1;
-  const hand = t < t3 ? ease(pr(t, t1, t2)) : ease(pr(t, t3, t4)); const going = t < t3;
-  const prog = going ? ease(pr(t, t1, t2)) : 1 - ease(pr(t, t3, t4));
+  const b = beat('lightday'); const t1 = wordAt('lightday', 'message'), t2 = wordEnd('lightday', 'tomorrow') + 0.2, t3 = wordAt('lightday', 'reply'), t4 = wordEnd('lightday', 'day') + 0.3;
+  const going = t < t3; const hand = going ? ease(pr(t, t1, t2)) : ease(pr(t, t3, t4)); const prog = going ? ease(pr(t, t1, t2)) : 1 - ease(pr(t, t3, t4));
   return (
     <g>
       <Txt x={540} y={300} size={72} spacing={6} op={easeOut(pr(t, b.a, b.a + 0.4))}>1 LIGHT-DAY</Txt>
@@ -55,8 +54,9 @@ export const LightDay: React.FC<P> = ({t}) => {
 };
 // 0:15 INTERSTELLAR - two planets, then the edge of the Sun's bubble
 export const Interstellar: React.FC<P> = ({t}) => {
-  const b = beat('interstellar'); const px = lerp(-160, 1240, ease(pr(t, b.a + 0.2, b.a + 6.2)));
-  const bubble = ease(pr(t, wordAt('interstellar', '2012') - 0.2, wordAt('interstellar', '2012') + 0.5));
+  const b = beat('interstellar'); const wj = wordAt('interstellar', 'Jupiter'), ws = wordAt('interstellar', 'Saturn');
+  const px = t < wj + 0.2 ? lerp(-160, 300, ease(pr(t, b.a, wj + 0.2))) : t < ws + 0.2 ? lerp(300, 700, ease(pr(t, wj + 0.2, ws + 0.2))) : lerp(700, 1240, ease(pr(t, ws + 0.2, b.b)));
+  const w12 = wordAt('interstellar', '2012'); const bubble = ease(pr(t, w12 - 0.2, w12 + 0.5));
   return (
     <g>
       <Jupiter x={300} y={560} r={150} /><Saturn x={700} y={800} r={95} />
@@ -80,20 +80,20 @@ export const Record: React.FC<P> = ({t}) => {
 };
 // 0:30 DYING - four watts lost every year
 export const Dying: React.FC<P> = ({t}) => {
-  const b = beat('dying'); const steps = [wordAt('dying', 'four'), wordAt('dying', 'four') + 0.9, wordAt('dying', 'four') + 1.8];
+  const b = beat('dying'); const steps = [wordAt('dying', 'four'), wordAt('dying', 'watts') + 0.1, wordAt('dying', 'year')];
   const n = steps.filter((s) => t >= s).length; const power = 1 - 0.28 * n - 0.1 * ease(pr(t, b.a, b.b));
   return (
     <g>
       <Probe x={540} y={700} s={0.95} power={Math.max(0.2, power)} t={t} />
       <Battery x={540} y={1060} level={0.8 - 0.2 * n + 0.2} />
-      {steps.map((s, i) => { const u = pr(t, s, s + 0.9); return u > 0 && u < 1 ? <Txt key={i} x={540} y={430 - u * 40} size={130} fill={C.goldHot} op={Math.sin(u * Math.PI) ** 0.5}>−4 W</Txt> : null; })}
-      <Txt x={540} y={1190} size={46} fill={C.gold} spacing={8} op={easeOut(pr(t, b.a + 3, b.a + 3.6))}>EVERY YEAR</Txt>
+      {steps.map((s, i) => { const u = pr(t, s, s + 0.8); return u > 0 && u < 1 ? <Txt key={i} x={540} y={430 - u * 40} size={130} fill={C.goldHot} op={Math.sin(u * Math.PI) ** 0.5}>−4 W</Txt> : null; })}
+      <Txt x={540} y={1190} size={46} fill={C.gold} spacing={8} op={easeOut(pr(t, wordAt('dying', 'every'), wordAt('dying', 'every') + 0.4))}>EVERY YEAR</Txt>
     </g>
   );
 };
 // 0:37 INSTRUMENTS - ten windows go dark, seven in total
 export const Instruments: React.FC<P> = ({t}) => {
-  const b = beat('instruments'); const offAt = (i: number) => b.a + 1.3 + i * 0.42; const off = [0, 1, 2, 3, 4, 5, 6].filter((i) => t >= offAt(i)).length;
+  const b = beat('instruments'); const first = wordAt('instruments', 'switching'), last = wordAt('instruments', 'dark') - 0.2; const offAt = (i: number) => lerp(first, last, i / 6); const off = [0, 1, 2, 3, 4, 5, 6].filter((i) => t >= offAt(i)).length;
   return (
     <g>
       <Txt x={540} y={330} size={56} fill={C.gold} spacing={10}>INSTRUMENTS</Txt>
@@ -104,7 +104,7 @@ export const Instruments: React.FC<P> = ({t}) => {
 };
 // 0:44 SILENCE - mission control waits
 export const Silence: React.FC<P> = ({t}) => {
-  const b = beat('silence'); const day = [wordAt('silence', 'Hours'), wordAt('silence', 'turned') + 0.3];
+  const b = beat('silence'); const day = [wordAt('silence', 'Hours'), wordAt('silence', 'days')];
   const ping = ((t - b.a) * 0.55) % 1;
   return (
     <g>
@@ -126,7 +126,7 @@ export const Answer: React.FC<P> = ({t}) => {
 };
 // 0:57 FUTURE - the 2030s, then 40,000 years to another star
 export const Future: React.FC<P> = ({t}) => {
-  const b = beat('future'); const yr = Math.round(lerp(2026, 2032, ease(pr(t, b.a + 0.2, b.a + 2.6)))); const f = ease(pr(t, wordAt('future', 'Then') - 0.2, b.b));
+  const b = beat('future'); const yr = Math.round(lerp(2026, 2032, ease(pr(t, wordAt('future', 'may'), wordAt('future', '2030s'))))); const f = ease(pr(t, wordAt('future', 'Then') - 0.2, b.b));
   const yrs = Math.round(40000 * ease(pr(t, wordAt('future', 'forty'), wordAt('future', 'passes') + 0.4)));
   return (
     <g>
@@ -137,16 +137,41 @@ export const Future: React.FC<P> = ({t}) => {
     </g>
   );
 };
-// 1:04 CLIFFHANGER - the last window flickers, the question forms
+// CLIFFHANGER - the golden record outlives the probe; a needle is about to drop
+const fmt = (n: number) => n.toLocaleString('en-US');
 export const Cliff: React.FC<P> = ({t}) => {
-  const b = beat('cliff'); const q = ease(pr(t, wordAt('cliff', 'tell'), wordAt('cliff', 'tell') + 0.4)); const flick = 0.5 + 0.5 * Math.sin(t * 17) * Math.sin(t * 5);
-  const pt = ease(pr(t, wordAt('cliff', 'Part'), wordAt('cliff', 'Part') + 0.35));
+  const b = beat('cliff'); const wBuilt = wordAt('cliff', 'built'), wY = wordAt('cliff', 'years'), wF = wordAt('cliff', 'finds'), wH = wordAt('cliff', 'hear'), wFirst = wordAt('cliff', 'first');
+  const yrs = Math.round(1e9 * ease(pr(t, wBuilt, wY + 0.35))); const orb = ease(pr(t, wF - 0.2, wH)); const arm = ease(pr(t, wH - 0.1, wH + 0.3)); const q = ease(pr(t, wFirst, wFirst + 0.35));
+  const dropped = t > wH + 0.2;
   return (
     <g>
-      {Array.from({length: 10}).map((_, i) => <InstrumentWindow key={i} i={i} t={t} x={540 + ((i % 5) - 2) * 120} y={330 + Math.floor(i / 5) * 140} on={i === 9 ? (t > b.a + 2.2 ? flick : 1) : 0} />)}
-      <Probe x={540} y={lerp(860, 780, ease(pr(t, b.a, b.b)))} s={lerp(0.75, 1.0, ease(pr(t, b.a, b.b)))} rot={lerp(-16, 0, ease(pr(t, b.a, b.a + 3)))} power={0.45} t={t} />
-      <Txt x={540} y={1090} size={190} op={q} fill={C.goldHot}>?</Txt>
-      {pt > 0 && <g opacity={pt} transform={`translate(0 ${(1 - pt) * 26})`}><Txt x={540} y={1200} size={56} spacing={12} fill={C.gold}>THE LAST SIGNAL</Txt></g>}
+      {Array.from({length: 16}).map((_, i) => <rect key={i} x={((i * 331 - t * (120 + (i % 4) * 60)) % 1500 + 1500) % 1500 - 200} y={90 + ((i * 197) % 1100)} width={60 + (i % 4) * 40} height={3} rx={1.5} fill={C.goldHot} opacity={0.18 + 0.12 * (i % 3)} />)}
+      <RecordDisc x={540} y={690} r={250} spin={t * 70} />
+      <g opacity={ease(pr(t, wBuilt, wBuilt + 0.4)) * (1 - ease(pr(t, END_CARD - 0.05, END_CARD + 0.3)))}><Txt x={540} y={1030} size={76} spacing={0}>{fmt(yrs)}</Txt><Txt x={540} y={1098} size={42} fill={C.gold} spacing={12}>YEARS</Txt></g>
+      {/* something far away begins to approach */}
+      {orb > 0 && <g opacity={orb}><Glow x={lerp(1120, 900, orb)} y={lerp(300, 380, orb)} r={lerp(30, 110, orb)} k="glowW" o={0.9} /><circle cx={lerp(1120, 900, orb)} cy={lerp(300, 380, orb)} r={lerp(4, 10, orb)} fill="#fffaf0" /></g>}
+      {/* tonearm drops onto the record */}
+      <g transform={`rotate(${lerp(-34, 0, arm)} 960 210)`}><line x1={960} y1={210} x2={600} y2={640} stroke="#8fa6e0" strokeWidth={14} strokeLinecap="round" /><rect x={560} y={622} width={64} height={30} rx={8} fill={C.goldHot} transform="rotate(-48 592 637)" /><circle cx={960} cy={210} r={26} fill="#0e2058" stroke={C.gold} strokeWidth={6} /></g>
+      {dropped && [0, 1, 2].map((i) => { const u = ((t - wH - 0.2) * 0.8 + i / 3) % 1; return <circle key={i} cx={540} cy={690} r={260 + u * 420} fill="none" stroke={C.goldHot} strokeWidth={6} opacity={(1 - u) * 0.55} />; })}
+      <Txt x={540} y={1262} size={150} op={q * (1 - ease(pr(t, END_CARD - 0.05, END_CARD + 0.3)))} fill={C.goldHot}>?</Txt>
+    </g>
+  );
+};
+// END CARD - Part 2 teaser + the other HUMANITY episodes
+export const EndCard: React.FC<P> = ({t}) => {
+  const k = ease(pr(t, END_CARD, END_CARD + 0.55)); if (k <= 0) return null; const k2 = easeOut(pr(t, END_CARD + 0.35, END_CARD + 0.9)); const pulse = 0.5 + 0.5 * Math.sin(t * 4);
+  const card = (x: number, tag: string, l1: string, l2: string, i: number) => (
+    <g transform={`translate(${x} ${1360 + (1 - k2) * 40})`} opacity={k2}><rect width={420} height={170} rx={26} fill="#07123a" stroke={C.gold} strokeWidth={5} /><Glow x={210} y={85} r={240} o={0.22} />
+      <Txt x={32} y={58} size={30} anchor="start" spacing={8} fill={C.gold}>{tag}</Txt><Txt x={32} y={106} size={34} anchor="start" spacing={1} fill={C.white}>{l1}</Txt><Txt x={32} y={146} size={34} anchor="start" spacing={1} fill={C.white}>{l2}</Txt>
+      <path d={`M 372 ${60} l 28 25 l -28 25 z`} fill={C.goldHot} opacity={0.6 + 0.4 * pulse} /></g>
+  );
+  return (
+    <g>
+      <rect x={-100} y={-100} width={1280} height={2120} fill={C.navy0} opacity={0.82 * k} />
+      <g opacity={k}><Txt x={540} y={330} size={50} fill={C.gold} spacing={14}>COMING NEXT</Txt><Txt x={540} y={500} size={168} spacing={6}>PART 2</Txt><Txt x={540} y={600} size={76} fill={C.gold} spacing={6}>THE FIRST SOUND</Txt>
+        <Txt x={540} y={1250} size={46} spacing={8} op={0.55 + 0.45 * pulse}>FOLLOW SO YOU DON'T MISS IT</Txt>
+        <Txt x={540} y={1330} size={34} fill={C.gold} spacing={12}>MORE FROM HUMANITY</Txt></g>
+      {card(70, 'EP 2', 'HOW ROME BUILT', 'AN EMPIRE', 0)}{card(590, 'EP 1', 'THE STORY OF', 'HUMANITY', 1)}
     </g>
   );
 };

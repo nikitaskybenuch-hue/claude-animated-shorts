@@ -16,3 +16,10 @@ Voice: ElevenLabs "Adrian - Cinematic History Storyteller" (`eQ3CIG9xw3bKocVQVkg
 | 1:04.5-1:10 | When the last instrument dies... what will Voyager tell us? Part two. | Unresolved suspended chord, no final note | One last radio blip that cuts off, then silence | Cliffhanger with a stated Part 2 |
 
 Open-loop chain: silent? (0:00) -> why 2-day delay? (0:08) -> what is on the record? (0:22) -> will it die? (0:30) -> will it answer? (0:44) -> what will it say at the end? (1:04).
+
+---
+## v3 (2026-11-30): voice + score + new ending (this is the delivered version)
+- Voice: ElevenLabs Adrian, one take (75.8 s), tempo-lifted 8% to 70.2 s, plus about 3.3 s of dramatic pauses. Word times come from the real transcript (`tools/ep03voyager/words_raw.json`), merged into `src/ep03voyager/timing.json` by `tools/ep03voyager/build.py`; picture, subtitles and sound all read it.
+- New ending (replaces "When the last instrument dies..."): "The golden record was built to last a billion years. If someone finds it... what will they hear first? Part two." On screen: the record spins under a counter to 1,000,000,000 YEARS, a distant light approaches, a tonearm drops on "hear", then the end card: PART 2 - THE FIRST SOUND, a follow prompt, and cards for Episode 2 and Episode 1.
+- Part 2 has a real, checkable answer: the first sound on the record is the spoken greeting by UN Secretary-General Kurt Waldheim (search-level verification).
+- New fact V14: "built to last a billion years" = designers' estimate of the record's useful life (NASA engineers / producer Timothy Ferris via search results); an engineering estimate, not a guarantee.

@@ -1,0 +1,137 @@
+[
+ {
+  "id": "hook",
+  "vo": "The farthest machine humans ever built… just went silent.",
+  "kw": [
+   "farthest",
+   "silent"
+  ],
+  "tr": "cut",
+  "music": "Sub-bass impact on frame 0, one cold sustained synth note.",
+  "sfx": "Radio static swells, hard cut to silence on 'silent'."
+ },
+ {
+  "id": "distance",
+  "vo": "Voyager 1. Launched in 1977. Now almost 26 billion kilometers from home.",
+  "kw": [
+   "Voyager",
+   "1977",
+   "26",
+   "billion"
+  ],
+  "tr": "whip",
+  "music": "84 BPM sub-bass heartbeat starts.",
+  "sfx": "Rising whoosh, counter ticks accelerate, thud when the number locks."
+ },
+ {
+  "id": "lightday",
+  "vo": "That's one light-day. A message sent today arrives tomorrow, and the reply takes another day.",
+  "kw": [
+   "light-day",
+   "tomorrow",
+   "another"
+  ],
+  "tr": "zoom",
+  "music": "Rising high-string line.",
+  "sfx": "Clock tick-tock, page flip, two sonar pings (send / return)."
+ },
+ {
+  "id": "interstellar",
+  "vo": "Built for Jupiter and Saturn, it kept going. In 2012, it became the first human-made object in interstellar space.",
+  "kw": [
+   "Jupiter",
+   "Saturn",
+   "2012",
+   "interstellar"
+  ],
+  "tr": "flash",
+  "music": "Brighter rising arpeggio.",
+  "sfx": "One whoosh per planet, soft bubble pop."
+ },
+ {
+  "id": "record",
+  "vo": "On its side: a golden record. Greetings in dozens of languages. Rain. A train. A kiss. Humanity's message in a bottle.",
+  "kw": [
+   "golden",
+   "record",
+   "kiss",
+   "bottle"
+  ],
+  "tr": "iris",
+  "music": "Warm solo piano melody (the beauty beat).",
+  "sfx": "Vinyl crackle, rain, train whistle and a soft kiss synced to each icon."
+ },
+ {
+  "id": "dying",
+  "vo": "But Voyager is dying. Its plutonium power source fades by about four watts every year.",
+  "kw": [
+   "dying",
+   "four",
+   "watts"
+  ],
+  "tr": "dip",
+  "music": "Piano cut off by a low drone, heartbeat returns.",
+  "sfx": "Power-down sweep, 'bzzt' on each minus-4-watt pop."
+ },
+ {
+  "id": "instruments",
+  "vo": "So NASA is switching it off, piece by piece. By spring, seven of its ten instruments were already dark.",
+  "kw": [
+   "switching",
+   "seven",
+   "dark"
+  ],
+  "tr": "glitch",
+  "music": "Tension riser, pitch climbing.",
+  "sfx": "Relay click for every window that goes dark."
+ },
+ {
+  "id": "silence",
+  "vo": "Then, in October… nothing. No signal. Engineers waited. Hours turned into days.",
+  "kw": [
+   "nothing",
+   "signal",
+   "days"
+  ],
+  "tr": "cut",
+  "music": "Drops to near silence: faint heartbeat only.",
+  "sfx": "One sonar ping with no echo, distant room hum."
+ },
+ {
+  "id": "answer",
+  "vo": "And then… it answered. A backup thruster had switched on.",
+  "kw": [
+   "answered",
+   "thruster"
+  ],
+  "tr": "whip",
+  "music": "Full release: strings swell, D minor lifts to D major.",
+  "sfx": "Rising whoosh into a bass drop, returning ping, crowd gasp."
+ },
+ {
+  "id": "future",
+  "vo": "It may keep talking into the early 2030s. Then it drifts on, and in forty thousand years, passes another star.",
+  "kw": [
+   "2030s",
+   "forty",
+   "thousand"
+  ],
+  "tr": "dip",
+  "music": "Hopeful, unresolved theme over a sustained high string.",
+  "sfx": "Time-lapse whoosh, faint star shimmer."
+ },
+ {
+  "id": "cliff",
+  "vo": "The golden record was built to last a billion years. If someone finds it… what will they hear first? Part two.",
+  "kw": [
+   "golden",
+   "billion",
+   "first",
+   "Part",
+   "two"
+  ],
+  "tr": "dip",
+  "music": "Suspended chord, a music-box motif that stops before it resolves.",
+  "sfx": "Needle drop, vinyl crackle, one last radio blip."
+ }
+]
