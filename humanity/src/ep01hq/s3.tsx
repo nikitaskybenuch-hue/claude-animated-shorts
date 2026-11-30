@@ -2,6 +2,7 @@ import React from 'react';
 import {Layer, GY, W, lerp, clamp, rngOf, sp} from '../theme';
 import {Ridge, Ground, Glow, Lamp, Building, genCity, Stars, Constellation} from '../World';
 import {Person, OUTFITS} from '../Person2';
+import {Strollers, ShopDoor} from '../shared/Strollers';
 import {M, EV, useT, Cam, NightSky, Fog, Motes, Rays, MFAR, MMID, MNEAR, e3, ei3, eio, pr} from './kit';
 
 type SP = {from: number};
@@ -114,9 +115,8 @@ export const Climax: React.FC<SP> = ({from}) => {
           {[60, 340, 620, 900].map((x, i) => <Lamp key={i} x={x} y={1500} h={330} t={t} kind="electric" />)}
           {[0, 1, 2, 3, 4, 5].map((i) => { const x = ((120 + i * 190 + lt * (i % 2 ? -92 : 80) + 4000) % 1600) - 260; const y = 1500 + (i % 3) * 52;
             return <g key={i} transform={`translate(${x} ${y})`}><rect x={-46} y={-20} width={92} height={22} rx={10} fill="#0a1640" /><rect x={-26} y={-32} width={52} height={16} rx={7} fill="#0a1640" /><ellipse cx={(i % 2 ? -1 : 1) * 46} cy={-8} rx={86} ry={14} fill="url(#glow)" opacity={0.85} /></g>; })}
-          {CROWD.map((c, i) => { const k = lt < c.a ? 0 : 1; if (!k) return null; const x = ((c.x + (lt - c.a) * (c.d > 0 ? 46 : -46) + 3000) % 1500) - 200;
-            return <Person key={i} x={x} y={1452 + (i % 3) * 20} s={1.12 + (i % 3) * 0.06} dir={c.d as 1 | -1} pose={i === 3 ? 'phone' : 'walk'} t={t} phase={i * 1.9} speed={5.2} alive light={0} body={OUTFITS[c.o].body} skin={OUTFITS[(c.o + 3) % 8].skin} hair={OUTFITS[c.o].hair}
-              outfit={i % 3 === 0 ? 'dress' : 'modern'} hairStyle={['short', 'long', 'bun', 'cap'][i % 4] as any} />; })}
+          <ShopDoor t={t} x={800} y={1452} s={1.05} seed={4} light={0} />
+          <Strollers t={t} y={1452} n={3} s={1.14} seed={11} v={90} light={0} styles={[{outfit: 'dress', hair: 'long'}, {outfit: 'modern', hair: 'short'}, {outfit: 'modern', hair: 'bun'}, {outfit: 'coat', hair: 'cap'}]} />
         </g>)}</Layer>
       </g>)}
       {lift > 0 && (<g>

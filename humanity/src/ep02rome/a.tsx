@@ -123,7 +123,7 @@ export const Legions: React.FC<SP> = ({from}) => {
         <rect x={-400} y={1396} width={W + 900} height={170} fill="#0d1d54" />
         {Array.from({length: 14}).map((_, i) => <rect key={i} x={((i * 150 + drift(1)) % 1700 + 1700) % 1700 - 300} y={1470} width={80} height={5} rx={2} fill="#ffd98a" opacity={0.28} />)}
         {rows.map((r) => Array.from({length: 7}).map((_, c) => { const x = 130 + c * 128 - r * 22; const y = 1420 + r * 34;
-          return <Legionary key={`${r}-${c}`} x={x} y={y} s={0.78 + r * 0.04} dir={1} t={t} phase={c * 0.9 + r * 1.7} speed={4.6} light={1} />; }))}
+          return <Legionary key={`${r}-${c}`} x={x} y={y} s={0.78 + r * 0.04} dir={1} t={t} phase={c * 0.9 + r * 1.7} speed={4.6} ground={70} light={1} />; }))}
         <Eagle x={620} y={1448} s={1.15} t={t} />
         <Motes t={t} n={18} seed={13} y0={900} y1={1450} rise={12} op={0.7} />
       </Layer>

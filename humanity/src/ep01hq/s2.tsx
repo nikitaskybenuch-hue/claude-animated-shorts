@@ -2,6 +2,7 @@ import React from 'react';
 import {Layer, GY, W, lerp, clamp, rngOf, sp} from '../theme';
 import {Ridge, Ground, Glow, Lamp, Building, genCity, Fire} from '../World';
 import {Person, OUTFITS} from '../Person2';
+import {Strollers, ShopDoor} from '../shared/Strollers';
 import {M, EV, useT, Cam, NightSky, Fog, Motes, Rays, Grass, e3, ei3, eio, pr} from './kit';
 
 type SP = {from: number};
@@ -49,8 +50,7 @@ export const City: React.FC<SP> = ({from}) => {
       <Layer par={1}>
         <Ground y={1420} />
         {[110, 300, 480, 1010, 1180].map((x, i) => <Lamp key={i} x={x} y={1440} h={150} t={t} kind="torch" flick on={sp(t, r0 + 1.2 + i * 0.2, r0 + 1.8 + i * 0.2)} />)}
-        {[0, 1, 2, 3].map((i) => { const x = ((760 + i * 230 + lt * (i % 2 ? -38 : 34) + 3000) % 1500) - 200;
-          return <Person key={i} x={x} y={1458 + (i % 2) * 22} s={1.05} dir={i % 2 ? -1 : 1} pose="walk" t={t} phase={i * 1.4} speed={5} alive light={1} body={OUTFITS[(i + 2) % 8].body} skin={OUTFITS[(i + 2) % 8].skin} outfit={i % 2 ? 'robe' : 'tunic'} hairStyle={i % 2 ? 'long' : 'short'} />; })}
+        <Strollers t={t} y={1458} n={2} s={1.05} seed={7} v={92} styles={[{outfit: 'tunic', hair: 'short'}, {outfit: 'robe', hair: 'long'}]} />
         {/* the scribe and the clay tablet */}
         <rect x={tab.x - tab.w / 2} y={tab.y - tab.h / 2} width={tab.w} height={tab.h} rx={16} fill="#2a3f80" stroke="#ffd98a" strokeWidth={2} strokeOpacity={0.5 * wp} transform={`rotate(-4 ${tab.x} ${tab.y})`} />
         <g transform={`rotate(-4 ${tab.x} ${tab.y})`}>
@@ -116,8 +116,7 @@ export const Press: React.FC<SP> = ({from}) => {
           </g>
           <path d={`M ${WX} ${WY + WH} L ${WX} ${WY + 60} A 85 60 0 0 1 ${WX + WW} ${WY + 60} L ${WX + WW} ${WY + WH} Z`} fill="none" stroke="#0a1740" strokeWidth={9} />
           {[130, 330, 700, 880, 1060].map((x, i) => <Lamp key={i} x={x} y={GY + 36} h={175} t={t} kind="gas" flick />)}
-          {[0, 1, 2].map((i) => { const x = ((50 + i * 460 + lt * (i % 2 ? -36 : 31) + 3000) % 1500) - 200;
-            return <Person key={i} x={x} y={GY + 100 + (i % 2) * 34} s={1.12} dir={i % 2 ? -1 : 1} pose="walk" t={t} phase={i * 1.7} speed={5} alive light={1} body={OUTFITS[i + 3].body} skin={OUTFITS[i + 3].skin} outfit={i === 1 ? 'robe' : 'coat'} hairStyle={i % 2 ? 'tophat' : 'hat'} />; })}
+          <Strollers t={t} y={GY + 100} n={1} s={1.12} seed={9} v={90} styles={[{outfit: 'coat', hair: 'tophat'}, {outfit: 'robe', hair: 'hat'}]} />
           <Motes t={t} n={14} seed={19} y0={900} y1={1450} rise={10} op={0.7} />
         </Layer>
         <Layer par={1}>{pages}</Layer>

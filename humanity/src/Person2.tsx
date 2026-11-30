@@ -7,7 +7,7 @@ export type PersonProps = {
   body?: string; skin?: string; hair?: string; hairStyle?: 'none' | 'short' | 'bun' | 'long' | 'cap' | 'hood' | 'tophat' | 'hat' | 'helmet' | 'crest' | 'laurel';
   outfit?: 'tunic' | 'fur' | 'robe' | 'coat' | 'dress' | 'modern' | 'toga' | 'armor'; light?: 1 | -1 | 0; rim?: number; speed?: number; back?: boolean;
   // v2 additions (all optional, default = v1 look): expressive life + smooth posing
-  alive?: boolean; mouth?: 'smile' | 'open' | 'o' | 'flat'; look?: number; headTilt?: number; sitK?: number; armsOv?: [[number, number], [number, number]]; leanOv?: number; ghost?: boolean;
+  alive?: boolean; mouth?: 'smile' | 'open' | 'o' | 'flat'; look?: number; headTilt?: number; sitK?: number; armsOv?: [[number, number], [number, number]]; leanOv?: number; ghost?: boolean; ground?: number;
 };
 const P = (a: number, l: number, x: number, y: number): [number, number] => [x + Math.sin(a) * l, y + Math.cos(a) * l];
 const poly = (pts: [number, number][]) => pts.map((p) => p.join(',')).join(' ');
@@ -15,12 +15,12 @@ const poly = (pts: [number, number][]) => pts.map((p) => p.join(',')).join(' ');
 // Minimalist 2D cartoon person: feet at (0,0), ~200 units tall. Flat shapes, golden rim light.
 export const Person: React.FC<PersonProps> = ({
   x, y, s = 1, dir = 1, pose = 'stand', t, phase = 0, body = '#3d5399', skin = '#e9b98c', hair = '#14142b',
-  hairStyle = 'short', outfit = 'tunic', light = 0, rim = 0.85, speed = 7, back = false, alive = false, mouth, look = 0, headTilt = 0, sitK = 0, armsOv, leanOv,
+  hairStyle = 'short', outfit = 'tunic', light = 0, rim = 0.85, speed = 7, back = false, alive = false, mouth, look = 0, headTilt = 0, sitK = 0, armsOv, leanOv, ground = 0,
 }) => {
   let hipY = -96, lean = 0, bob = 0;
   let legs: [number, number][] = [[0, 0], [0, 0]];
   let arms: [number, number][] = [[0.12, 0.1], [-0.12, 0.1]]; // [shoulder angle from down, elbow extra bend]
-  const ph = t * speed + phase;
+  const ph = pose === 'walk' ? (Math.PI * (x * dir + ground * t)) / (94 * s) + phase : t * speed + phase;   // gait locked to distance walked: feet never skate
   if (pose === 'walk') {
     bob = -Math.abs(Math.sin(ph)) * 5; lean = 0.05;
     const l = (p: number): [number, number] => [0.55 * Math.sin(p), 0.12 + 0.85 * Math.max(0, Math.cos(p))];

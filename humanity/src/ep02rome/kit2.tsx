@@ -142,11 +142,11 @@ export const Eagle: React.FC<{x: number; y: number; s?: number; t?: number}> = (
     <rect x={-14} y={-110} width={28} height={7} fill="#c9a24a" /><rect x={-10} y={-84} width={20} height={6} fill="#c9a24a" />
   </g>
 );
-export const Legionary: React.FC<{x: number; y: number; s?: number; dir?: 1 | -1; t: number; phase?: number; walk?: boolean; shield?: boolean; spear?: boolean; light?: 1 | -1 | 0; speed?: number; look?: number; body?: string; shieldCol?: string}> = ({x, y, s = 1, dir = 1, t, phase = 0, walk = true, shield = true, spear = true, light = 0, speed = 5, look = 0, body = '#6a2a30', shieldCol = '#5a2228'}) => {
+export const Legionary: React.FC<{x: number; y: number; s?: number; dir?: 1 | -1; t: number; phase?: number; walk?: boolean; shield?: boolean; spear?: boolean; light?: 1 | -1 | 0; speed?: number; look?: number; body?: string; shieldCol?: string; ground?: number}> = ({x, y, s = 1, dir = 1, t, phase = 0, walk = true, shield = true, spear = true, light = 0, speed = 5, look = 0, ground = 0, body = '#6a2a30', shieldCol = '#5a2228'}) => {
   const sw = Math.sin(t * speed + phase);
   return (
     <g>
-      <Person x={x} y={y} s={s} dir={dir} pose={walk ? 'walk' : 'stand'} t={t} phase={phase} speed={speed} alive light={light} body={body} skin="#d7a177" outfit="armor" hairStyle="crest" look={look} />
+      <Person x={x} y={y} s={s} dir={dir} pose={walk ? 'walk' : 'stand'} t={t} phase={phase} speed={speed} ground={ground} alive light={light} body={body} skin="#d7a177" outfit="armor" hairStyle="crest" look={look} />
       {spear && <line x1={x + dir * 20 * s} y1={y - 80 * s} x2={x + dir * 34 * s} y2={y - 235 * s} stroke="#8a6a2a" strokeWidth={4 * s} strokeLinecap="round" />}
       {shield && <g transform={`translate(${x - dir * 6 * s} ${y - 112 * s + (walk ? Math.abs(sw) * -3 * s : 0)}) scale(${s}) `}><rect x={-20 * (dir === 1 ? 0 : 1) - (dir === 1 ? 4 : 0)} y={-16} width={30} height={72} rx={8} fill={shieldCol} stroke="#e8c76a" strokeWidth={3.2} /><circle cx={-20 * (dir === 1 ? 0 : 1) - (dir === 1 ? 4 : 0) + 15} cy={20} r={6} fill="#e8c76a" /></g>}
     </g>

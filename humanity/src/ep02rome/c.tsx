@@ -60,8 +60,8 @@ export const Civil: React.FC<SP> = ({from}) => {
         <Layer par={0.6}><Ridge seed={163} base={1335} amp={80} color="#0c1f58" rough={0.8} /></Layer>
         <Layer par={1}>
           <Ground y={1400} /><rect x={-400} y={1400} width={W + 900} height={170} fill="#0d1d54" />
-          {Array.from({length: 12}).map((_, i) => { const row = i % 3, c = Math.floor(i / 3); const x = 160 + c * 64 - row * 18 + lerp(0, 230, clash); return <Legionary key={i} x={x} y={1450 + row * 26} s={0.84} dir={1} t={t} phase={i} walk={clash < 0.9} light={1} />; })}
-          {Array.from({length: 12}).map((_, i) => { const row = i % 3, c = Math.floor(i / 3); const x = 920 - c * 64 + row * 18 - lerp(0, 230, clash); return <Legionary key={i} x={x} y={1450 + row * 26} s={0.84} dir={-1} t={t} phase={i + 3} walk={clash < 0.9} light={1} body="#2a4a6a" shieldCol="#1c3550" />; })}
+          {Array.from({length: 12}).map((_, i) => { const row = i % 3, c = Math.floor(i / 3); const x = 160 + c * 64 - row * 18 + lerp(0, 230, clash); return <Legionary key={i} x={x} y={1450 + row * 26} s={0.84} dir={1} t={t} phase={i} walk={clash > 0.02 && clash < 0.9} light={1} />; })}
+          {Array.from({length: 12}).map((_, i) => { const row = i % 3, c = Math.floor(i / 3); const x = 920 - c * 64 + row * 18 - lerp(0, 230, clash); return <Legionary key={i} x={x} y={1450 + row * 26} s={0.84} dir={-1} t={t} phase={i + 3} walk={clash > 0.02 && clash < 0.9} light={1} body="#2a4a6a" shieldCol="#1c3550" />; })}
           <Glow x={540} y={1370} r={420 * clash} o={0.5 * clash} />
           {Array.from({length: 10}).map((_, i) => { const q = rngOf(i * 7 + 1); return <circle key={i} cx={420 + q() * 240} cy={1380 - q() * 80} r={30 + 50 * clash} fill="#9a8a5a" opacity={0.16 * clash} />; })}
           <Motes t={t} n={24} seed={27} y0={1000} y1={1450} rise={26} op={0.9} x0={300} x1={800} />

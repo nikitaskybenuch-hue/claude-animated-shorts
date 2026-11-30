@@ -2,6 +2,7 @@ import React from 'react';
 import {Layer, GY, W, lerp, clamp, rngOf} from '../theme';
 import {Ridge, Ground, Fire, Glow, Lamp, Building} from '../World';
 import {Person, OUTFITS} from '../Person2';
+import {Strollers, ShopDoor} from '../shared/Strollers';
 import {M, EV, useT, Cam, NightSky, Hut, MFAR, MMID, MNEAR, Grass, Fog, Motes, Rays, e3, ei3, eio, pr} from './kit';
 import {sp} from '../theme';
 
@@ -52,8 +53,7 @@ export const Open: React.FC<SP> = ({from}) => {
               return <g key={i} transform={`translate(${x} ${y})`}><rect x={-46} y={-20} width={92} height={22} rx={10} fill="#0a1640" /><rect x={-26} y={-32} width={52} height={16} rx={7} fill="#0a1640" />
                 <ellipse cx={c.dir * 46} cy={-8} rx={80} ry={14} fill="url(#glow)" opacity={0.8} /><circle cx={c.dir * 44} cy={-9} r={4} fill="#fff6d8" /><circle cx={-c.dir * 44} cy={-9} r={4} fill="#ff7a3a" /></g>; })}
             {[60, 340, 620, 900].map((x, i) => <Lamp key={i} x={x} y={1500} h={330} t={t} kind="electric" />)}
-            {Array.from({length: 5}).map((_, i) => { const x = ((60 + i * 260 + t * (i % 2 ? -34 : 30) + 3000) % 1500) - 200;
-              return <Person key={i} x={x} y={1440 + (i % 2) * 24} s={0.95} dir={i % 2 ? -1 : 1} pose="walk" t={t} phase={i * 1.7} speed={5} alive body={OUTFITS[i % 8].body} skin={OUTFITS[i % 8].skin} outfit="modern" hairStyle={['short', 'long', 'bun'][i % 3] as any} />; })}
+            <Strollers t={t} y={1440} n={3} s={0.95} seed={5} v={98} />
           </g>)}
         {/* firelit grass world */}
         {t > f0 - 0.2 && <Fire x={540} y={1352} s={fireS} t={t} glow={e3(pr(t, f0, f0 + 1.6))} />}

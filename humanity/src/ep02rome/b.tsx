@@ -64,8 +64,8 @@ export const Battle: React.FC<SP> = ({from}) => {
       <Layer par={1}>
         <Ground y={1396} /><rect x={-400} y={1396} width={W + 900} height={170} fill="#0d1d54" />
         {romans.map((q, i) => { const adv = lerp(0, 150, clash); const dead = clamp((clash - q.die) * 3.2); if (dead >= 1) return null;
-          return <g key={i} opacity={1 - dead}><Legionary x={q.x + adv} y={q.y} s={0.74} dir={1} t={t} phase={i} walk={clash < 0.5} light={1} /></g>; })}
-        {carth.map((q, i) => { const adv = lerp(0, 190, clash) + (i % 6 > 3 ? lerp(0, 110, clash) : 0); return <Carthaginian key={i} x={q.x - adv} y={q.y} s={0.78} dir={-1} t={t} phase={i * 0.8} walk={clash < 0.6} light={1} />; })}
+          return <g key={i} opacity={1 - dead}><Legionary x={q.x + adv} y={q.y} s={0.74} dir={1} t={t} phase={i} walk={clash > 0.02 && clash < 0.5} light={1} /></g>; })}
+        {carth.map((q, i) => { const adv = lerp(0, 190, clash) + (i % 6 > 3 ? lerp(0, 110, clash) : 0); return <Carthaginian key={i} x={q.x - adv} y={q.y} s={0.78} dir={-1} t={t} phase={i * 0.8} walk={clash > 0.02 && clash < 0.6} light={1} />; })}
         <Elephant x={1060 - lerp(0, 160, clash)} y={1400} s={0.72} dir={-1} t={t} phase={2} />
         {/* dust of the fighting; the army disappears into it */}
         {Array.from({length: 16}).map((_, i) => { const q = rngOf(i * 11 + 3); const cx = 360 + q() * 420 + Math.sin(t * 2 + i) * 12; const k = clamp(clash * 1.6 - q() * 0.5); return <circle key={i} cx={cx} cy={1400 - q() * 90} r={34 + 42 * k} fill="#6a6a7a" opacity={0.15 * k * (1 - 0.3 * q())} />; })}
