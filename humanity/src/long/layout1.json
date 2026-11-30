@@ -1,0 +1,1732 @@
+{
+ "total": 107.66666666666667,
+ "audio": "long/ep1.wav",
+ "words": [
+  {
+   "w": "More",
+   "s": 0.5,
+   "e": 0.74,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "than",
+   "s": 0.86,
+   "e": 0.98,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "half",
+   "s": 1.06,
+   "e": 1.3,
+   "beat": "open",
+   "key": true
+  },
+  {
+   "w": "of",
+   "s": 1.42,
+   "e": 1.54,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "all",
+   "s": 1.62,
+   "e": 1.78,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "humans",
+   "s": 1.86,
+   "e": 2.34,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "now",
+   "s": 2.42,
+   "e": 2.66,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "live",
+   "s": 2.74,
+   "e": 2.82,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "in",
+   "s": 2.86,
+   "e": 2.9,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "cities.",
+   "s": 3.06,
+   "e": 4.44,
+   "beat": "open",
+   "key": true
+  },
+  {
+   "w": "For",
+   "s": 4.52,
+   "e": 4.6,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "almost",
+   "s": 4.68,
+   "e": 5.0,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "our",
+   "s": 5.08,
+   "e": 5.16,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "entire",
+   "s": 5.24,
+   "e": 5.8,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "history...",
+   "s": 5.88,
+   "e": 6.84,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "not",
+   "s": 6.96,
+   "e": 7.08,
+   "beat": "open",
+   "key": true
+  },
+  {
+   "w": "one",
+   "s": 7.16,
+   "e": 7.24,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "of",
+   "s": 7.32,
+   "e": 7.4,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "us",
+   "s": 7.52,
+   "e": 7.64,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "did.",
+   "s": 7.76,
+   "e": 9.14,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "For",
+   "s": 9.22,
+   "e": 9.3,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "about",
+   "s": 9.46,
+   "e": 9.62,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "three",
+   "s": 9.7,
+   "e": 9.86,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "hundred",
+   "s": 10.02,
+   "e": 10.26,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "thousand",
+   "s": 10.5,
+   "e": 10.9,
+   "beat": "open",
+   "key": true
+  },
+  {
+   "w": "years,",
+   "s": 10.98,
+   "e": 11.54,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "we",
+   "s": 11.62,
+   "e": 11.7,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "lived",
+   "s": 11.753,
+   "e": 11.86,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "in",
+   "s": 11.94,
+   "e": 12.1,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "small",
+   "s": 12.26,
+   "e": 12.42,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "bands...",
+   "s": 12.5,
+   "e": 13.3,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "with",
+   "s": 13.38,
+   "e": 13.46,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "only",
+   "s": 13.54,
+   "e": 13.78,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "a",
+   "s": 13.9,
+   "e": 14.02,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "fire",
+   "s": 14.22,
+   "e": 14.42,
+   "beat": "open",
+   "key": true
+  },
+  {
+   "w": "against",
+   "s": 14.5,
+   "e": 14.82,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 14.9,
+   "e": 14.98,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "dark.",
+   "s": 15.14,
+   "e": 16.16,
+   "beat": "open",
+   "key": true
+  },
+  {
+   "w": "But",
+   "s": 16.45,
+   "e": 16.604,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "even",
+   "s": 16.681,
+   "e": 16.912,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "then,",
+   "s": 16.988,
+   "e": 17.527,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "we",
+   "s": 17.604,
+   "e": 17.681,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "were",
+   "s": 17.796,
+   "e": 17.912,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "more",
+   "s": 17.988,
+   "e": 18.219,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "than",
+   "s": 18.296,
+   "e": 18.373,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "survivors.",
+   "s": 18.45,
+   "e": 19.335,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "At",
+   "s": 19.527,
+   "e": 19.604,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "least",
+   "s": 19.681,
+   "e": 19.912,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "45,000",
+   "s": 19.988,
+   "e": 21.142,
+   "beat": "n_e1A",
+   "key": true
+  },
+  {
+   "w": "years",
+   "s": 21.219,
+   "e": 21.45,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "ago,",
+   "s": 21.565,
+   "e": 21.912,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "someone",
+   "s": 21.988,
+   "e": 22.296,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "painted",
+   "s": 22.373,
+   "e": 22.604,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "an",
+   "s": 22.681,
+   "e": 22.835,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "animal",
+   "s": 22.912,
+   "e": 23.219,
+   "beat": "n_e1A",
+   "key": true
+  },
+  {
+   "w": "on",
+   "s": 23.296,
+   "e": 23.373,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "a",
+   "s": 23.45,
+   "e": 23.527,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "cave",
+   "s": 23.565,
+   "e": 23.835,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "wall",
+   "s": 23.95,
+   "e": 24.065,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "in",
+   "s": 24.142,
+   "e": 24.219,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "Indonesia.",
+   "s": 24.296,
+   "e": 25.296,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "The",
+   "s": 25.412,
+   "e": 25.527,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "oldest",
+   "s": 25.604,
+   "e": 25.912,
+   "beat": "n_e1A",
+   "key": true
+  },
+  {
+   "w": "known",
+   "s": 25.988,
+   "e": 26.219,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "painting",
+   "s": 26.373,
+   "e": 26.681,
+   "beat": "n_e1A",
+   "key": true
+  },
+  {
+   "w": "of",
+   "s": 26.719,
+   "e": 26.758,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "an",
+   "s": 26.835,
+   "e": 26.912,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "animal",
+   "s": 26.988,
+   "e": 27.373,
+   "beat": "n_e1A",
+   "key": true
+  },
+  {
+   "w": "on",
+   "s": 27.45,
+   "e": 27.604,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "Earth.",
+   "s": 27.758,
+   "e": 28.296,
+   "beat": "n_e1A",
+   "key": false
+  },
+  {
+   "w": "Then,",
+   "s": 29.019,
+   "e": 29.499,
+   "beat": "open",
+   "key": false
+  },
+  {
+   "w": "about",
+   "s": 29.659,
+   "e": 29.819,
+   "beat": "farm",
+   "key": false
+  },
+  {
+   "w": "eleven",
+   "s": 29.939,
+   "e": 30.139,
+   "beat": "farm",
+   "key": false
+  },
+  {
+   "w": "thousand",
+   "s": 30.379,
+   "e": 30.699,
+   "beat": "farm",
+   "key": true
+  },
+  {
+   "w": "years",
+   "s": 30.779,
+   "e": 30.939,
+   "beat": "farm",
+   "key": false
+  },
+  {
+   "w": "ago,",
+   "s": 31.019,
+   "e": 31.499,
+   "beat": "farm",
+   "key": false
+  },
+  {
+   "w": "we",
+   "s": 31.579,
+   "e": 31.659,
+   "beat": "farm",
+   "key": false
+  },
+  {
+   "w": "began",
+   "s": 31.739,
+   "e": 31.899,
+   "beat": "farm",
+   "key": false
+  },
+  {
+   "w": "to",
+   "s": 31.979,
+   "e": 32.139,
+   "beat": "farm",
+   "key": false
+  },
+  {
+   "w": "farm.",
+   "s": 32.339,
+   "e": 33.139,
+   "beat": "farm",
+   "key": true
+  },
+  {
+   "w": "Villages",
+   "s": 33.219,
+   "e": 33.699,
+   "beat": "farm",
+   "key": false
+  },
+  {
+   "w": "grew.",
+   "s": 33.739,
+   "e": 34.339,
+   "beat": "farm",
+   "key": false
+  },
+  {
+   "w": "And",
+   "s": 34.419,
+   "e": 34.499,
+   "beat": "city",
+   "key": false
+  },
+  {
+   "w": "more",
+   "s": 34.579,
+   "e": 34.659,
+   "beat": "city",
+   "key": false
+  },
+  {
+   "w": "than",
+   "s": 34.779,
+   "e": 34.899,
+   "beat": "city",
+   "key": false
+  },
+  {
+   "w": "five",
+   "s": 34.979,
+   "e": 35.219,
+   "beat": "city",
+   "key": false
+  },
+  {
+   "w": "thousand",
+   "s": 35.379,
+   "e": 35.619,
+   "beat": "city",
+   "key": true
+  },
+  {
+   "w": "years",
+   "s": 35.699,
+   "e": 35.859,
+   "beat": "city",
+   "key": false
+  },
+  {
+   "w": "ago,",
+   "s": 35.939,
+   "e": 36.339,
+   "beat": "city",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 36.459,
+   "e": 36.579,
+   "beat": "city",
+   "key": false
+  },
+  {
+   "w": "first",
+   "s": 36.739,
+   "e": 36.899,
+   "beat": "city",
+   "key": false
+  },
+  {
+   "w": "cities",
+   "s": 36.979,
+   "e": 37.299,
+   "beat": "city",
+   "key": true
+  },
+  {
+   "w": "rose,",
+   "s": 37.379,
+   "e": 37.939,
+   "beat": "city",
+   "key": false
+  },
+  {
+   "w": "in",
+   "s": 37.979,
+   "e": 38.019,
+   "beat": "city",
+   "key": false
+  },
+  {
+   "w": "Mesopotamia...",
+   "s": 38.099,
+   "e": 39.219,
+   "beat": "city",
+   "key": false
+  },
+  {
+   "w": "and",
+   "s": 39.299,
+   "e": 39.379,
+   "beat": "city",
+   "key": false
+  },
+  {
+   "w": "writing",
+   "s": 39.459,
+   "e": 39.939,
+   "beat": "city",
+   "key": true
+  },
+  {
+   "w": "soon",
+   "s": 40.059,
+   "e": 40.179,
+   "beat": "city",
+   "key": false
+  },
+  {
+   "w": "followed.",
+   "s": 40.259,
+   "e": 41.259,
+   "beat": "city",
+   "key": false
+  },
+  {
+   "w": "Around",
+   "s": 41.589,
+   "e": 41.973,
+   "beat": "n_e1B",
+   "key": false
+  },
+  {
+   "w": "4,500",
+   "s": 42.05,
+   "e": 42.82,
+   "beat": "n_e1B",
+   "key": true
+  },
+  {
+   "w": "years",
+   "s": 42.896,
+   "e": 43.127,
+   "beat": "n_e1B",
+   "key": false
+  },
+  {
+   "w": "ago,",
+   "s": 43.204,
+   "e": 43.743,
+   "beat": "n_e1B",
+   "key": false
+  },
+  {
+   "w": "Egyptians",
+   "s": 43.82,
+   "e": 44.358,
+   "beat": "n_e1B",
+   "key": false
+  },
+  {
+   "w": "built",
+   "s": 44.435,
+   "e": 44.589,
+   "beat": "n_e1B",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 44.666,
+   "e": 44.743,
+   "beat": "n_e1B",
+   "key": false
+  },
+  {
+   "w": "Great",
+   "s": 44.82,
+   "e": 45.05,
+   "beat": "n_e1B",
+   "key": false
+  },
+  {
+   "w": "Pyramid",
+   "s": 45.127,
+   "e": 45.512,
+   "beat": "n_e1B",
+   "key": true
+  },
+  {
+   "w": "of",
+   "s": 45.589,
+   "e": 45.666,
+   "beat": "n_e1B",
+   "key": false
+  },
+  {
+   "w": "Giza.",
+   "s": 45.743,
+   "e": 46.435,
+   "beat": "n_e1B",
+   "key": false
+  },
+  {
+   "w": "For",
+   "s": 46.666,
+   "e": 46.82,
+   "beat": "n_e1B",
+   "key": false
+  },
+  {
+   "w": "almost",
+   "s": 47.012,
+   "e": 47.204,
+   "beat": "n_e1B",
+   "key": false
+  },
+  {
+   "w": "four",
+   "s": 47.358,
+   "e": 47.512,
+   "beat": "n_e1B",
+   "key": false
+  },
+  {
+   "w": "thousand",
+   "s": 47.743,
+   "e": 48.127,
+   "beat": "n_e1B",
+   "key": false
+  },
+  {
+   "w": "years,",
+   "s": 48.281,
+   "e": 48.896,
+   "beat": "n_e1B",
+   "key": false
+  },
+  {
+   "w": "nothing",
+   "s": 48.973,
+   "e": 49.358,
+   "beat": "n_e1B",
+   "key": false
+  },
+  {
+   "w": "humans",
+   "s": 49.473,
+   "e": 49.743,
+   "beat": "n_e1B",
+   "key": false
+  },
+  {
+   "w": "built",
+   "s": 49.82,
+   "e": 50.05,
+   "beat": "n_e1B",
+   "key": false
+  },
+  {
+   "w": "stood",
+   "s": 50.127,
+   "e": 50.358,
+   "beat": "n_e1B",
+   "key": false
+  },
+  {
+   "w": "taller.",
+   "s": 50.435,
+   "e": 51.127,
+   "beat": "n_e1B",
+   "key": true
+  },
+  {
+   "w": "Around",
+   "s": 51.882,
+   "e": 52.042,
+   "beat": "press",
+   "key": false
+  },
+  {
+   "w": "fourteen",
+   "s": 52.122,
+   "e": 52.442,
+   "beat": "press",
+   "key": false
+  },
+  {
+   "w": "fifty,",
+   "s": 52.682,
+   "e": 53.162,
+   "beat": "press",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 53.242,
+   "e": 53.322,
+   "beat": "press",
+   "key": false
+  },
+  {
+   "w": "printing",
+   "s": 53.402,
+   "e": 53.722,
+   "beat": "press",
+   "key": false
+  },
+  {
+   "w": "press",
+   "s": 53.802,
+   "e": 54.042,
+   "beat": "press",
+   "key": false
+  },
+  {
+   "w": "began",
+   "s": 54.122,
+   "e": 54.442,
+   "beat": "press",
+   "key": false
+  },
+  {
+   "w": "carrying",
+   "s": 54.522,
+   "e": 54.922,
+   "beat": "press",
+   "key": false
+  },
+  {
+   "w": "ideas",
+   "s": 55.002,
+   "e": 55.482,
+   "beat": "press",
+   "key": true
+  },
+  {
+   "w": "across",
+   "s": 55.562,
+   "e": 55.882,
+   "beat": "press",
+   "key": false
+  },
+  {
+   "w": "Europe.",
+   "s": 55.962,
+   "e": 56.982,
+   "beat": "press",
+   "key": false
+  },
+  {
+   "w": "Then",
+   "s": 57.272,
+   "e": 57.503,
+   "beat": "n_e1C",
+   "key": false
+  },
+  {
+   "w": "came",
+   "s": 57.58,
+   "e": 57.81,
+   "beat": "n_e1C",
+   "key": false
+  },
+  {
+   "w": "steam,",
+   "s": 57.887,
+   "e": 58.58,
+   "beat": "n_e1C",
+   "key": true
+  },
+  {
+   "w": "factories,",
+   "s": 58.733,
+   "e": 59.349,
+   "beat": "n_e1C",
+   "key": false
+  },
+  {
+   "w": "and",
+   "s": 59.387,
+   "e": 59.426,
+   "beat": "n_e1C",
+   "key": false
+  },
+  {
+   "w": "railways.",
+   "s": 59.503,
+   "e": 60.426,
+   "beat": "n_e1C",
+   "key": false
+  },
+  {
+   "w": "And",
+   "s": 60.464,
+   "e": 60.503,
+   "beat": "n_e1C",
+   "key": false
+  },
+  {
+   "w": "around",
+   "s": 60.657,
+   "e": 60.81,
+   "beat": "n_e1C",
+   "key": false
+  },
+  {
+   "w": "1804,",
+   "s": 60.887,
+   "e": 61.887,
+   "beat": "n_e1C",
+   "key": true
+  },
+  {
+   "w": "there",
+   "s": 61.964,
+   "e": 62.041,
+   "beat": "n_e1C",
+   "key": false
+  },
+  {
+   "w": "were",
+   "s": 62.157,
+   "e": 62.272,
+   "beat": "n_e1C",
+   "key": false
+  },
+  {
+   "w": "one",
+   "s": 62.349,
+   "e": 62.503,
+   "beat": "n_e1C",
+   "key": false
+  },
+  {
+   "w": "billion",
+   "s": 62.81,
+   "e": 63.118,
+   "beat": "n_e1C",
+   "key": true
+  },
+  {
+   "w": "of",
+   "s": 63.157,
+   "e": 63.195,
+   "beat": "n_e1C",
+   "key": false
+  },
+  {
+   "w": "us.",
+   "s": 63.272,
+   "e": 63.887,
+   "beat": "n_e1C",
+   "key": false
+  },
+  {
+   "w": "It",
+   "s": 63.926,
+   "e": 63.964,
+   "beat": "n_e1C",
+   "key": false
+  },
+  {
+   "w": "had",
+   "s": 64.041,
+   "e": 64.118,
+   "beat": "n_e1C",
+   "key": false
+  },
+  {
+   "w": "taken",
+   "s": 64.195,
+   "e": 64.58,
+   "beat": "n_e1C",
+   "key": false
+  },
+  {
+   "w": "all",
+   "s": 64.657,
+   "e": 64.81,
+   "beat": "n_e1C",
+   "key": false
+  },
+  {
+   "w": "of",
+   "s": 64.887,
+   "e": 64.964,
+   "beat": "n_e1C",
+   "key": false
+  },
+  {
+   "w": "human",
+   "s": 65.041,
+   "e": 65.272,
+   "beat": "n_e1C",
+   "key": false
+  },
+  {
+   "w": "history",
+   "s": 65.426,
+   "e": 65.81,
+   "beat": "n_e1C",
+   "key": false
+  },
+  {
+   "w": "to",
+   "s": 65.887,
+   "e": 65.964,
+   "beat": "n_e1C",
+   "key": false
+  },
+  {
+   "w": "get",
+   "s": 66.041,
+   "e": 66.195,
+   "beat": "n_e1C",
+   "key": false
+  },
+  {
+   "w": "there.",
+   "s": 66.31,
+   "e": 66.733,
+   "beat": "n_e1C",
+   "key": false
+  },
+  {
+   "w": "In",
+   "s": 67.452,
+   "e": 67.532,
+   "beat": "lights",
+   "key": false
+  },
+  {
+   "w": "eighteen",
+   "s": 67.612,
+   "e": 67.932,
+   "beat": "lights",
+   "key": false
+  },
+  {
+   "w": "eighty-two,",
+   "s": 68.012,
+   "e": 68.812,
+   "beat": "lights",
+   "key": false
+  },
+  {
+   "w": "New",
+   "s": 68.892,
+   "e": 69.052,
+   "beat": "lights",
+   "key": false
+  },
+  {
+   "w": "York",
+   "s": 69.172,
+   "e": 69.292,
+   "beat": "lights",
+   "key": false
+  },
+  {
+   "w": "switched",
+   "s": 69.372,
+   "e": 69.692,
+   "beat": "lights",
+   "key": false
+  },
+  {
+   "w": "on",
+   "s": 69.772,
+   "e": 69.852,
+   "beat": "lights",
+   "key": false
+  },
+  {
+   "w": "a",
+   "s": 69.892,
+   "e": 69.932,
+   "beat": "lights",
+   "key": false
+  },
+  {
+   "w": "power",
+   "s": 70.012,
+   "e": 70.252,
+   "beat": "lights",
+   "key": false
+  },
+  {
+   "w": "station...",
+   "s": 70.332,
+   "e": 71.752,
+   "beat": "lights",
+   "key": false
+  },
+  {
+   "w": "and",
+   "s": 71.832,
+   "e": 71.912,
+   "beat": "lights",
+   "key": false
+  },
+  {
+   "w": "electric",
+   "s": 72.152,
+   "e": 72.392,
+   "beat": "lights",
+   "key": false
+  },
+  {
+   "w": "light",
+   "s": 72.472,
+   "e": 72.712,
+   "beat": "lights",
+   "key": true
+  },
+  {
+   "w": "began",
+   "s": 72.792,
+   "e": 73.032,
+   "beat": "lights",
+   "key": false
+  },
+  {
+   "w": "to",
+   "s": 73.112,
+   "e": 73.192,
+   "beat": "lights",
+   "key": false
+  },
+  {
+   "w": "spread.",
+   "s": 73.272,
+   "e": 74.472,
+   "beat": "lights",
+   "key": false
+  },
+  {
+   "w": "In",
+   "s": 74.822,
+   "e": 74.937,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "1903,",
+   "s": 74.976,
+   "e": 75.899,
+   "beat": "n_e1D",
+   "key": true
+  },
+  {
+   "w": "two",
+   "s": 76.207,
+   "e": 76.283,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "brothers",
+   "s": 76.36,
+   "e": 76.745,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "flew",
+   "s": 76.822,
+   "e": 77.053,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "for",
+   "s": 77.168,
+   "e": 77.283,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "12",
+   "s": 77.399,
+   "e": 77.591,
+   "beat": "n_e1D",
+   "key": true
+  },
+  {
+   "w": "seconds.",
+   "s": 77.745,
+   "e": 78.668,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "Just",
+   "s": 78.783,
+   "e": 78.899,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "66",
+   "s": 78.976,
+   "e": 79.514,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "years",
+   "s": 79.591,
+   "e": 79.822,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "later,",
+   "s": 79.899,
+   "e": 80.437,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "humans",
+   "s": 80.514,
+   "e": 80.899,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "walked",
+   "s": 80.976,
+   "e": 81.207,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "on",
+   "s": 81.245,
+   "e": 81.283,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 81.36,
+   "e": 81.399,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "Moon.",
+   "s": 81.437,
+   "e": 82.13,
+   "beat": "n_e1D",
+   "key": true
+  },
+  {
+   "w": "And",
+   "s": 82.207,
+   "e": 82.283,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "today,",
+   "s": 82.476,
+   "e": 82.899,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 82.976,
+   "e": 83.053,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "phone",
+   "s": 83.13,
+   "e": 83.283,
+   "beat": "n_e1D",
+   "key": true
+  },
+  {
+   "w": "in",
+   "s": 83.322,
+   "e": 83.36,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "your",
+   "s": 83.437,
+   "e": 83.514,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "pocket",
+   "s": 83.591,
+   "e": 83.899,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "is",
+   "s": 83.976,
+   "e": 84.207,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "far",
+   "s": 84.283,
+   "e": 84.514,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "more",
+   "s": 84.591,
+   "e": 84.745,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "powerful",
+   "s": 84.822,
+   "e": 85.207,
+   "beat": "n_e1D",
+   "key": true
+  },
+  {
+   "w": "than",
+   "s": 85.283,
+   "e": 85.36,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 85.399,
+   "e": 85.437,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "computer",
+   "s": 85.514,
+   "e": 85.976,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "that",
+   "s": 86.091,
+   "e": 86.207,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "guided",
+   "s": 86.36,
+   "e": 86.514,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "Apollo",
+   "s": 86.745,
+   "e": 86.976,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "eleven",
+   "s": 87.091,
+   "e": 87.36,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "there.",
+   "s": 87.437,
+   "e": 87.899,
+   "beat": "n_e1D",
+   "key": false
+  },
+  {
+   "w": "Today,",
+   "s": 88.677,
+   "e": 89.117,
+   "beat": "climax",
+   "key": false
+  },
+  {
+   "w": "about",
+   "s": 89.317,
+   "e": 89.517,
+   "beat": "climax",
+   "key": false
+  },
+  {
+   "w": "eight",
+   "s": 89.597,
+   "e": 89.677,
+   "beat": "climax",
+   "key": false
+  },
+  {
+   "w": "billion",
+   "s": 89.917,
+   "e": 90.237,
+   "beat": "climax",
+   "key": true
+  },
+  {
+   "w": "of",
+   "s": 90.277,
+   "e": 90.317,
+   "beat": "climax",
+   "key": false
+  },
+  {
+   "w": "us",
+   "s": 90.397,
+   "e": 90.557,
+   "beat": "climax",
+   "key": false
+  },
+  {
+   "w": "share",
+   "s": 90.637,
+   "e": 90.877,
+   "beat": "climax",
+   "key": false
+  },
+  {
+   "w": "one",
+   "s": 91.037,
+   "e": 91.197,
+   "beat": "climax",
+   "key": false
+  },
+  {
+   "w": "planet.",
+   "s": 91.277,
+   "e": 92.277,
+   "beat": "climax",
+   "key": false
+  },
+  {
+   "w": "And",
+   "s": 92.357,
+   "e": 92.437,
+   "beat": "climax",
+   "key": false
+  },
+  {
+   "w": "from",
+   "s": 92.517,
+   "e": 92.597,
+   "beat": "climax",
+   "key": false
+  },
+  {
+   "w": "space...",
+   "s": 92.677,
+   "e": 93.477,
+   "beat": "climax",
+   "key": false
+  },
+  {
+   "w": "our",
+   "s": 93.597,
+   "e": 93.717,
+   "beat": "climax",
+   "key": false
+  },
+  {
+   "w": "cities",
+   "s": 93.797,
+   "e": 94.117,
+   "beat": "climax",
+   "key": true
+  },
+  {
+   "w": "shine",
+   "s": 94.277,
+   "e": 94.597,
+   "beat": "climax",
+   "key": false
+  },
+  {
+   "w": "like",
+   "s": 94.677,
+   "e": 94.837,
+   "beat": "climax",
+   "key": false
+  },
+  {
+   "w": "constellations.",
+   "s": 94.917,
+   "e": 95.877,
+   "beat": "climax",
+   "key": true
+  },
+  {
+   "w": "Same",
+   "s": 97.037,
+   "e": 97.197,
+   "beat": "final",
+   "key": false
+  },
+  {
+   "w": "sky.",
+   "s": 97.277,
+   "e": 97.957,
+   "beat": "final",
+   "key": true
+  },
+  {
+   "w": "Same",
+   "s": 98.157,
+   "e": 98.317,
+   "beat": "final",
+   "key": false
+  },
+  {
+   "w": "questions.",
+   "s": 98.397,
+   "e": 99.037,
+   "beat": "final",
+   "key": false
+  },
+  {
+   "w": "Only",
+   "s": 99.737,
+   "e": 99.977,
+   "beat": "final",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 100.017,
+   "e": 100.057,
+   "beat": "final",
+   "key": false
+  },
+  {
+   "w": "lights",
+   "s": 100.137,
+   "e": 100.377,
+   "beat": "final",
+   "key": true
+  },
+  {
+   "w": "have",
+   "s": 100.457,
+   "e": 100.537,
+   "beat": "final",
+   "key": false
+  },
+  {
+   "w": "changed.",
+   "s": 100.617,
+   "e": 101.337,
+   "beat": "final",
+   "key": true
+  }
+ ],
+ "news": [
+  {
+   "id": "cave",
+   "a": 16.5,
+   "b": 29.479,
+   "tr": {
+    "type": "iris",
+    "x": 540,
+    "y": 860
+   },
+   "m": {
+    "least": 19.681,
+    "oldest": 25.604,
+    "painted": 22.373
+   }
+  },
+  {
+   "id": "pyramid",
+   "a": 41.639,
+   "b": 52.302,
+   "tr": {
+    "type": "wipe",
+    "dir": 1
+   },
+   "m": {
+    "pyramid": 45.127,
+    "taller": 50.435
+   }
+  },
+  {
+   "id": "steam",
+   "a": 57.322,
+   "b": 67.912,
+   "tr": {
+    "type": "iris",
+    "x": 540,
+    "y": 700
+   },
+   "m": {
+    "steam": 57.887,
+    "billion": 62.81
+   }
+  },
+  {
+   "id": "flight",
+   "a": 74.872,
+   "b": 89.077,
+   "tr": {
+    "type": "wipe",
+    "dir": -1
+   },
+   "m": {
+    "flew": 76.822,
+    "Moon": 81.437,
+    "phone": 83.13
+   }
+  }
+ ],
+ "orig": {
+  "open": {
+   "shift": 0,
+   "end": 16.9
+  },
+  "farm": {
+   "shift": 12.779
+  },
+  "city": {
+   "shift": 12.779,
+   "end": 42.039
+  },
+  "press": {
+   "shift": 23.242,
+   "end": 57.722
+  },
+  "lights": {
+   "shift": 33.632,
+   "end": 75.272
+  },
+  "climax": {
+   "shift": 47.637
+  },
+  "final": {
+   "shift": 47.637
+  }
+ },
+ "tailShift": 47.637,
+ "titleAt": 54.6,
+ "nextAt": 103.537
+}

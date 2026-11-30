@@ -10,9 +10,9 @@ import {Rubicon, Civil, Ides, Augustus} from './c';
 import {Height, Legacy, Ending} from './d';
 import {Dust, HookCard, NextCard} from '../shared/Polish';
 
-const D = 20;
-type Tr = {type: 'iris'; x: number; y: number} | {type: 'wipe'; dir: 1 | -1} | {type: 'fade'} | {type: 'dark'} | null;
-const SCENES: {id: string; a: number; b: number; C: React.FC<{from: number}>; tr: Tr}[] = [
+export const D = 20;
+export type Tr = {type: 'iris'; x: number; y: number} | {type: 'wipe'; dir: 1 | -1} | {type: 'fade'} | {type: 'dark'} | null;
+export const SCENES: {id: string; a: number; b: number; C: React.FC<{from: number}>; tr: Tr}[] = [
   {id: 'hook', a: 0, b: M.trad, C: Hook, tr: null},
   {id: 'trad', a: M.trad, b: M.repub, C: Tradition, tr: {type: 'iris', x: 540, y: 730}},
   {id: 'repub', a: M.repub, b: M.legions, C: Republic, tr: {type: 'wipe', dir: 1}},
@@ -31,11 +31,11 @@ const SCENES: {id: string; a: number; b: number; C: React.FC<{from: number}>; tr
   {id: 'ending', a: M.ending, b: TOTAL, C: Ending, tr: {type: 'wipe', dir: 1}},
 ];
 
-const Push: React.FC<{dur: number; children: React.ReactNode}> = ({dur, children}) => {
+export const Push: React.FC<{dur: number; children: React.ReactNode}> = ({dur, children}) => {
   const f = useCurrentFrame(); const k = Math.min(1, f / Math.max(1, dur));
   return <AbsoluteFill style={{transform: `scale(${1 + 0.045 * k}) translateY(${-10 * k}px)`, transformOrigin: '50% 46%'}}>{children}</AbsoluteFill>;
 };
-const Transition: React.FC<{tr: Tr; children: React.ReactNode}> = ({tr, children}) => {
+export const Transition: React.FC<{tr: Tr; children: React.ReactNode}> = ({tr, children}) => {
   const f = useCurrentFrame(); const k = tr ? eio(f / D) : 1;
   if (!tr || k >= 1) return <AbsoluteFill>{children}</AbsoluteFill>;
   let clip: string | undefined; let style: React.CSSProperties = {};
@@ -44,7 +44,7 @@ const Transition: React.FC<{tr: Tr; children: React.ReactNode}> = ({tr, children
   else style = {opacity: k, transform: `scale(${1.05 - 0.05 * k})`, transformOrigin: '50% 55%'};
   return <AbsoluteFill style={{...style, clipPath: clip}}>{children}</AbsoluteFill>;
 };
-const TrEdge: React.FC<{tr: Tr}> = ({tr}) => {
+export const TrEdge: React.FC<{tr: Tr}> = ({tr}) => {
   const f = useCurrentFrame(); const k = tr ? eio(f / D) : 1;
   if (!tr || k >= 1) return null;
   if (tr.type === 'iris') { const r = k * 1750; return <AbsoluteFill><svg width={1080} height={1920}><circle cx={tr.x} cy={tr.y} r={r} fill="none" stroke="#ffd98a" strokeWidth={30} opacity={0.2 * (1 - k)} /><circle cx={tr.x} cy={tr.y} r={r} fill="none" stroke="#fff1c4" strokeWidth={6} opacity={0.9 * (1 - k * 0.7)} /></svg></AbsoluteFill>; }

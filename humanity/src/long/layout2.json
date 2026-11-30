@@ -1,0 +1,2016 @@
+{
+ "total": 126.5,
+ "audio": "long/ep2.wav",
+ "words": [
+  {
+   "w": "Rome",
+   "s": 0.5,
+   "e": 0.799,
+   "beat": "hook",
+   "key": true
+  },
+  {
+   "w": "began",
+   "s": 0.923,
+   "e": 1.173,
+   "beat": "hook",
+   "key": false
+  },
+  {
+   "w": "as",
+   "s": 1.248,
+   "e": 1.322,
+   "beat": "hook",
+   "key": false
+  },
+  {
+   "w": "a",
+   "s": 1.397,
+   "e": 1.472,
+   "beat": "hook",
+   "key": false
+  },
+  {
+   "w": "small",
+   "s": 1.621,
+   "e": 1.771,
+   "beat": "hook",
+   "key": false
+  },
+  {
+   "w": "city.",
+   "s": 1.921,
+   "e": 2.593,
+   "beat": "hook",
+   "key": true
+  },
+  {
+   "w": "But",
+   "s": 2.668,
+   "e": 2.743,
+   "beat": "hook",
+   "key": false
+  },
+  {
+   "w": "one",
+   "s": 2.818,
+   "e": 2.967,
+   "beat": "hook",
+   "key": false
+  },
+  {
+   "w": "day,",
+   "s": 3.042,
+   "e": 3.416,
+   "beat": "hook",
+   "key": false
+  },
+  {
+   "w": "its",
+   "s": 3.528,
+   "e": 3.64,
+   "beat": "hook",
+   "key": false
+  },
+  {
+   "w": "power",
+   "s": 3.715,
+   "e": 4.014,
+   "beat": "hook",
+   "key": false
+  },
+  {
+   "w": "would",
+   "s": 4.126,
+   "e": 4.238,
+   "beat": "hook",
+   "key": false
+  },
+  {
+   "w": "stretch",
+   "s": 4.388,
+   "e": 4.537,
+   "beat": "hook",
+   "key": false
+  },
+  {
+   "w": "across",
+   "s": 4.612,
+   "e": 4.986,
+   "beat": "hook",
+   "key": false
+  },
+  {
+   "w": "three",
+   "s": 5.061,
+   "e": 5.36,
+   "beat": "hook",
+   "key": false
+  },
+  {
+   "w": "continents.",
+   "s": 5.435,
+   "e": 6.481,
+   "beat": "hook",
+   "key": true
+  },
+  {
+   "w": "How",
+   "s": 6.556,
+   "e": 6.631,
+   "beat": "hook",
+   "key": false
+  },
+  {
+   "w": "did",
+   "s": 6.706,
+   "e": 6.78,
+   "beat": "hook",
+   "key": false
+  },
+  {
+   "w": "it",
+   "s": 6.855,
+   "e": 6.93,
+   "beat": "hook",
+   "key": false
+  },
+  {
+   "w": "happen?",
+   "s": 6.967,
+   "e": 8.252,
+   "beat": "hook",
+   "key": false
+  },
+  {
+   "w": "According",
+   "s": 8.439,
+   "e": 8.626,
+   "beat": "trad",
+   "key": false
+  },
+  {
+   "w": "to",
+   "s": 8.701,
+   "e": 8.776,
+   "beat": "trad",
+   "key": false
+  },
+  {
+   "w": "tradition,",
+   "s": 8.888,
+   "e": 9.449,
+   "beat": "trad",
+   "key": true
+  },
+  {
+   "w": "it",
+   "s": 9.486,
+   "e": 9.523,
+   "beat": "trad",
+   "key": false
+  },
+  {
+   "w": "was",
+   "s": 9.598,
+   "e": 9.748,
+   "beat": "trad",
+   "key": false
+  },
+  {
+   "w": "founded",
+   "s": 9.785,
+   "e": 10.121,
+   "beat": "trad",
+   "key": false
+  },
+  {
+   "w": "in",
+   "s": 10.196,
+   "e": 10.346,
+   "beat": "trad",
+   "key": false
+  },
+  {
+   "w": "753 BC",
+   "s": 10.421,
+   "e": 11.841,
+   "beat": "trad",
+   "key": true
+  },
+  {
+   "w": "By",
+   "s": 12.439,
+   "e": 12.589,
+   "beat": "repub",
+   "key": false
+  },
+  {
+   "w": "509 BC,",
+   "s": 12.664,
+   "e": 13.86,
+   "beat": "repub",
+   "key": true
+  },
+  {
+   "w": "tradition",
+   "s": 13.972,
+   "e": 14.308,
+   "beat": "repub",
+   "key": true
+  },
+  {
+   "w": "says,",
+   "s": 14.458,
+   "e": 14.907,
+   "beat": "repub",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 14.981,
+   "e": 15.056,
+   "beat": "repub",
+   "key": false
+  },
+  {
+   "w": "Romans",
+   "s": 15.168,
+   "e": 15.43,
+   "beat": "repub",
+   "key": false
+  },
+  {
+   "w": "had",
+   "s": 15.505,
+   "e": 15.579,
+   "beat": "repub",
+   "key": false
+  },
+  {
+   "w": "driven",
+   "s": 15.654,
+   "e": 15.879,
+   "beat": "repub",
+   "key": false
+  },
+  {
+   "w": "out",
+   "s": 15.953,
+   "e": 16.103,
+   "beat": "repub",
+   "key": false
+  },
+  {
+   "w": "their",
+   "s": 16.178,
+   "e": 16.252,
+   "beat": "repub",
+   "key": false
+  },
+  {
+   "w": "kings.",
+   "s": 16.327,
+   "e": 17.075,
+   "beat": "repub",
+   "key": false
+  },
+  {
+   "w": "Elected",
+   "s": 17.15,
+   "e": 17.523,
+   "beat": "repub",
+   "key": false
+  },
+  {
+   "w": "consuls",
+   "s": 17.673,
+   "e": 18.047,
+   "beat": "repub",
+   "key": false
+  },
+  {
+   "w": "and",
+   "s": 18.084,
+   "e": 18.121,
+   "beat": "repub",
+   "key": false
+  },
+  {
+   "w": "a",
+   "s": 18.196,
+   "e": 18.346,
+   "beat": "repub",
+   "key": false
+  },
+  {
+   "w": "Senate",
+   "s": 18.495,
+   "e": 18.645,
+   "beat": "repub",
+   "key": true
+  },
+  {
+   "w": "ruled",
+   "s": 18.72,
+   "e": 18.944,
+   "beat": "repub",
+   "key": false
+  },
+  {
+   "w": "instead...",
+   "s": 19.393,
+   "e": 19.866,
+   "beat": "repub",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 19.891,
+   "e": 19.916,
+   "beat": "repub",
+   "key": false
+  },
+  {
+   "w": "Republic.",
+   "s": 19.991,
+   "e": 21.088,
+   "beat": "repub",
+   "key": true
+  },
+  {
+   "w": "Before",
+   "s": 21.376,
+   "e": 21.749,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 21.787,
+   "e": 21.824,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "Republic's",
+   "s": 22.048,
+   "e": 22.347,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "laws",
+   "s": 22.422,
+   "e": 22.647,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "were",
+   "s": 22.721,
+   "e": 22.796,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "written",
+   "s": 22.946,
+   "e": 23.095,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "down,",
+   "s": 23.282,
+   "e": 23.693,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "only",
+   "s": 23.768,
+   "e": 24.067,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "priests",
+   "s": 24.142,
+   "e": 24.516,
+   "beat": "n_e2A",
+   "key": true
+  },
+  {
+   "w": "and",
+   "s": 24.59,
+   "e": 24.665,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "nobles",
+   "s": 24.74,
+   "e": 25.114,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "knew",
+   "s": 25.189,
+   "e": 25.338,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "them.",
+   "s": 25.45,
+   "e": 26.011,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "Then,",
+   "s": 26.161,
+   "e": 26.46,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "around",
+   "s": 26.647,
+   "e": 26.833,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "450 BC,",
+   "s": 26.908,
+   "e": 28.254,
+   "beat": "n_e2A",
+   "key": true
+  },
+  {
+   "w": "Rome",
+   "s": 28.329,
+   "e": 28.628,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "carved",
+   "s": 28.703,
+   "e": 29.002,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 29.076,
+   "e": 29.151,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "12",
+   "s": 29.226,
+   "e": 29.45,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "Tables",
+   "s": 29.525,
+   "e": 29.899,
+   "beat": "n_e2A",
+   "key": true
+  },
+  {
+   "w": "in",
+   "s": 29.974,
+   "e": 30.048,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "bronze,",
+   "s": 30.123,
+   "e": 30.796,
+   "beat": "n_e2A",
+   "key": true
+  },
+  {
+   "w": "and",
+   "s": 30.871,
+   "e": 30.946,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "tradition",
+   "s": 31.058,
+   "e": 31.394,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "says",
+   "s": 31.469,
+   "e": 31.693,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "they",
+   "s": 31.768,
+   "e": 31.843,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "were",
+   "s": 31.918,
+   "e": 31.992,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "displayed",
+   "s": 32.179,
+   "e": 32.516,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "for",
+   "s": 32.628,
+   "e": 32.74,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "everyone",
+   "s": 32.815,
+   "e": 33.189,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "to",
+   "s": 33.263,
+   "e": 33.338,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "read.",
+   "s": 33.413,
+   "e": 33.936,
+   "beat": "n_e2A",
+   "key": false
+  },
+  {
+   "w": "Its",
+   "s": 34.653,
+   "e": 34.802,
+   "beat": "legions",
+   "key": false
+  },
+  {
+   "w": "legions",
+   "s": 34.877,
+   "e": 35.326,
+   "beat": "legions",
+   "key": true
+  },
+  {
+   "w": "marched.",
+   "s": 35.475,
+   "e": 36.297,
+   "beat": "legions",
+   "key": false
+  },
+  {
+   "w": "By",
+   "s": 36.372,
+   "e": 36.447,
+   "beat": "legions",
+   "key": false
+  },
+  {
+   "w": "264 BC,",
+   "s": 36.522,
+   "e": 37.942,
+   "beat": "legions",
+   "key": true
+  },
+  {
+   "w": "most",
+   "s": 38.017,
+   "e": 38.241,
+   "beat": "legions",
+   "key": false
+  },
+  {
+   "w": "of",
+   "s": 38.279,
+   "e": 38.316,
+   "beat": "legions",
+   "key": false
+  },
+  {
+   "w": "Italy",
+   "s": 38.391,
+   "e": 38.69,
+   "beat": "legions",
+   "key": false
+  },
+  {
+   "w": "was",
+   "s": 38.765,
+   "e": 38.914,
+   "beat": "legions",
+   "key": false
+  },
+  {
+   "w": "Roman.",
+   "s": 38.989,
+   "e": 39.937,
+   "beat": "legions",
+   "key": false
+  },
+  {
+   "w": "Then",
+   "s": 40.086,
+   "e": 40.236,
+   "beat": "hannibal",
+   "key": false
+  },
+  {
+   "w": "came",
+   "s": 40.46,
+   "e": 40.61,
+   "beat": "hannibal",
+   "key": false
+  },
+  {
+   "w": "Carthage.",
+   "s": 40.684,
+   "e": 41.582,
+   "beat": "hannibal",
+   "key": true
+  },
+  {
+   "w": "Hannibal",
+   "s": 41.619,
+   "e": 42.03,
+   "beat": "hannibal",
+   "key": true
+  },
+  {
+   "w": "crossed",
+   "s": 42.18,
+   "e": 42.367,
+   "beat": "hannibal",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 42.404,
+   "e": 42.479,
+   "beat": "hannibal",
+   "key": false
+  },
+  {
+   "w": "Alps",
+   "s": 42.554,
+   "e": 42.778,
+   "beat": "hannibal",
+   "key": false
+  },
+  {
+   "w": "with",
+   "s": 42.853,
+   "e": 43.002,
+   "beat": "hannibal",
+   "key": false
+  },
+  {
+   "w": "elephants,",
+   "s": 43.077,
+   "e": 43.638,
+   "beat": "hannibal",
+   "key": true
+  },
+  {
+   "w": "and",
+   "s": 43.675,
+   "e": 43.825,
+   "beat": "hannibal",
+   "key": false
+  },
+  {
+   "w": "crushed",
+   "s": 43.899,
+   "e": 44.198,
+   "beat": "battle",
+   "key": false
+  },
+  {
+   "w": "a",
+   "s": 44.273,
+   "e": 44.348,
+   "beat": "battle",
+   "key": false
+  },
+  {
+   "w": "Roman",
+   "s": 44.497,
+   "e": 44.647,
+   "beat": "battle",
+   "key": false
+  },
+  {
+   "w": "army",
+   "s": 44.722,
+   "e": 44.946,
+   "beat": "battle",
+   "key": false
+  },
+  {
+   "w": "in",
+   "s": 45.021,
+   "e": 45.096,
+   "beat": "battle",
+   "key": false
+  },
+  {
+   "w": "a",
+   "s": 45.17,
+   "e": 45.245,
+   "beat": "battle",
+   "key": false
+  },
+  {
+   "w": "single",
+   "s": 45.32,
+   "e": 45.619,
+   "beat": "battle",
+   "key": false
+  },
+  {
+   "w": "day.",
+   "s": 45.694,
+   "e": 46.767,
+   "beat": "battle",
+   "key": false
+  },
+  {
+   "w": "But",
+   "s": 46.841,
+   "e": 46.916,
+   "beat": "refuse",
+   "key": false
+  },
+  {
+   "w": "Rome",
+   "s": 46.991,
+   "e": 47.29,
+   "beat": "refuse",
+   "key": true
+  },
+  {
+   "w": "refused",
+   "s": 47.44,
+   "e": 47.813,
+   "beat": "refuse",
+   "key": false
+  },
+  {
+   "w": "to",
+   "s": 47.888,
+   "e": 47.963,
+   "beat": "refuse",
+   "key": false
+  },
+  {
+   "w": "make",
+   "s": 48.075,
+   "e": 48.187,
+   "beat": "refuse",
+   "key": false
+  },
+  {
+   "w": "peace.",
+   "s": 48.374,
+   "e": 48.86,
+   "beat": "refuse",
+   "key": false
+  },
+  {
+   "w": "And",
+   "s": 48.897,
+   "e": 48.935,
+   "beat": "refuse",
+   "key": false
+  },
+  {
+   "w": "in",
+   "s": 49.01,
+   "e": 49.159,
+   "beat": "refuse",
+   "key": false
+  },
+  {
+   "w": "146 BC,",
+   "s": 49.271,
+   "e": 50.654,
+   "beat": "carthage",
+   "key": true
+  },
+  {
+   "w": "Carthage",
+   "s": 50.729,
+   "e": 51.178,
+   "beat": "carthage",
+   "key": true
+  },
+  {
+   "w": "was",
+   "s": 51.29,
+   "e": 51.402,
+   "beat": "carthage",
+   "key": false
+  },
+  {
+   "w": "destroyed.",
+   "s": 51.664,
+   "e": 52.849,
+   "beat": "carthage",
+   "key": false
+  },
+  {
+   "w": "But",
+   "s": 53.136,
+   "e": 53.286,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "Rome",
+   "s": 53.361,
+   "e": 53.66,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "did",
+   "s": 53.735,
+   "e": 53.809,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "not",
+   "s": 53.884,
+   "e": 54.108,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "only",
+   "s": 54.183,
+   "e": 54.407,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "conquer.",
+   "s": 54.482,
+   "e": 55.305,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "It",
+   "s": 55.417,
+   "e": 55.529,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "built.",
+   "s": 55.716,
+   "e": 56.351,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "In",
+   "s": 56.426,
+   "e": 56.501,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "312",
+   "s": 56.576,
+   "e": 56.725,
+   "beat": "n_e2B",
+   "key": true
+  },
+  {
+   "w": "BC,",
+   "s": 56.8,
+   "e": 57.697,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "it",
+   "s": 57.772,
+   "e": 57.847,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "opened",
+   "s": 57.921,
+   "e": 58.146,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "its",
+   "s": 58.258,
+   "e": 58.37,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "first",
+   "s": 58.445,
+   "e": 58.669,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "aqueduct,",
+   "s": 58.744,
+   "e": 59.492,
+   "beat": "n_e2B",
+   "key": true
+  },
+  {
+   "w": "carrying",
+   "s": 59.566,
+   "e": 59.94,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "fresh",
+   "s": 60.052,
+   "e": 60.164,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "water",
+   "s": 60.239,
+   "e": 60.538,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "into",
+   "s": 60.613,
+   "e": 60.837,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 60.912,
+   "e": 60.987,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "city.",
+   "s": 61.099,
+   "e": 61.585,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "And",
+   "s": 61.66,
+   "e": 61.735,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "its",
+   "s": 61.847,
+   "e": 61.959,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "roads",
+   "s": 62.108,
+   "e": 62.258,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "would",
+   "s": 62.37,
+   "e": 62.482,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "one",
+   "s": 62.557,
+   "e": 62.706,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "day",
+   "s": 62.819,
+   "e": 62.931,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "stretch",
+   "s": 63.118,
+   "e": 63.305,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "for",
+   "s": 63.379,
+   "e": 63.454,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "over",
+   "s": 63.529,
+   "e": 63.753,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "100,000",
+   "s": 63.828,
+   "e": 64.875,
+   "beat": "n_e2B",
+   "key": true
+  },
+  {
+   "w": "kilometers,",
+   "s": 64.949,
+   "e": 65.772,
+   "beat": "n_e2B",
+   "key": true
+  },
+  {
+   "w": "linking",
+   "s": 65.847,
+   "e": 66.295,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "an",
+   "s": 66.37,
+   "e": 66.52,
+   "beat": "n_e2B",
+   "key": false
+  },
+  {
+   "w": "empire.",
+   "s": 66.594,
+   "e": 67.342,
+   "beat": "n_e2B",
+   "key": true
+  },
+  {
+   "w": "Julius",
+   "s": 68.06,
+   "e": 68.433,
+   "beat": "carthage",
+   "key": false
+  },
+  {
+   "w": "Caesar",
+   "s": 68.508,
+   "e": 68.882,
+   "beat": "gaul",
+   "key": true
+  },
+  {
+   "w": "conquered",
+   "s": 68.994,
+   "e": 69.331,
+   "beat": "gaul",
+   "key": false
+  },
+  {
+   "w": "Gaul.",
+   "s": 69.368,
+   "e": 70.004,
+   "beat": "gaul",
+   "key": true
+  },
+  {
+   "w": "In",
+   "s": 70.116,
+   "e": 70.228,
+   "beat": "rubicon",
+   "key": false
+  },
+  {
+   "w": "49 BC,",
+   "s": 70.303,
+   "e": 71.275,
+   "beat": "rubicon",
+   "key": true
+  },
+  {
+   "w": "he",
+   "s": 71.349,
+   "e": 71.424,
+   "beat": "rubicon",
+   "key": false
+  },
+  {
+   "w": "crossed",
+   "s": 71.536,
+   "e": 71.723,
+   "beat": "rubicon",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 71.798,
+   "e": 71.873,
+   "beat": "rubicon",
+   "key": false
+  },
+  {
+   "w": "Rubicon",
+   "s": 71.947,
+   "e": 72.321,
+   "beat": "rubicon",
+   "key": true
+  },
+  {
+   "w": "with",
+   "s": 72.396,
+   "e": 72.471,
+   "beat": "rubicon",
+   "key": false
+  },
+  {
+   "w": "his",
+   "s": 72.546,
+   "e": 72.62,
+   "beat": "rubicon",
+   "key": false
+  },
+  {
+   "w": "army,",
+   "s": 72.695,
+   "e": 73.144,
+   "beat": "rubicon",
+   "key": false
+  },
+  {
+   "w": "defying",
+   "s": 73.293,
+   "e": 73.667,
+   "beat": "rubicon",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 73.705,
+   "e": 73.742,
+   "beat": "rubicon",
+   "key": false
+  },
+  {
+   "w": "Senate.",
+   "s": 73.817,
+   "e": 74.564,
+   "beat": "rubicon",
+   "key": true
+  },
+  {
+   "w": "Civil",
+   "s": 74.639,
+   "e": 74.863,
+   "beat": "civil",
+   "key": false
+  },
+  {
+   "w": "war",
+   "s": 74.938,
+   "e": 75.237,
+   "beat": "civil",
+   "key": false
+  },
+  {
+   "w": "followed.",
+   "s": 75.312,
+   "e": 75.985,
+   "beat": "civil",
+   "key": false
+  },
+  {
+   "w": "He",
+   "s": 76.06,
+   "e": 76.134,
+   "beat": "civil",
+   "key": false
+  },
+  {
+   "w": "became",
+   "s": 76.209,
+   "e": 76.508,
+   "beat": "civil",
+   "key": false
+  },
+  {
+   "w": "dictator",
+   "s": 76.583,
+   "e": 77.032,
+   "beat": "civil",
+   "key": true
+  },
+  {
+   "w": "for",
+   "s": 77.106,
+   "e": 77.256,
+   "beat": "civil",
+   "key": false
+  },
+  {
+   "w": "life...",
+   "s": 77.331,
+   "e": 78.704,
+   "beat": "civil",
+   "key": false
+  },
+  {
+   "w": "until",
+   "s": 78.816,
+   "e": 78.928,
+   "beat": "ides",
+   "key": false
+  },
+  {
+   "w": "senators",
+   "s": 79.003,
+   "e": 79.451,
+   "beat": "ides",
+   "key": false
+  },
+  {
+   "w": "killed",
+   "s": 79.526,
+   "e": 79.75,
+   "beat": "ides",
+   "key": true
+  },
+  {
+   "w": "him",
+   "s": 79.825,
+   "e": 79.975,
+   "beat": "ides",
+   "key": false
+  },
+  {
+   "w": "on",
+   "s": 80.049,
+   "e": 80.124,
+   "beat": "ides",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 80.162,
+   "e": 80.199,
+   "beat": "ides",
+   "key": false
+  },
+  {
+   "w": "Ides",
+   "s": 80.348,
+   "e": 80.535,
+   "beat": "ides",
+   "key": false
+  },
+  {
+   "w": "of",
+   "s": 80.573,
+   "e": 80.647,
+   "beat": "ides",
+   "key": false
+  },
+  {
+   "w": "March.",
+   "s": 80.722,
+   "e": 82.67,
+   "beat": "ides",
+   "key": false
+  },
+  {
+   "w": "The",
+   "s": 82.707,
+   "e": 82.745,
+   "beat": "augustus",
+   "key": false
+  },
+  {
+   "w": "Republic",
+   "s": 83.006,
+   "e": 83.268,
+   "beat": "augustus",
+   "key": true
+  },
+  {
+   "w": "was",
+   "s": 83.418,
+   "e": 83.567,
+   "beat": "augustus",
+   "key": false
+  },
+  {
+   "w": "over.",
+   "s": 83.642,
+   "e": 84.39,
+   "beat": "augustus",
+   "key": false
+  },
+  {
+   "w": "In",
+   "s": 84.464,
+   "e": 84.539,
+   "beat": "augustus",
+   "key": false
+  },
+  {
+   "w": "27 BC,",
+   "s": 84.651,
+   "e": 85.81,
+   "beat": "augustus",
+   "key": true
+  },
+  {
+   "w": "Caesar's",
+   "s": 85.885,
+   "e": 86.259,
+   "beat": "augustus",
+   "key": false
+  },
+  {
+   "w": "heir,",
+   "s": 86.333,
+   "e": 86.633,
+   "beat": "augustus",
+   "key": false
+  },
+  {
+   "w": "Octavian,",
+   "s": 86.707,
+   "e": 87.38,
+   "beat": "augustus",
+   "key": false
+  },
+  {
+   "w": "became",
+   "s": 87.455,
+   "e": 87.679,
+   "beat": "augustus",
+   "key": false
+  },
+  {
+   "w": "Augustus:",
+   "s": 87.754,
+   "e": 88.651,
+   "beat": "augustus",
+   "key": true
+  },
+  {
+   "w": "Rome's",
+   "s": 88.726,
+   "e": 89.175,
+   "beat": "augustus",
+   "key": false
+  },
+  {
+   "w": "first",
+   "s": 89.249,
+   "e": 89.548,
+   "beat": "augustus",
+   "key": false
+  },
+  {
+   "w": "emperor.",
+   "s": 89.623,
+   "e": 90.771,
+   "beat": "augustus",
+   "key": true
+  },
+  {
+   "w": "Under",
+   "s": 91.059,
+   "e": 91.358,
+   "beat": "n_e2C",
+   "key": false
+  },
+  {
+   "w": "Augustus",
+   "s": 91.582,
+   "e": 91.956,
+   "beat": "n_e2C",
+   "key": false
+  },
+  {
+   "w": "began",
+   "s": 92.031,
+   "e": 92.33,
+   "beat": "n_e2C",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 92.367,
+   "e": 92.405,
+   "beat": "n_e2C",
+   "key": false
+  },
+  {
+   "w": "Pax",
+   "s": 92.554,
+   "e": 92.778,
+   "beat": "n_e2C",
+   "key": true
+  },
+  {
+   "w": "Romana,",
+   "s": 92.853,
+   "e": 93.601,
+   "beat": "n_e2C",
+   "key": true
+  },
+  {
+   "w": "about",
+   "s": 93.676,
+   "e": 93.9,
+   "beat": "n_e2C",
+   "key": false
+  },
+  {
+   "w": "two",
+   "s": 93.975,
+   "e": 94.124,
+   "beat": "n_e2C",
+   "key": false
+  },
+  {
+   "w": "hundred",
+   "s": 94.199,
+   "e": 94.498,
+   "beat": "n_e2C",
+   "key": false
+  },
+  {
+   "w": "years",
+   "s": 94.573,
+   "e": 94.872,
+   "beat": "n_e2C",
+   "key": false
+  },
+  {
+   "w": "of",
+   "s": 94.947,
+   "e": 95.021,
+   "beat": "n_e2C",
+   "key": false
+  },
+  {
+   "w": "relative",
+   "s": 95.096,
+   "e": 95.47,
+   "beat": "n_e2C",
+   "key": false
+  },
+  {
+   "w": "peace.",
+   "s": 95.545,
+   "e": 96.218,
+   "beat": "n_e2C",
+   "key": false
+  },
+  {
+   "w": "Trade",
+   "s": 96.442,
+   "e": 96.741,
+   "beat": "n_e2C",
+   "key": false
+  },
+  {
+   "w": "flourished.",
+   "s": 96.891,
+   "e": 97.563,
+   "beat": "n_e2C",
+   "key": false
+  },
+  {
+   "w": "Cities",
+   "s": 97.713,
+   "e": 98.012,
+   "beat": "n_e2C",
+   "key": false
+  },
+  {
+   "w": "grew.",
+   "s": 98.087,
+   "e": 98.685,
+   "beat": "n_e2C",
+   "key": false
+  },
+  {
+   "w": "And",
+   "s": 98.722,
+   "e": 98.76,
+   "beat": "n_e2C",
+   "key": false
+  },
+  {
+   "w": "in",
+   "s": 98.835,
+   "e": 98.984,
+   "beat": "n_e2C",
+   "key": false
+  },
+  {
+   "w": "80",
+   "s": 99.059,
+   "e": 99.283,
+   "beat": "n_e2C",
+   "key": true
+  },
+  {
+   "w": "AD,",
+   "s": 99.358,
+   "e": 99.881,
+   "beat": "n_e2C",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 99.956,
+   "e": 99.993,
+   "beat": "n_e2C",
+   "key": false
+  },
+  {
+   "w": "Colosseum",
+   "s": 100.031,
+   "e": 100.778,
+   "beat": "n_e2C",
+   "key": true
+  },
+  {
+   "w": "opened",
+   "s": 100.928,
+   "e": 101.077,
+   "beat": "n_e2C",
+   "key": false
+  },
+  {
+   "w": "its",
+   "s": 101.152,
+   "e": 101.227,
+   "beat": "n_e2C",
+   "key": false
+  },
+  {
+   "w": "gates.",
+   "s": 101.302,
+   "e": 101.9,
+   "beat": "n_e2C",
+   "key": false
+  },
+  {
+   "w": "By",
+   "s": 102.627,
+   "e": 102.776,
+   "beat": "height",
+   "key": false
+  },
+  {
+   "w": "117 AD,",
+   "s": 102.851,
+   "e": 104.197,
+   "beat": "height",
+   "key": true
+  },
+  {
+   "w": "the",
+   "s": 104.271,
+   "e": 104.346,
+   "beat": "height",
+   "key": false
+  },
+  {
+   "w": "empire",
+   "s": 104.421,
+   "e": 104.795,
+   "beat": "height",
+   "key": true
+  },
+  {
+   "w": "stretched",
+   "s": 104.87,
+   "e": 105.243,
+   "beat": "height",
+   "key": false
+  },
+  {
+   "w": "from",
+   "s": 105.318,
+   "e": 105.468,
+   "beat": "height",
+   "key": false
+  },
+  {
+   "w": "Britain",
+   "s": 105.543,
+   "e": 105.842,
+   "beat": "height",
+   "key": false
+  },
+  {
+   "w": "to",
+   "s": 105.916,
+   "e": 106.066,
+   "beat": "height",
+   "key": false
+  },
+  {
+   "w": "Egypt,",
+   "s": 106.141,
+   "e": 106.589,
+   "beat": "height",
+   "key": false
+  },
+  {
+   "w": "across",
+   "s": 106.664,
+   "e": 107.038,
+   "beat": "height",
+   "key": false
+  },
+  {
+   "w": "three",
+   "s": 107.113,
+   "e": 107.412,
+   "beat": "height",
+   "key": false
+  },
+  {
+   "w": "continents.",
+   "s": 107.599,
+   "e": 108.958,
+   "beat": "height",
+   "key": true
+  },
+  {
+   "w": "Rome",
+   "s": 109.033,
+   "e": 109.482,
+   "beat": "legacy",
+   "key": true
+  },
+  {
+   "w": "fell.",
+   "s": 109.631,
+   "e": 110.08,
+   "beat": "legacy",
+   "key": false
+  },
+  {
+   "w": "But",
+   "s": 110.117,
+   "e": 110.155,
+   "beat": "legacy",
+   "key": false
+  },
+  {
+   "w": "its",
+   "s": 110.267,
+   "e": 110.379,
+   "beat": "legacy",
+   "key": false
+  },
+  {
+   "w": "Latin",
+   "s": 110.603,
+   "e": 110.828,
+   "beat": "legacy",
+   "key": true
+  },
+  {
+   "w": "became",
+   "s": 110.902,
+   "e": 111.127,
+   "beat": "legacy",
+   "key": false
+  },
+  {
+   "w": "Italian,",
+   "s": 111.426,
+   "e": 111.874,
+   "beat": "legacy",
+   "key": false
+  },
+  {
+   "w": "French,",
+   "s": 111.949,
+   "e": 112.372,
+   "beat": "legacy",
+   "key": false
+  },
+  {
+   "w": "and",
+   "s": 112.423,
+   "e": 112.472,
+   "beat": "legacy",
+   "key": false
+  },
+  {
+   "w": "Spanish.",
+   "s": 112.547,
+   "e": 113.295,
+   "beat": "legacy",
+   "key": false
+  },
+  {
+   "w": "Its",
+   "s": 113.407,
+   "e": 113.519,
+   "beat": "legacy",
+   "key": false
+  },
+  {
+   "w": "law",
+   "s": 113.594,
+   "e": 113.893,
+   "beat": "legacy",
+   "key": false
+  },
+  {
+   "w": "still",
+   "s": 113.968,
+   "e": 114.267,
+   "beat": "legacy",
+   "key": false
+  },
+  {
+   "w": "shapes",
+   "s": 114.416,
+   "e": 114.566,
+   "beat": "legacy",
+   "key": false
+  },
+  {
+   "w": "legal",
+   "s": 114.641,
+   "e": 114.865,
+   "beat": "legacy",
+   "key": false
+  },
+  {
+   "w": "systems",
+   "s": 114.94,
+   "e": 115.314,
+   "beat": "legacy",
+   "key": false
+  },
+  {
+   "w": "today.",
+   "s": 115.65,
+   "e": 116.061,
+   "beat": "legacy",
+   "key": false
+  },
+  {
+   "w": "Even",
+   "s": 116.136,
+   "e": 116.211,
+   "beat": "legacy",
+   "key": false
+  },
+  {
+   "w": "our",
+   "s": 116.286,
+   "e": 116.36,
+   "beat": "legacy",
+   "key": false
+  },
+  {
+   "w": "calendar",
+   "s": 116.585,
+   "e": 116.809,
+   "beat": "legacy",
+   "key": false
+  },
+  {
+   "w": "traces",
+   "s": 116.884,
+   "e": 117.183,
+   "beat": "legacy",
+   "key": false
+  },
+  {
+   "w": "back",
+   "s": 117.257,
+   "e": 117.407,
+   "beat": "legacy",
+   "key": false
+  },
+  {
+   "w": "to",
+   "s": 117.482,
+   "e": 117.557,
+   "beat": "legacy",
+   "key": false
+  },
+  {
+   "w": "Caesar.",
+   "s": 117.594,
+   "e": 118.854,
+   "beat": "legacy",
+   "key": true
+  },
+  {
+   "w": "The",
+   "s": 118.904,
+   "e": 118.954,
+   "beat": "ending",
+   "key": false
+  },
+  {
+   "w": "empire",
+   "s": 119.066,
+   "e": 119.402,
+   "beat": "ending",
+   "key": true
+  },
+  {
+   "w": "ended.",
+   "s": 119.477,
+   "e": 120.113,
+   "beat": "ending",
+   "key": false
+  },
+  {
+   "w": "Its",
+   "s": 120.15,
+   "e": 120.374,
+   "beat": "ending",
+   "key": false
+  },
+  {
+   "w": "echo",
+   "s": 120.449,
+   "e": 120.898,
+   "beat": "ending",
+   "key": true
+  },
+  {
+   "w": "never",
+   "s": 121.047,
+   "e": 121.197,
+   "beat": "ending",
+   "key": false
+  },
+  {
+   "w": "did.",
+   "s": 121.309,
+   "e": 121.645,
+   "beat": "ending",
+   "key": false
+  }
+ ],
+ "news": [
+  {
+   "id": "tables",
+   "a": 21.426,
+   "b": 35.115,
+   "tr": {
+    "type": "dark"
+   },
+   "m": {
+    "Tables": 29.525,
+    "read": 33.413,
+    "BC": 27.432
+   }
+  },
+  {
+   "id": "aqueduct",
+   "a": 53.186,
+   "b": 68.523,
+   "tr": {
+    "type": "wipe",
+    "dir": 1
+   },
+   "m": {
+    "aqueduct": 58.744,
+    "roads": 62.108,
+    "BC": 56.8
+   }
+  },
+  {
+   "id": "pax",
+   "a": 91.109,
+   "b": 103.089,
+   "tr": {
+    "type": "iris",
+    "x": 540,
+    "y": 900
+   },
+   "m": {
+    "Pax": 92.554,
+    "Colosseum": 100.031
+   }
+  }
+ ],
+ "orig": {
+  "hook": {
+   "shift": 0
+  },
+  "trad": {
+   "shift": 0
+  },
+  "repub": {
+   "shift": 0
+  },
+  "legions": {
+   "shift": 0,
+   "end": 26.496
+  },
+  "hannibal": {
+   "shift": 13.49
+  },
+  "battle": {
+   "shift": 13.49
+  },
+  "refuse": {
+   "shift": 13.49
+  },
+  "carthage": {
+   "shift": 13.49,
+   "end": 53.587
+  },
+  "gaul": {
+   "shift": 28.626
+  },
+  "rubicon": {
+   "shift": 28.626
+  },
+  "civil": {
+   "shift": 28.626
+  },
+  "ides": {
+   "shift": 28.626
+  },
+  "augustus": {
+   "shift": 28.626
+  },
+  "height": {
+   "shift": 28.626,
+   "end": 97.152
+  },
+  "legacy": {
+   "shift": 40.407
+  },
+  "ending": {
+   "shift": 40.407
+  }
+ },
+ "tailShift": 40.407,
+ "titleAt": 81.788,
+ "nextAt": 122.545
+}

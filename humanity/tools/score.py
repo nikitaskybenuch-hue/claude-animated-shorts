@@ -45,13 +45,13 @@ def make_score(total, sr, seed=7, mood="bright", bpm=76, hook=True, end_t=None):
                 for k, ak in ((1, 1), (2, .45), (3, .22), (4, .1)):
                     s += ak * np.sin(2 * np.pi * ff * k * x * vib + ph * k)
         s /= len(freqs) * 3 * 1.8
-        a = int(1.6 * sr); r = int(2.0 * sr); e = np.ones(m); e[:a] = np.linspace(0, 1, a) ** 1.4; e[-r:] *= np.linspace(1, 0, r) ** 1.4
+        a = min(int(1.6 * sr), m // 2); r = min(int(2.0 * sr), m // 2); e = np.ones(m); e[:a] = np.linspace(0, 1, a) ** 1.4; e[-r:] *= np.linspace(1, 0, r) ** 1.4
         return s * e * vel
 
     def cello(f, dur, vel):
         m = int(dur * sr); x = np.arange(m) / sr
         s = np.sin(2 * np.pi * f * x) + .35 * np.sin(2 * np.pi * 2 * f * x) + .12 * np.sin(2 * np.pi * 3 * f * x)
-        a = int(.5 * sr); r = int(1.2 * sr); e = np.ones(m); e[:a] = np.linspace(0, 1, a); e[-r:] *= np.linspace(1, 0, r)
+        a = min(int(.5 * sr), m // 2); r = min(int(1.2 * sr), m // 2); e = np.ones(m); e[:a] = np.linspace(0, 1, a); e[-r:] *= np.linspace(1, 0, r)
         return s * e * vel
 
     def bell(f, dur, vel):
