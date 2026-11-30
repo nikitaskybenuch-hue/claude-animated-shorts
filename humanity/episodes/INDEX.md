@@ -6,7 +6,8 @@ Rules: every episode has a different topic and angle. Check this file before cho
 | 1 | ep01 (legacy, root src) | The Story of Humanity | history / civilizations (overview) | one-minute overview of human history | ready (delivered) | 2026-11-29 |
 | 1R | ep01-remaster | The Story of Humanity (remaster) | history / civilizations (overview) | quality upgrade of Episode 1, sourced script, new hook, composition Episode1HQ | ready (delivered: releases/HUMANITY_Episode1_v2_Remaster.mp4) | 2026-11-29 |
 | 2 | ep02-rome | How Rome Built an Empire | ancient civilizations / history | Rome's rise from a small city to a three-continent empire; composition Episode2Rome | ready (delivered: releases/HUMANITY_Episode2_How_Rome_Built_an_Empire.mp4) | 2026-11-30 |
-| 3 | ep03-voyager | Voyager: Still Talking | space and discoveries | Voyager probes: 1977 launch, golden record, light-day milestone (drafted earlier as Episode 2, renumbered) | FINAL script v2 + Remotion prototype built (composition Episode3Voyager); voice, score and final render pending | 2026-11-30 |
+| 3 | ep03-voyager | Voyager: Still Talking | space and discoveries | Voyager probes: 1977 launch, golden record, light-day milestone (drafted earlier as Episode 2, renumbered) | Part 1 delivered (Episode3Voyager, 78.5 s) | 2026-11-30 |
+| 4 | ep04-voyager2 | The First Sound (Voyager Part 2) | space and discoveries | What a finder hears first from the golden record; cliffhanger to Part 3 (Druyan's brainwaves) | Delivered (Episode4Voyager2) | 2026-11-30 |
 
 ## Note on Episode 1
 Episode 1 (original v1) was made before this editorial workflow and is kept untouched (`releases/HUMANITY_Episode1_v1_original.mp4`, tag `ep1-v1-original`). The remaster (row 1R, composition `Episode1HQ`) replaces its script with a fully sourced one (see `ep01-remaster/facts.md`). Its script is a broad, simplified overview and its claims were **not** source-logged

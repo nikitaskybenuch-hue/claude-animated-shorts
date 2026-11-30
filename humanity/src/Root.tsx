@@ -5,6 +5,8 @@ import {Episode1HQ} from './ep01hq/Comp';
 import {Episode2Rome} from './ep02rome/Comp';
 import TL2 from './ep02rome/timeline.json';
 import {Episode3Voyager} from './ep03voyager/Comp';
+import {Episode4Voyager2} from './ep04voyager2/Comp';
+import {TOTAL as TOTAL4} from './ep04voyager2/timeline';
 import {TOTAL as TOTAL3, FPS as FPS3} from './ep03voyager/timeline';
 export const Root: React.FC = () => (
   <>
@@ -12,5 +14,6 @@ export const Root: React.FC = () => (
     <Composition id="Episode1HQ" component={Episode1HQ} durationInFrames={1800} fps={30} width={1080} height={1920} />
     <Composition id="Episode2Rome" component={Episode2Rome} durationInFrames={(TL2 as any).frames} fps={30} width={1080} height={1920} />
     <Composition id="Episode3Voyager" component={Episode3Voyager} durationInFrames={Math.round(TOTAL3 * FPS3)} fps={FPS3} width={1080} height={1920} />
+    <Composition id="Episode4Voyager2" component={Episode4Voyager2} durationInFrames={Math.round(TOTAL4 * FPS3)} fps={FPS3} width={1080} height={1920} />
   </>
 );

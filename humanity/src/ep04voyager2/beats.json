@@ -1,0 +1,141 @@
+[
+ {
+  "id": "hook",
+  "vo": "Somewhere in the dark, a golden record is drifting. And one day, someone might find it.",
+  "kw": [
+   "dark",
+   "golden",
+   "someone"
+  ],
+  "tr": "cut",
+  "music": "One cold pad note, sub-bass impact.",
+  "sfx": "Faint radio static, a single ping."
+ },
+ {
+  "id": "play",
+  "vo": "But how do you play a record you've never seen? No words. No shared language.",
+  "kw": [
+   "play",
+   "never",
+   "words"
+  ],
+  "tr": "zoom",
+  "music": "Question motif, music-box notes.",
+  "sfx": "Soft whoosh, question ping."
+ },
+ {
+  "id": "cover",
+  "vo": "So humans engraved the instructions right on its cover. In pictures, not words. Because science may be the one language everyone shares.",
+  "kw": [
+   "instructions",
+   "pictures",
+   "science"
+  ],
+  "tr": "whip",
+  "music": "Rising strings, hopeful.",
+  "sfx": "Engraving scratches, ping on each diagram."
+ },
+ {
+  "id": "hydrogen",
+  "vo": "The first diagram shows hydrogen, the most common atom in the universe. Its tiny, steady flicker becomes a clock.",
+  "kw": [
+   "hydrogen",
+   "clock"
+  ],
+  "tr": "iris",
+  "music": "Pulse arpeggio like a clock.",
+  "sfx": "Steady tick-tick, atom hum."
+ },
+ {
+  "id": "pulsar",
+  "vo": "Next, a map. Fourteen pulsars, flashing like lighthouses, all pointing back to our Sun.",
+  "kw": [
+   "map",
+   "14",
+   "pulsars",
+   "Sun."
+  ],
+  "tr": "flash",
+  "music": "Bright rising arpeggio.",
+  "sfx": "One blip per pulsar, rising."
+ },
+ {
+  "id": "needle",
+  "vo": "Then, the needle drops. And the first thing they hear… is a human voice.",
+  "kw": [
+   "needle",
+   "first",
+   "voice."
+  ],
+  "tr": "dip",
+  "music": "Music drops out. Silence.",
+  "sfx": "Needle drop, vinyl crackle."
+ },
+ {
+  "id": "greeting",
+  "vo": "A greeting from the leader of the United Nations, to whoever is listening.",
+  "kw": [
+   "greeting",
+   "United",
+   "Nations,",
+   "listening."
+  ],
+  "tr": "cut",
+  "music": "Warm solo piano.",
+  "sfx": "Vinyl crackle, faint radio-voice tone."
+ },
+ {
+  "id": "languages",
+  "vo": "After that, hello in 55 languages. Some ancient. Some still spoken today.",
+  "kw": [
+   "hello",
+   "55",
+   "ancient",
+   "today."
+  ],
+  "tr": "whip",
+  "music": "Piano with strings.",
+  "sfx": "Overlapping hello chimes."
+ },
+ {
+  "id": "earth",
+  "vo": "Then, the sounds of Earth. Waves. Thunder. Whales singing. A mother and her baby.",
+  "kw": [
+   "Earth.",
+   "Waves.",
+   "Thunder.",
+   "Whales",
+   "baby."
+  ],
+  "tr": "iris",
+  "music": "Piano and pad swell.",
+  "sfx": "Waves, thunder rumble, whale call, baby coo."
+ },
+ {
+  "id": "music",
+  "vo": "And music. Bach. Beethoven. Rock and roll.",
+  "kw": [
+   "music.",
+   "Bach.",
+   "Beethoven.",
+   "roll."
+  ],
+  "tr": "flash",
+  "music": "Uplifting brass chord swell.",
+  "sfx": "Bell chimes per name."
+ },
+ {
+  "id": "cliff",
+  "vo": "But the strangest sound on that record isn't music. It's a thought. Someone's real brainwaves, sent to the stars. Whose? Find out in Part 3.",
+  "kw": [
+   "strangest",
+   "thought.",
+   "brainwaves,",
+   "Whose?",
+   "3."
+  ],
+  "tr": "dip",
+  "music": "Suspended chord, music-box motif that stops before it resolves.",
+  "sfx": "EEG-like pulses, heartbeat, one last radio blip."
+ }
+]
