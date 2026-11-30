@@ -2,7 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
 import timeline from '../public/timeline.json';
 import words from './words.json';
-import {SCENES} from './shots';
+import {CUTS, SCENES} from './shots';
 import {Stage} from './fx';
 
 const FPS = 30;
@@ -47,9 +47,14 @@ const Scene: React.FC<{n: number; dur: number; voiceOff: number}> = ({n, dur, vo
   const defs = SCENES[n - 1]; const tot = defs.reduce((a, s) => a + s.w, 0);
   const ws = (words as Record<string, {words: Wd[]}>)[String(n)].words;
   const vt = (i: number) => Math.round((voiceOff + ws[i].s) * FPS);
-  let at = 0;
+  const starts = defs.map((_, i) => {
+    if (i === 0) return 0; const c = CUTS[n - 1][i - 1];
+    if (c === 'end') return dur - Math.round(3.0 * FPS);
+    if (typeof c === 'number') return Math.max(10, vt(c) - 3);
+    return Math.round(dur * defs.slice(0, i).reduce((a, x) => a + x.w, 0) / tot);
+  });
   return <>{defs.map((s, i) => {
-    const d = i === defs.length - 1 ? dur - at : Math.round(dur * s.w / tot); const from = at; at += d;
+    const from = starts[i]; const d = (i === defs.length - 1 ? dur : starts[i + 1]) - from;
     return <Sequence key={i} from={from} durationInFrames={d}><ShotRun def={s} d={d} vt={(k) => vt(k) - from} /></Sequence>;
   })}</>;
 };

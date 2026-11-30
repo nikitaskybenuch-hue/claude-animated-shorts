@@ -143,11 +143,11 @@ export const SCENES: ShotDef[][] = [
         <Beam x={400} w={300} op={0.18} />
         <Frame dust="#ffd9b0" vig={0.9}><div /></Frame>
       </Stage>);}},
-    {w: 3.5, intro: 'flash', render: ({t, d}) => (
+    {w: 3.5, intro: 'flash', render: ({t, d, vt}) => (
       <Stage t={t} dur={d} c0={{z: 1}} c1={{z: 1.1, y: -20}} bg="#394762">
         <L par={0.15}><AbsoluteFill style={grad('#5a6a88', '#1c2538')} /><Blinds color="255,255,255" op={0.35} h={1100} /></L>
         <L par={0.6}><Actor who="debra" x={540} y={470} w={880} look={{smile: 0.9, brow: 0.6, lookX: 0.2}} rimL="#ffe2c0" rimR="#7ab0ff" /></L>
-        <Label text="отдел убийств" at={14} x={90} y={1380} size={58} />
+        <Label text="отдел убийств" at={Math.max(2, vt(13))} x={90} y={1380} size={58} />
         <Frame dust="#fff" vig={0.6} grain={0.2}><div /></Frame>
       </Stage>)},
   ],
@@ -227,13 +227,13 @@ export const SCENES: ShotDef[][] = [
   ],
   // 11 — brothers
   [
-    {w: 2.4, render: ({t, d}) => (
+    {w: 2.4, render: ({t, d, vt}) => (
       <Stage t={t} dur={d} c0={{z: 1}} c1={{z: 1.14}} bg="#1a100e">
         <L par={0.1}><AbsoluteFill style={grad('#3a2418', '#0e0807')} />
           {[...Array(8)].map((_, i) => <div key={i} style={{position: 'absolute', left: i * 140, top: 0, width: 4, height: 1500, background: '#6a4430', opacity: 0.3}} />)}</L>
         <L par={0.6}><Actor who="dexter" x={285} y={600} w={640} look={{smile: -0.2, lookX: 0.8}} rimL="#ff2a3a" rimR="#2a6bff" turn={0.55} shadow={0.35} /></L>
         <L par={0.8}><Actor who="brian" x={800} y={600} w={640} flip look={{smile: 0.2, lookX: 0.8}} rimL="#2a6bff" rimR="#ff2a3a" turn={0.55} shadow={0.35} /></L>
-        <Label text="Брайан Мозер" at={22} x={560} y={1460} size={50} />
+        <Label text="Брайан Мозер" at={Math.max(2, vt(8))} x={560} y={1460} size={50} />
         <Frame dust="#ffd9b0" vig={0.85}><div /></Frame>
       </Stage>)},
     {w: 2.1, intro: 'dip', render: ({t, d}) => (
@@ -332,3 +332,6 @@ export const SCENES: ShotDef[][] = [
       </Stage>);}},
   ],
 ];
+
+// word index at which each shot (after the first) starts; 'end' = outro, last 3.0 s
+export const CUTS: (number | 'end')[][] = [[4], [13], [6], [8], [12], [8], [6], [6], [8], [9], [13, 17, 21], [8], [9, 17], [7, 'end']];
