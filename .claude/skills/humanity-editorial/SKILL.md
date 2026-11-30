@@ -77,7 +77,7 @@ Use the idea backlog in `INDEX.md` as a start; those ideas are **unresearched pr
    - *World events:* the same city-scale view; keep it factual and neutral.
    - *Future:* clearly labelled as scenario; the city extended with taller towers and more light, never presented as fact.
    Keep camera subtle (see `humanity-visuals`). Reuse `Person` and `OUTFITS`; add shared props to `World.tsx`.
-**5. Voice.** ElevenLabs "Adrian - Cinematic History Storyteller" (`eQ3CIG9xw3bKocVQVkg2`, `eleven_v4`), ONE take; call `estimate_only` if long.
+**5. Voice.** Kokoro-82M (free, local, open weights), voice `am_liam`, via `tools/kokoro_tts.py` (Python 3.11 venv at /opt/kokoro-venv).
    Generating costs credits: never regenerate to retry. Download, get phrase timings, update `PH`/`CUTS` in `tools/build_audio.py` (or an episode copy).
 **6. Build.** Episode code in `humanity/src/episodes/epNN/` (scenes) with its own Remotion composition id (`HumanityEpNN`), registered in `Root.tsx`
    next to the existing one. Do not edit Episode 1's files. Shared parts (`Person`, `World`, `theme`, `Subtitles`) may only be extended in a backward-compatible way;

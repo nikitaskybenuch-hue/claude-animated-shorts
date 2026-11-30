@@ -1,1 +1,220 @@
-{"words": [{"text": "Everything", "type": "word", "start": 0.0, "end": 0.48}, {"text": "we", "type": "word", "start": 0.56, "end": 0.64}, {"text": "have", "type": "word", "start": 0.76, "end": 0.88}, {"text": "ever", "type": "word", "start": 0.96, "end": 1.2}, {"text": "been", "type": "word", "start": 1.28, "end": 1.6}, {"text": "fits", "type": "word", "start": 1.84, "end": 2.08}, {"text": "on", "type": "word", "start": 2.16, "end": 2.24}, {"text": "that", "type": "word", "start": 2.36, "end": 2.48}, {"text": "dot.", "type": "word", "start": 2.64, "end": 2.88}, {"text": "But", "type": "word", "start": 3.28, "end": 3.36}, {"text": "a", "type": "word", "start": 3.4, "end": 3.44}, {"text": "small", "type": "word", "start": 3.52, "end": 3.76}, {"text": "piece", "type": "word", "start": 3.92, "end": 4.08}, {"text": "of", "type": "word", "start": 4.16, "end": 4.24}, {"text": "us", "type": "word", "start": 4.32, "end": 4.48}, {"text": "is", "type": "word", "start": 4.56, "end": 4.64}, {"text": "out", "type": "word", "start": 4.72, "end": 4.96}, {"text": "there,", "type": "word", "start": 5.08, "end": 5.52}, {"text": "built", "type": "word", "start": 5.6, "end": 5.76}, {"text": "to", "type": "word", "start": 5.84, "end": 5.92}, {"text": "last", "type": "word", "start": 6.0, "end": 6.24}, {"text": "a", "type": "word", "start": 6.32, "end": 6.4}, {"text": "billion", "type": "word", "start": 6.64, "end": 7.04}, {"text": "years.", "type": "word", "start": 7.12, "end": 7.76}, {"text": "Waiting", "type": "word", "start": 8.0, "end": 8.32}, {"text": "for", "type": "word", "start": 8.4, "end": 8.48}, {"text": "someone", "type": "word", "start": 8.56, "end": 8.96}, {"text": "to", "type": "word", "start": 9.04, "end": 9.12}, {"text": "press", "type": "word", "start": 9.2, "end": 9.44}, {"text": "play.", "type": "word", "start": 9.52, "end": 9.92}, {"text": "Follow", "type": "word", "start": 10.4, "end": 10.64}, {"text": "Humanity,", "type": "word", "start": 10.72, "end": 11.6}, {"text": "for", "type": "word", "start": 11.68, "end": 11.76}, {"text": "the", "type": "word", "start": 11.84, "end": 11.88}, {"text": "next", "type": "word", "start": 11.92, "end": 12.16}, {"text": "story.", "type": "word", "start": 12.36, "end": 12.88}]}
+{
+ "words": [
+  {
+   "text": "Everything",
+   "start": 0.3,
+   "end": 0.825,
+   "type": "word"
+  },
+  {
+   "text": "we",
+   "start": 0.825,
+   "end": 0.9375,
+   "type": "word"
+  },
+  {
+   "text": "have",
+   "start": 0.9375,
+   "end": 1.1125,
+   "type": "word"
+  },
+  {
+   "text": "ever",
+   "start": 1.1125,
+   "end": 1.35,
+   "type": "word"
+  },
+  {
+   "text": "been",
+   "start": 1.35,
+   "end": 1.65,
+   "type": "word"
+  },
+  {
+   "text": "fits",
+   "start": 1.65,
+   "end": 1.9875,
+   "type": "word"
+  },
+  {
+   "text": "on",
+   "start": 1.9875,
+   "end": 2.125,
+   "type": "word"
+  },
+  {
+   "text": "that",
+   "start": 2.125,
+   "end": 2.3875,
+   "type": "word"
+  },
+  {
+   "text": "dot.",
+   "start": 2.3875,
+   "end": 3.175,
+   "type": "word"
+  },
+  {
+   "text": "But",
+   "start": 3.175,
+   "end": 3.3125,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 3.3125,
+   "end": 3.425,
+   "type": "word"
+  },
+  {
+   "text": "small",
+   "start": 3.425,
+   "end": 3.8625,
+   "type": "word"
+  },
+  {
+   "text": "piece",
+   "start": 3.8625,
+   "end": 4.1875,
+   "type": "word"
+  },
+  {
+   "text": "of",
+   "start": 4.1875,
+   "end": 4.2625,
+   "type": "word"
+  },
+  {
+   "text": "us",
+   "start": 4.2625,
+   "end": 4.45,
+   "type": "word"
+  },
+  {
+   "text": "is",
+   "start": 4.45,
+   "end": 4.6125,
+   "type": "word"
+  },
+  {
+   "text": "out",
+   "start": 4.6125,
+   "end": 4.9,
+   "type": "word"
+  },
+  {
+   "text": "there,",
+   "start": 4.9,
+   "end": 5.2,
+   "type": "word"
+  },
+  {
+   "text": "built",
+   "start": 5.2,
+   "end": 5.45,
+   "type": "word"
+  },
+  {
+   "text": "to",
+   "start": 5.45,
+   "end": 5.575,
+   "type": "word"
+  },
+  {
+   "text": "last",
+   "start": 5.575,
+   "end": 5.95,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 5.95,
+   "end": 6.075,
+   "type": "word"
+  },
+  {
+   "text": "billion",
+   "start": 6.075,
+   "end": 6.6375,
+   "type": "word"
+  },
+  {
+   "text": "years.",
+   "start": 6.6375,
+   "end": 7.55,
+   "type": "word"
+  },
+  {
+   "text": "Waiting",
+   "start": 7.55,
+   "end": 8.05,
+   "type": "word"
+  },
+  {
+   "text": "for",
+   "start": 8.05,
+   "end": 8.2125,
+   "type": "word"
+  },
+  {
+   "text": "someone",
+   "start": 8.2125,
+   "end": 8.55,
+   "type": "word"
+  },
+  {
+   "text": "to",
+   "start": 8.55,
+   "end": 8.65,
+   "type": "word"
+  },
+  {
+   "text": "press",
+   "start": 8.65,
+   "end": 9.0125,
+   "type": "word"
+  },
+  {
+   "text": "play.",
+   "start": 9.0125,
+   "end": 9.9,
+   "type": "word"
+  },
+  {
+   "text": "Follow",
+   "start": 9.9,
+   "end": 10.35,
+   "type": "word"
+  },
+  {
+   "text": "Humanity,",
+   "start": 10.35,
+   "end": 11.15,
+   "type": "word"
+  },
+  {
+   "text": "for",
+   "start": 11.15,
+   "end": 11.2625,
+   "type": "word"
+  },
+  {
+   "text": "the",
+   "start": 11.2625,
+   "end": 11.35,
+   "type": "word"
+  },
+  {
+   "text": "next",
+   "start": 11.35,
+   "end": 11.675,
+   "type": "word"
+  },
+  {
+   "text": "story.",
+   "start": 11.675,
+   "end": 12.875,
+   "type": "word"
+  }
+ ]
+}

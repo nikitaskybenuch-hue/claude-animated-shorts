@@ -1,0 +1,184 @@
+{
+ "words": [
+  {
+   "text": "And",
+   "start": 0.275,
+   "end": 0.4125,
+   "type": "word"
+  },
+  {
+   "text": "in",
+   "start": 0.4125,
+   "end": 0.525,
+   "type": "word"
+  },
+  {
+   "text": "nineteen",
+   "start": 0.525,
+   "end": 1.0125,
+   "type": "word"
+  },
+  {
+   "text": "eighty,",
+   "start": 1.0125,
+   "end": 1.65,
+   "type": "word"
+  },
+  {
+   "text": "the",
+   "start": 1.65,
+   "end": 1.7875,
+   "type": "word"
+  },
+  {
+   "text": "World",
+   "start": 1.7875,
+   "end": 2.125,
+   "type": "word"
+  },
+  {
+   "text": "Health",
+   "start": 2.125,
+   "end": 2.4125,
+   "type": "word"
+  },
+  {
+   "text": "Organization",
+   "start": 2.4125,
+   "end": 3.3,
+   "type": "word"
+  },
+  {
+   "text": "declared",
+   "start": 3.3,
+   "end": 3.925,
+   "type": "word"
+  },
+  {
+   "text": "smallpox",
+   "start": 3.925,
+   "end": 4.7625,
+   "type": "word"
+  },
+  {
+   "text": "eradicated.",
+   "start": 4.7625,
+   "end": 6.2375,
+   "type": "word"
+  },
+  {
+   "text": "A",
+   "start": 6.2375,
+   "end": 6.35,
+   "type": "word"
+  },
+  {
+   "text": "disease",
+   "start": 6.35,
+   "end": 6.875,
+   "type": "word"
+  },
+  {
+   "text": "that",
+   "start": 6.875,
+   "end": 7.0125,
+   "type": "word"
+  },
+  {
+   "text": "had",
+   "start": 7.0125,
+   "end": 7.225,
+   "type": "word"
+  },
+  {
+   "text": "killed",
+   "start": 7.225,
+   "end": 7.6125,
+   "type": "word"
+  },
+  {
+   "text": "people",
+   "start": 7.6125,
+   "end": 8.0375,
+   "type": "word"
+  },
+  {
+   "text": "for",
+   "start": 8.0375,
+   "end": 8.225,
+   "type": "word"
+  },
+  {
+   "text": "thousands",
+   "start": 8.225,
+   "end": 8.7875,
+   "type": "word"
+  },
+  {
+   "text": "of",
+   "start": 8.7875,
+   "end": 8.8875,
+   "type": "word"
+  },
+  {
+   "text": "years",
+   "start": 8.8875,
+   "end": 9.3,
+   "type": "word"
+  },
+  {
+   "text": "was",
+   "start": 9.3,
+   "end": 9.5125,
+   "type": "word"
+  },
+  {
+   "text": "gone.",
+   "start": 9.5125,
+   "end": 10.5625,
+   "type": "word"
+  },
+  {
+   "text": "The",
+   "start": 10.5625,
+   "end": 10.725,
+   "type": "word"
+  },
+  {
+   "text": "first",
+   "start": 10.725,
+   "end": 11.1,
+   "type": "word"
+  },
+  {
+   "text": "human",
+   "start": 11.1,
+   "end": 11.475,
+   "type": "word"
+  },
+  {
+   "text": "disease",
+   "start": 11.475,
+   "end": 12.05,
+   "type": "word"
+  },
+  {
+   "text": "ever",
+   "start": 12.05,
+   "end": 12.3875,
+   "type": "word"
+  },
+  {
+   "text": "wiped",
+   "start": 12.3875,
+   "end": 12.725,
+   "type": "word"
+  },
+  {
+   "text": "out.",
+   "start": 12.725,
+   "end": 13.625,
+   "type": "word"
+  }
+ ]
+}

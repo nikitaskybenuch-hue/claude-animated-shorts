@@ -1,1 +1,160 @@
-{"words": [{"text": "Under", "type": "word", "start": 0.0, "end": 0.32}, {"text": "Augustus", "type": "word", "start": 0.56, "end": 0.96}, {"text": "began", "type": "word", "start": 1.04, "end": 1.36}, {"text": "the", "type": "word", "start": 1.4, "end": 1.44}, {"text": "Pax", "type": "word", "start": 1.6, "end": 1.84}, {"text": "Romana,", "type": "word", "start": 1.92, "end": 2.72}, {"text": "about", "type": "word", "start": 2.8, "end": 3.04}, {"text": "two", "type": "word", "start": 3.12, "end": 3.28}, {"text": "hundred", "type": "word", "start": 3.36, "end": 3.68}, {"text": "years", "type": "word", "start": 3.76, "end": 4.08}, {"text": "of", "type": "word", "start": 4.16, "end": 4.24}, {"text": "relative", "type": "word", "start": 4.32, "end": 4.72}, {"text": "peace.", "type": "word", "start": 4.8, "end": 5.52}, {"text": "Trade", "type": "word", "start": 5.76, "end": 6.08}, {"text": "flourished.", "type": "word", "start": 6.24, "end": 6.96}, {"text": "Cities", "type": "word", "start": 7.12, "end": 7.44}, {"text": "grew.", "type": "word", "start": 7.52, "end": 8.16}, {"text": "And", "type": "word", "start": 8.2, "end": 8.24}, {"text": "in", "type": "word", "start": 8.32, "end": 8.48}, {"text": "80", "type": "word", "start": 8.56, "end": 8.8}, {"text": "AD,", "type": "word", "start": 8.88, "end": 9.44}, {"text": "the", "type": "word", "start": 9.52, "end": 9.56}, {"text": "Colosseum", "type": "word", "start": 9.6, "end": 10.4}, {"text": "opened", "type": "word", "start": 10.56, "end": 10.72}, {"text": "its", "type": "word", "start": 10.8, "end": 10.88}, {"text": "gates.", "type": "word", "start": 10.96, "end": 11.6}]}
+{
+ "words": [
+  {
+   "text": "Under",
+   "start": 0.3,
+   "end": 0.6,
+   "type": "word"
+  },
+  {
+   "text": "Augustus",
+   "start": 0.6,
+   "end": 1.2,
+   "type": "word"
+  },
+  {
+   "text": "began",
+   "start": 1.2,
+   "end": 1.5875,
+   "type": "word"
+  },
+  {
+   "text": "the",
+   "start": 1.5875,
+   "end": 1.6875,
+   "type": "word"
+  },
+  {
+   "text": "Pax",
+   "start": 1.6875,
+   "end": 2.125,
+   "type": "word"
+  },
+  {
+   "text": "Romana,",
+   "start": 2.125,
+   "end": 2.75,
+   "type": "word"
+  },
+  {
+   "text": "about",
+   "start": 2.75,
+   "end": 3.1,
+   "type": "word"
+  },
+  {
+   "text": "two",
+   "start": 3.1,
+   "end": 3.35,
+   "type": "word"
+  },
+  {
+   "text": "hundred",
+   "start": 3.35,
+   "end": 3.675,
+   "type": "word"
+  },
+  {
+   "text": "years",
+   "start": 3.675,
+   "end": 4.0375,
+   "type": "word"
+  },
+  {
+   "text": "of",
+   "start": 4.0375,
+   "end": 4.1875,
+   "type": "word"
+  },
+  {
+   "text": "relative",
+   "start": 4.1875,
+   "end": 4.7375,
+   "type": "word"
+  },
+  {
+   "text": "peace.",
+   "start": 4.7375,
+   "end": 5.6625,
+   "type": "word"
+  },
+  {
+   "text": "Trade",
+   "start": 5.6625,
+   "end": 6.1125,
+   "type": "word"
+  },
+  {
+   "text": "flourished.",
+   "start": 6.1125,
+   "end": 7.125,
+   "type": "word"
+  },
+  {
+   "text": "Cities",
+   "start": 7.125,
+   "end": 7.6375,
+   "type": "word"
+  },
+  {
+   "text": "grew.",
+   "start": 7.6375,
+   "end": 8.475,
+   "type": "word"
+  },
+  {
+   "text": "And",
+   "start": 8.475,
+   "end": 8.6375,
+   "type": "word"
+  },
+  {
+   "text": "in",
+   "start": 8.6375,
+   "end": 8.8,
+   "type": "word"
+  },
+  {
+   "text": "80",
+   "start": 8.8,
+   "end": 9.2125,
+   "type": "word"
+  },
+  {
+   "text": "AD,",
+   "start": 9.2125,
+   "end": 9.725,
+   "type": "word"
+  },
+  {
+   "text": "the",
+   "start": 9.725,
+   "end": 9.8375,
+   "type": "word"
+  },
+  {
+   "text": "Colosseum",
+   "start": 9.8375,
+   "end": 10.6125,
+   "type": "word"
+  },
+  {
+   "text": "opened",
+   "start": 10.6125,
+   "end": 11.0125,
+   "type": "word"
+  },
+  {
+   "text": "its",
+   "start": 11.0125,
+   "end": 11.2125,
+   "type": "word"
+  },
+  {
+   "text": "gates.",
+   "start": 11.2125,
+   "end": 12.275,
+   "type": "word"
+  }
+ ]
+}

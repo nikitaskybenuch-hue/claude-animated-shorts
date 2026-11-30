@@ -1,1 +1,232 @@
-{"words": [{"text": "But", "type": "word", "start": 0.0, "end": 0.16}, {"text": "Rome", "type": "word", "start": 0.24, "end": 0.56}, {"text": "did", "type": "word", "start": 0.64, "end": 0.72}, {"text": "not", "type": "word", "start": 0.8, "end": 1.04}, {"text": "only", "type": "word", "start": 1.12, "end": 1.36}, {"text": "conquer.", "type": "word", "start": 1.44, "end": 2.32}, {"text": "It", "type": "word", "start": 2.44, "end": 2.56}, {"text": "built.", "type": "word", "start": 2.76, "end": 3.44}, {"text": "In", "type": "word", "start": 3.52, "end": 3.6}, {"text": "312", "type": "word", "start": 3.68, "end": 3.84}, {"text": "BC,", "type": "word", "start": 3.92, "end": 4.88}, {"text": "it", "type": "word", "start": 4.96, "end": 5.04}, {"text": "opened", "type": "word", "start": 5.12, "end": 5.36}, {"text": "its", "type": "word", "start": 5.48, "end": 5.6}, {"text": "first", "type": "word", "start": 5.68, "end": 5.92}, {"text": "aqueduct,", "type": "word", "start": 6.0, "end": 6.8}, {"text": "carrying", "type": "word", "start": 6.88, "end": 7.28}, {"text": "fresh", "type": "word", "start": 7.4, "end": 7.52}, {"text": "water", "type": "word", "start": 7.6, "end": 7.92}, {"text": "into", "type": "word", "start": 8.0, "end": 8.24}, {"text": "the", "type": "word", "start": 8.32, "end": 8.4}, {"text": "city.", "type": "word", "start": 8.52, "end": 9.04}, {"text": "And", "type": "word", "start": 9.12, "end": 9.2}, {"text": "its", "type": "word", "start": 9.32, "end": 9.44}, {"text": "roads", "type": "word", "start": 9.6, "end": 9.76}, {"text": "would", "type": "word", "start": 9.88, "end": 10.0}, {"text": "one", "type": "word", "start": 10.08, "end": 10.24}, {"text": "day", "type": "word", "start": 10.36, "end": 10.48}, {"text": "stretch", "type": "word", "start": 10.68, "end": 10.88}, {"text": "for", "type": "word", "start": 10.96, "end": 11.04}, {"text": "over", "type": "word", "start": 11.12, "end": 11.36}, {"text": "a", "type": "word", "start": 11.44, "end": 11.52}, {"text": "hundred", "type": "word", "start": 11.6, "end": 11.92}, {"text": "thousand", "type": "word", "start": 12.16, "end": 12.56}, {"text": "kilometers,", "type": "word", "start": 12.64, "end": 13.52}, {"text": "linking", "type": "word", "start": 13.6, "end": 14.08}, {"text": "an", "type": "word", "start": 14.16, "end": 14.32}, {"text": "empire.", "type": "word", "start": 14.4, "end": 15.2}]}
+{
+ "words": [
+  {
+   "text": "But",
+   "start": 0.275,
+   "end": 0.45,
+   "type": "word"
+  },
+  {
+   "text": "Rome",
+   "start": 0.45,
+   "end": 0.875,
+   "type": "word"
+  },
+  {
+   "text": "did",
+   "start": 0.875,
+   "end": 1.025,
+   "type": "word"
+  },
+  {
+   "text": "not",
+   "start": 1.025,
+   "end": 1.2375,
+   "type": "word"
+  },
+  {
+   "text": "only",
+   "start": 1.2375,
+   "end": 1.5625,
+   "type": "word"
+  },
+  {
+   "text": "conquer.",
+   "start": 1.5625,
+   "end": 2.475,
+   "type": "word"
+  },
+  {
+   "text": "It",
+   "start": 2.475,
+   "end": 2.6875,
+   "type": "word"
+  },
+  {
+   "text": "built.",
+   "start": 2.6875,
+   "end": 3.6375,
+   "type": "word"
+  },
+  {
+   "text": "In",
+   "start": 3.6375,
+   "end": 3.825,
+   "type": "word"
+  },
+  {
+   "text": "312",
+   "start": 3.825,
+   "end": 4.7,
+   "type": "word"
+  },
+  {
+   "text": "BC,",
+   "start": 4.7,
+   "end": 5.35,
+   "type": "word"
+  },
+  {
+   "text": "it",
+   "start": 5.35,
+   "end": 5.4875,
+   "type": "word"
+  },
+  {
+   "text": "opened",
+   "start": 5.4875,
+   "end": 5.8875,
+   "type": "word"
+  },
+  {
+   "text": "its",
+   "start": 5.8875,
+   "end": 6.0875,
+   "type": "word"
+  },
+  {
+   "text": "first",
+   "start": 6.0875,
+   "end": 6.4625,
+   "type": "word"
+  },
+  {
+   "text": "aqueduct,",
+   "start": 6.4625,
+   "end": 7.4125,
+   "type": "word"
+  },
+  {
+   "text": "carrying",
+   "start": 7.4125,
+   "end": 7.925,
+   "type": "word"
+  },
+  {
+   "text": "fresh",
+   "start": 7.925,
+   "end": 8.3125,
+   "type": "word"
+  },
+  {
+   "text": "water",
+   "start": 8.3125,
+   "end": 8.725,
+   "type": "word"
+  },
+  {
+   "text": "into",
+   "start": 8.725,
+   "end": 8.95,
+   "type": "word"
+  },
+  {
+   "text": "the",
+   "start": 8.95,
+   "end": 9.1,
+   "type": "word"
+  },
+  {
+   "text": "city.",
+   "start": 9.1,
+   "end": 10.075,
+   "type": "word"
+  },
+  {
+   "text": "And",
+   "start": 10.075,
+   "end": 10.2375,
+   "type": "word"
+  },
+  {
+   "text": "its",
+   "start": 10.2375,
+   "end": 10.4375,
+   "type": "word"
+  },
+  {
+   "text": "roads",
+   "start": 10.4375,
+   "end": 10.925,
+   "type": "word"
+  },
+  {
+   "text": "would",
+   "start": 10.925,
+   "end": 11.1125,
+   "type": "word"
+  },
+  {
+   "text": "one",
+   "start": 11.1125,
+   "end": 11.35,
+   "type": "word"
+  },
+  {
+   "text": "day",
+   "start": 11.35,
+   "end": 11.6125,
+   "type": "word"
+  },
+  {
+   "text": "stretch",
+   "start": 11.6125,
+   "end": 12.025,
+   "type": "word"
+  },
+  {
+   "text": "for",
+   "start": 12.025,
+   "end": 12.15,
+   "type": "word"
+  },
+  {
+   "text": "over",
+   "start": 12.15,
+   "end": 12.3625,
+   "type": "word"
+  },
+  {
+   "text": "a",
+   "start": 12.3625,
+   "end": 12.4375,
+   "type": "word"
+  },
+  {
+   "text": "hundred",
+   "start": 12.4375,
+   "end": 12.8875,
+   "type": "word"
+  },
+  {
+   "text": "thousand",
+   "start": 12.8875,
+   "end": 13.375,
+   "type": "word"
+  },
+  {
+   "text": "kilometers,",
+   "start": 13.375,
+   "end": 14.175,
+   "type": "word"
+  },
+  {
+   "text": "linking",
+   "start": 14.175,
+   "end": 14.5125,
+   "type": "word"
+  },
+  {
+   "text": "an",
+   "start": 14.5125,
+   "end": 14.6,
+   "type": "word"
+  },
+  {
+   "text": "empire.",
+   "start": 14.6,
+   "end": 15.9,
+   "type": "word"
+  }
+ ]
+}

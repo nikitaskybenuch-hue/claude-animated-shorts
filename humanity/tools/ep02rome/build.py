@@ -8,12 +8,21 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 os.chdir(ROOT)
 SR = 44100
 LEAD = 0.5
-SPEED = 1.07          # gentle pitch-preserving tempo lift so the episode lands under 90 s
+SPEED = 1.0           # no extra tempo-stretch: the TTS take is already at the intended pace
 END_CARD = 4.8        # seconds after the last word for the closing image + title
 raw = json.load(open("tools/ep02rome/words_raw.json"))
 
-# ---- dramatic pauses (centre of a real silence in the ORIGINAL voice file, seconds; extra gap added after it, seconds) ----
-CUTS = [(7.53, .5), (21.14, .2), (26.59, .2), (33.46, .4), (39.55, .4), (50.35, .7), (53.27, 1.2), (61.53, .4), (67.80, .5), (77.79, .5)]
+# ---- dramatic pauses, anchored to the word they follow (portable across voice takes): word index -> extra seconds ----
+PAUSES = [(19, .5), (52, .2), (64, .2), (82, .4), (96, .4), (121, .7), (130, 1.2), (145, .4), (159, .5), (183, .5)]
+_out = subprocess.run(["ffmpeg", "-hide_banner", "-i", "public/ep02rome/voice.mp3", "-af", "silencedetect=noise=-38dB:d=0.12", "-f", "null", "-"], capture_output=True, text=True).stderr
+_starts = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", _out)]; _ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", _out)]
+_sil = list(zip(_starts, _ends[:len(_starts)]))
+def _silence_center(idx):
+    a, b = raw[idx]["e"] - 0.4, raw[idx + 1]["s"] + 0.1
+    best = max(_sil, key=lambda s: min(s[1], b) - max(s[0], a), default=None)
+    if best and min(best[1], b) - max(best[0], a) > 0.03: return (best[0] + best[1]) / 2
+    return (raw[idx]["e"] + raw[idx + 1]["s"]) / 2
+CUTS = sorted((_silence_center(i), g) for i, g in PAUSES)
 CUTS_S = [(c / SPEED, g) for c, g in CUTS]
 def tf(t_orig):
     t = t_orig / SPEED

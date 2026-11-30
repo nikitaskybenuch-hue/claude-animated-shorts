@@ -1,1 +1,226 @@
-{"words": [{"text": "And", "type": "word", "start": 0.0, "end": 0.16}, {"text": "in", "type": "word", "start": 0.2, "end": 0.24}, {"text": "nineteen", "type": "word", "start": 0.32, "end": 0.64}, {"text": "ninety,", "type": "word", "start": 0.8, "end": 1.44}, {"text": "Voyager", "type": "word", "start": 1.52, "end": 1.92}, {"text": "1", "type": "word", "start": 2.0, "end": 2.24}, {"text": "turned", "type": "word", "start": 2.32, "end": 2.56}, {"text": "its", "type": "word", "start": 2.64, "end": 2.72}, {"text": "camera", "type": "word", "start": 2.8, "end": 3.12}, {"text": "around", "type": "word", "start": 3.36, "end": 3.6}, {"text": "one", "type": "word", "start": 3.76, "end": 3.92}, {"text": "last", "type": "word", "start": 4.0, "end": 4.24}, {"text": "time.", "type": "word", "start": 4.32, "end": 4.72}, {"text": "From", "type": "word", "start": 5.2, "end": 5.28}, {"text": "about", "type": "word", "start": 5.36, "end": 5.68}, {"text": "six", "type": "word", "start": 5.76, "end": 6.0}, {"text": "billion", "type": "word", "start": 6.24, "end": 6.56}, {"text": "kilometers", "type": "word", "start": 6.64, "end": 7.12}, {"text": "away,", "type": "word", "start": 7.2, "end": 7.92}, {"text": "Earth", "type": "word", "start": 8.0, "end": 8.24}, {"text": "was", "type": "word", "start": 8.32, "end": 8.48}, {"text": "less", "type": "word", "start": 8.56, "end": 8.72}, {"text": "than", "type": "word", "start": 8.8, "end": 8.96}, {"text": "one", "type": "word", "start": 9.12, "end": 9.28}, {"text": "pixel.", "type": "word", "start": 9.44, "end": 10.16}, {"text": "A", "type": "word", "start": 10.4, "end": 10.48}, {"text": "pale", "type": "word", "start": 10.64, "end": 10.96}, {"text": "blue", "type": "word", "start": 11.12, "end": 11.36}, {"text": "dot.", "type": "word", "start": 11.44, "end": 12.16}, {"text": "Soon", "type": "word", "start": 12.48, "end": 12.64}, {"text": "after,", "type": "word", "start": 12.72, "end": 13.36}, {"text": "its", "type": "word", "start": 13.48, "end": 13.6}, {"text": "cameras", "type": "word", "start": 13.72, "end": 14.0}, {"text": "were", "type": "word", "start": 14.08, "end": 14.24}, {"text": "switched", "type": "word", "start": 14.36, "end": 14.56}, {"text": "off,", "type": "word", "start": 14.64, "end": 15.36}, {"text": "forever.", "type": "word", "start": 15.44, "end": 16.16}]}
+{
+ "words": [
+  {
+   "text": "And",
+   "start": 0.275,
+   "end": 0.4125,
+   "type": "word"
+  },
+  {
+   "text": "in",
+   "start": 0.4125,
+   "end": 0.5,
+   "type": "word"
+  },
+  {
+   "text": "nineteen",
+   "start": 0.5,
+   "end": 0.95,
+   "type": "word"
+  },
+  {
+   "text": "ninety,",
+   "start": 0.95,
+   "end": 1.5375,
+   "type": "word"
+  },
+  {
+   "text": "Voyager",
+   "start": 1.5375,
+   "end": 2.1125,
+   "type": "word"
+  },
+  {
+   "text": "1",
+   "start": 2.1125,
+   "end": 2.4375,
+   "type": "word"
+  },
+  {
+   "text": "turned",
+   "start": 2.4375,
+   "end": 2.6875,
+   "type": "word"
+  },
+  {
+   "text": "its",
+   "start": 2.6875,
+   "end": 2.8875,
+   "type": "word"
+  },
+  {
+   "text": "camera",
+   "start": 2.8875,
+   "end": 3.4,
+   "type": "word"
+  },
+  {
+   "text": "around",
+   "start": 3.4,
+   "end": 3.8125,
+   "type": "word"
+  },
+  {
+   "text": "one",
+   "start": 3.8125,
+   "end": 4.05,
+   "type": "word"
+  },
+  {
+   "text": "last",
+   "start": 4.05,
+   "end": 4.4,
+   "type": "word"
+  },
+  {
+   "text": "time.",
+   "start": 4.4,
+   "end": 5.3625,
+   "type": "word"
+  },
+  {
+   "text": "From",
+   "start": 5.3625,
+   "end": 5.5375,
+   "type": "word"
+  },
+  {
+   "text": "about",
+   "start": 5.5375,
+   "end": 5.9,
+   "type": "word"
+  },
+  {
+   "text": "six",
+   "start": 5.9,
+   "end": 6.275,
+   "type": "word"
+  },
+  {
+   "text": "billion",
+   "start": 6.275,
+   "end": 6.7625,
+   "type": "word"
+  },
+  {
+   "text": "kilometers",
+   "start": 6.7625,
+   "end": 7.45,
+   "type": "word"
+  },
+  {
+   "text": "away,",
+   "start": 7.45,
+   "end": 7.925,
+   "type": "word"
+  },
+  {
+   "text": "Earth",
+   "start": 7.925,
+   "end": 8.25,
+   "type": "word"
+  },
+  {
+   "text": "was",
+   "start": 8.25,
+   "end": 8.4375,
+   "type": "word"
+  },
+  {
+   "text": "less",
+   "start": 8.4375,
+   "end": 8.775,
+   "type": "word"
+  },
+  {
+   "text": "than",
+   "start": 8.775,
+   "end": 8.9625,
+   "type": "word"
+  },
+  {
+   "text": "one",
+   "start": 8.9625,
+   "end": 9.2375,
+   "type": "word"
+  },
+  {
+   "text": "pixel.",
+   "start": 9.2375,
+   "end": 10.3375,
+   "type": "word"
+  },
+  {
+   "text": "A",
+   "start": 10.3375,
+   "end": 10.4625,
+   "type": "word"
+  },
+  {
+   "text": "pale",
+   "start": 10.4625,
+   "end": 10.8875,
+   "type": "word"
+  },
+  {
+   "text": "blue",
+   "start": 10.8875,
+   "end": 11.2125,
+   "type": "word"
+  },
+  {
+   "text": "dot.",
+   "start": 11.2125,
+   "end": 12.025,
+   "type": "word"
+  },
+  {
+   "text": "Soon",
+   "start": 12.025,
+   "end": 12.275,
+   "type": "word"
+  },
+  {
+   "text": "after,",
+   "start": 12.275,
+   "end": 12.7375,
+   "type": "word"
+  },
+  {
+   "text": "its",
+   "start": 12.7375,
+   "end": 12.9375,
+   "type": "word"
+  },
+  {
+   "text": "cameras",
+   "start": 12.9375,
+   "end": 13.525,
+   "type": "word"
+  },
+  {
+   "text": "were",
+   "start": 13.525,
+   "end": 13.6875,
+   "type": "word"
+  },
+  {
+   "text": "switched",
+   "start": 13.6875,
+   "end": 14.1,
+   "type": "word"
+  },
+  {
+   "text": "off,",
+   "start": 14.1,
+   "end": 14.425,
+   "type": "word"
+  },
+  {
+   "text": "forever.",
+   "start": 14.425,
+   "end": 15.625,
+   "type": "word"
+  }
+ ]
+}

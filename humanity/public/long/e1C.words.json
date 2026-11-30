@@ -1,1 +1,166 @@
-{"words": [{"text": "Then", "type": "word", "start": 0.0, "end": 0.24}, {"text": "came", "type": "word", "start": 0.32, "end": 0.56}, {"text": "steam,", "type": "word", "start": 0.64, "end": 1.36}, {"text": "factories,", "type": "word", "start": 1.52, "end": 2.16}, {"text": "and", "type": "word", "start": 2.2, "end": 2.24}, {"text": "railways.", "type": "word", "start": 2.32, "end": 3.28}, {"text": "And", "type": "word", "start": 3.32, "end": 3.36}, {"text": "around", "type": "word", "start": 3.52, "end": 3.68}, {"text": "eighteen", "type": "word", "start": 3.76, "end": 4.0}, {"text": "oh", "type": "word", "start": 4.16, "end": 4.32}, {"text": "four,", "type": "word", "start": 4.44, "end": 4.8}, {"text": "there", "type": "word", "start": 4.88, "end": 4.96}, {"text": "were", "type": "word", "start": 5.08, "end": 5.2}, {"text": "one", "type": "word", "start": 5.28, "end": 5.44}, {"text": "billion", "type": "word", "start": 5.76, "end": 6.08}, {"text": "of", "type": "word", "start": 6.12, "end": 6.16}, {"text": "us.", "type": "word", "start": 6.24, "end": 6.88}, {"text": "It", "type": "word", "start": 6.92, "end": 6.96}, {"text": "had", "type": "word", "start": 7.04, "end": 7.12}, {"text": "taken", "type": "word", "start": 7.2, "end": 7.6}, {"text": "all", "type": "word", "start": 7.68, "end": 7.84}, {"text": "of", "type": "word", "start": 7.92, "end": 8.0}, {"text": "human", "type": "word", "start": 8.08, "end": 8.32}, {"text": "history", "type": "word", "start": 8.48, "end": 8.88}, {"text": "to", "type": "word", "start": 8.96, "end": 9.04}, {"text": "get", "type": "word", "start": 9.12, "end": 9.28}, {"text": "there.", "type": "word", "start": 9.4, "end": 9.84}]}
+{
+ "words": [
+  {
+   "text": "Then",
+   "start": 0.3,
+   "end": 0.5125,
+   "type": "word"
+  },
+  {
+   "text": "came",
+   "start": 0.5125,
+   "end": 0.875,
+   "type": "word"
+  },
+  {
+   "text": "steam,",
+   "start": 0.875,
+   "end": 1.4625,
+   "type": "word"
+  },
+  {
+   "text": "factories,",
+   "start": 1.4625,
+   "end": 2.1875,
+   "type": "word"
+  },
+  {
+   "text": "and",
+   "start": 2.1875,
+   "end": 2.3125,
+   "type": "word"
+  },
+  {
+   "text": "railways.",
+   "start": 2.3125,
+   "end": 3.5,
+   "type": "word"
+  },
+  {
+   "text": "And",
+   "start": 3.5,
+   "end": 3.6375,
+   "type": "word"
+  },
+  {
+   "text": "around",
+   "start": 3.6375,
+   "end": 4.0125,
+   "type": "word"
+  },
+  {
+   "text": "eighteen",
+   "start": 4.0125,
+   "end": 4.4625,
+   "type": "word"
+  },
+  {
+   "text": "oh",
+   "start": 4.4625,
+   "end": 4.65,
+   "type": "word"
+  },
+  {
+   "text": "four,",
+   "start": 4.65,
+   "end": 5.05,
+   "type": "word"
+  },
+  {
+   "text": "there",
+   "start": 5.05,
+   "end": 5.1625,
+   "type": "word"
+  },
+  {
+   "text": "were",
+   "start": 5.1625,
+   "end": 5.325,
+   "type": "word"
+  },
+  {
+   "text": "one",
+   "start": 5.325,
+   "end": 5.7,
+   "type": "word"
+  },
+  {
+   "text": "billion",
+   "start": 5.7,
+   "end": 6.2,
+   "type": "word"
+  },
+  {
+   "text": "of",
+   "start": 6.2,
+   "end": 6.3125,
+   "type": "word"
+  },
+  {
+   "text": "us.",
+   "start": 6.3125,
+   "end": 7.075,
+   "type": "word"
+  },
+  {
+   "text": "It",
+   "start": 7.075,
+   "end": 7.2125,
+   "type": "word"
+  },
+  {
+   "text": "had",
+   "start": 7.2125,
+   "end": 7.325,
+   "type": "word"
+  },
+  {
+   "text": "taken",
+   "start": 7.325,
+   "end": 7.775,
+   "type": "word"
+  },
+  {
+   "text": "all",
+   "start": 7.775,
+   "end": 8.0375,
+   "type": "word"
+  },
+  {
+   "text": "of",
+   "start": 8.0375,
+   "end": 8.1375,
+   "type": "word"
+  },
+  {
+   "text": "human",
+   "start": 8.1375,
+   "end": 8.5375,
+   "type": "word"
+  },
+  {
+   "text": "history",
+   "start": 8.5375,
+   "end": 9.0875,
+   "type": "word"
+  },
+  {
+   "text": "to",
+   "start": 9.0875,
+   "end": 9.2,
+   "type": "word"
+  },
+  {
+   "text": "get",
+   "start": 9.2,
+   "end": 9.45,
+   "type": "word"
+  },
+  {
+   "text": "there.",
+   "start": 9.45,
+   "end": 10.425,
+   "type": "word"
+  }
+ ]
+}

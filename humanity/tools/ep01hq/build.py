@@ -1,7 +1,7 @@
 """Episode 1 remaster: timeline (word sync, scenes, events, subtitle pages) + original score + SFX + mix.
 Outputs: src/ep01hq/timeline.json, public/ep01hq/audio.wav.  Run from anywhere: python3 tools/ep01hq/build.py
 """
-import json, os, subprocess, wave
+import json, os, re, subprocess, wave
 import numpy as np
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
@@ -11,8 +11,17 @@ TOTAL = 60.0
 LEAD = 0.5
 raw = json.load(open("tools/ep01hq/words_raw.json"))
 
-# ---- dramatic pauses inserted into the narration (cut at the middle of real silences; seconds in original voice file) ----
-CUTS = [(3.29, .5), (7.20, .7), (13.93, .3), (17.96, .2), (25.89, .2), (30.87, .3), (34.61, .7), (36.85, .4), (40.51, .2), (44.46, .6), (47.02, .3)]
+# ---- dramatic pauses, anchored to the word they follow (portable across voice takes): word index -> extra seconds ----
+PAUSES = [(9, .5), (19, .7), (37, .3), (47, .2), (66, .2), (77, .3), (87, .7), (93, .4), (102, .2), (110, .6), (114, .3)]
+_out = subprocess.run(["ffmpeg", "-hide_banner", "-i", "public/ep01hq/voice.mp3", "-af", "silencedetect=noise=-38dB:d=0.12", "-f", "null", "-"], capture_output=True, text=True).stderr
+_starts = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", _out)]; _ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", _out)]
+_sil = list(zip(_starts, _ends[:len(_starts)]))
+def _silence_center(idx):
+    a, b = raw[idx]["e"] - 0.4, raw[idx + 1]["s"] + 0.1
+    best = max(_sil, key=lambda s: min(s[1], b) - max(s[0], a), default=None)
+    if best and min(best[1], b) - max(best[0], a) > 0.03: return (best[0] + best[1]) / 2
+    return (raw[idx]["e"] + raw[idx + 1]["s"]) / 2
+CUTS = sorted((_silence_center(i), g) for i, g in PAUSES)
 def tf(t):
     return LEAD + t + sum(g for c, g in CUTS if c <= t)
 W = lambda i: tf(raw[i]["s"])

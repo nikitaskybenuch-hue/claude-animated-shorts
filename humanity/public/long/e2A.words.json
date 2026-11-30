@@ -1,1 +1,214 @@
-{"words": [{"text": "Before", "type": "word", "start": 0.0, "end": 0.4}, {"text": "the", "type": "word", "start": 0.44, "end": 0.48}, {"text": "Republic's", "type": "word", "start": 0.72, "end": 1.04}, {"text": "laws", "type": "word", "start": 1.12, "end": 1.36}, {"text": "were", "type": "word", "start": 1.44, "end": 1.52}, {"text": "written", "type": "word", "start": 1.68, "end": 1.84}, {"text": "down,", "type": "word", "start": 2.04, "end": 2.48}, {"text": "only", "type": "word", "start": 2.56, "end": 2.88}, {"text": "priests", "type": "word", "start": 2.96, "end": 3.36}, {"text": "and", "type": "word", "start": 3.44, "end": 3.52}, {"text": "nobles", "type": "word", "start": 3.6, "end": 4.0}, {"text": "knew", "type": "word", "start": 4.08, "end": 4.24}, {"text": "them.", "type": "word", "start": 4.36, "end": 4.96}, {"text": "Then,", "type": "word", "start": 5.12, "end": 5.44}, {"text": "around", "type": "word", "start": 5.64, "end": 5.84}, {"text": "four", "type": "word", "start": 5.92, "end": 6.0}, {"text": "fifty", "type": "word", "start": 6.16, "end": 6.4}, {"text": "BC,", "type": "word", "start": 6.48, "end": 7.36}, {"text": "Rome", "type": "word", "start": 7.44, "end": 7.76}, {"text": "carved", "type": "word", "start": 7.84, "end": 8.16}, {"text": "the", "type": "word", "start": 8.24, "end": 8.32}, {"text": "Twelve", "type": "word", "start": 8.4, "end": 8.64}, {"text": "Tables", "type": "word", "start": 8.72, "end": 9.12}, {"text": "in", "type": "word", "start": 9.2, "end": 9.28}, {"text": "bronze,", "type": "word", "start": 9.36, "end": 10.08}, {"text": "and", "type": "word", "start": 10.16, "end": 10.24}, {"text": "tradition", "type": "word", "start": 10.36, "end": 10.72}, {"text": "says", "type": "word", "start": 10.8, "end": 11.04}, {"text": "they", "type": "word", "start": 11.12, "end": 11.2}, {"text": "were", "type": "word", "start": 11.28, "end": 11.36}, {"text": "displayed", "type": "word", "start": 11.56, "end": 11.92}, {"text": "for", "type": "word", "start": 12.04, "end": 12.16}, {"text": "everyone", "type": "word", "start": 12.24, "end": 12.64}, {"text": "to", "type": "word", "start": 12.72, "end": 12.8}, {"text": "read.", "type": "word", "start": 12.88, "end": 13.44}]}
+{
+ "words": [
+  {
+   "text": "Before",
+   "start": 0.275,
+   "end": 0.6125,
+   "type": "word"
+  },
+  {
+   "text": "the",
+   "start": 0.6125,
+   "end": 0.7,
+   "type": "word"
+  },
+  {
+   "text": "Republic's",
+   "start": 0.7,
+   "end": 1.3375,
+   "type": "word"
+  },
+  {
+   "text": "laws",
+   "start": 1.3375,
+   "end": 1.725,
+   "type": "word"
+  },
+  {
+   "text": "were",
+   "start": 1.725,
+   "end": 1.8875,
+   "type": "word"
+  },
+  {
+   "text": "written",
+   "start": 1.8875,
+   "end": 2.2125,
+   "type": "word"
+  },
+  {
+   "text": "down,",
+   "start": 2.2125,
+   "end": 2.85,
+   "type": "word"
+  },
+  {
+   "text": "only",
+   "start": 2.85,
+   "end": 3.2,
+   "type": "word"
+  },
+  {
+   "text": "priests",
+   "start": 3.2,
+   "end": 3.75,
+   "type": "word"
+  },
+  {
+   "text": "and",
+   "start": 3.75,
+   "end": 3.875,
+   "type": "word"
+  },
+  {
+   "text": "nobles",
+   "start": 3.875,
+   "end": 4.4125,
+   "type": "word"
+  },
+  {
+   "text": "knew",
+   "start": 4.4125,
+   "end": 4.675,
+   "type": "word"
+  },
+  {
+   "text": "them.",
+   "start": 4.675,
+   "end": 5.5875,
+   "type": "word"
+  },
+  {
+   "text": "Then,",
+   "start": 5.5875,
+   "end": 6.05,
+   "type": "word"
+  },
+  {
+   "text": "around",
+   "start": 6.05,
+   "end": 6.475,
+   "type": "word"
+  },
+  {
+   "text": "four",
+   "start": 6.475,
+   "end": 6.7875,
+   "type": "word"
+  },
+  {
+   "text": "fifty",
+   "start": 6.7875,
+   "end": 7.1625,
+   "type": "word"
+  },
+  {
+   "text": "BC,",
+   "start": 7.1625,
+   "end": 7.8625,
+   "type": "word"
+  },
+  {
+   "text": "Rome",
+   "start": 7.8625,
+   "end": 8.2375,
+   "type": "word"
+  },
+  {
+   "text": "carved",
+   "start": 8.2375,
+   "end": 8.6375,
+   "type": "word"
+  },
+  {
+   "text": "the",
+   "start": 8.6375,
+   "end": 8.7375,
+   "type": "word"
+  },
+  {
+   "text": "Twelve",
+   "start": 8.7375,
+   "end": 9.1375,
+   "type": "word"
+  },
+  {
+   "text": "Tables",
+   "start": 9.1375,
+   "end": 9.7,
+   "type": "word"
+  },
+  {
+   "text": "in",
+   "start": 9.7,
+   "end": 9.8625,
+   "type": "word"
+  },
+  {
+   "text": "bronze,",
+   "start": 9.8625,
+   "end": 10.8375,
+   "type": "word"
+  },
+  {
+   "text": "and",
+   "start": 10.8375,
+   "end": 10.975,
+   "type": "word"
+  },
+  {
+   "text": "tradition",
+   "start": 10.975,
+   "end": 11.5875,
+   "type": "word"
+  },
+  {
+   "text": "says",
+   "start": 11.5875,
+   "end": 11.9,
+   "type": "word"
+  },
+  {
+   "text": "they",
+   "start": 11.9,
+   "end": 12.05,
+   "type": "word"
+  },
+  {
+   "text": "were",
+   "start": 12.05,
+   "end": 12.175,
+   "type": "word"
+  },
+  {
+   "text": "displayed",
+   "start": 12.175,
+   "end": 12.825,
+   "type": "word"
+  },
+  {
+   "text": "for",
+   "start": 12.825,
+   "end": 12.9875,
+   "type": "word"
+  },
+  {
+   "text": "everyone",
+   "start": 12.9875,
+   "end": 13.525,
+   "type": "word"
+  },
+  {
+   "text": "to",
+   "start": 13.525,
+   "end": 13.6625,
+   "type": "word"
+  },
+  {
+   "text": "read.",
+   "start": 13.6625,
+   "end": 14.7,
+   "type": "word"
+  }
+ ]
+}

@@ -1,1 +1,232 @@
-{"words": [{"text": "In", "type": "word", "start": 0.0, "end": 0.12}, {"text": "nineteen", "type": "word", "start": 0.16, "end": 0.52}, {"text": "oh", "type": "word", "start": 0.56, "end": 0.72}, {"text": "three,", "type": "word", "start": 0.8, "end": 1.12}, {"text": "two", "type": "word", "start": 1.44, "end": 1.52}, {"text": "brothers", "type": "word", "start": 1.6, "end": 2.0}, {"text": "flew", "type": "word", "start": 2.08, "end": 2.32}, {"text": "for", "type": "word", "start": 2.44, "end": 2.56}, {"text": "twelve", "type": "word", "start": 2.68, "end": 2.88}, {"text": "seconds.", "type": "word", "start": 3.04, "end": 4.0}, {"text": "Just", "type": "word", "start": 4.12, "end": 4.24}, {"text": "sixty-six", "type": "word", "start": 4.32, "end": 4.88}, {"text": "years", "type": "word", "start": 4.96, "end": 5.2}, {"text": "later,", "type": "word", "start": 5.28, "end": 5.84}, {"text": "humans", "type": "word", "start": 5.92, "end": 6.32}, {"text": "walked", "type": "word", "start": 6.4, "end": 6.64}, {"text": "on", "type": "word", "start": 6.68, "end": 6.72}, {"text": "the", "type": "word", "start": 6.8, "end": 6.84}, {"text": "Moon.", "type": "word", "start": 6.88, "end": 7.6}, {"text": "And", "type": "word", "start": 7.68, "end": 7.76}, {"text": "today,", "type": "word", "start": 7.96, "end": 8.4}, {"text": "the", "type": "word", "start": 8.48, "end": 8.56}, {"text": "phone", "type": "word", "start": 8.64, "end": 8.8}, {"text": "in", "type": "word", "start": 8.84, "end": 8.88}, {"text": "your", "type": "word", "start": 8.96, "end": 9.04}, {"text": "pocket", "type": "word", "start": 9.12, "end": 9.44}, {"text": "is", "type": "word", "start": 9.52, "end": 9.76}, {"text": "far", "type": "word", "start": 9.84, "end": 10.08}, {"text": "more", "type": "word", "start": 10.16, "end": 10.32}, {"text": "powerful", "type": "word", "start": 10.4, "end": 10.8}, {"text": "than", "type": "word", "start": 10.88, "end": 10.96}, {"text": "the", "type": "word", "start": 11.0, "end": 11.04}, {"text": "computer", "type": "word", "start": 11.12, "end": 11.6}, {"text": "that", "type": "word", "start": 11.72, "end": 11.84}, {"text": "guided", "type": "word", "start": 12.0, "end": 12.16}, {"text": "Apollo", "type": "word", "start": 12.4, "end": 12.64}, {"text": "eleven", "type": "word", "start": 12.76, "end": 13.04}, {"text": "there.", "type": "word", "start": 13.12, "end": 13.6}]}
+{
+ "words": [
+  {
+   "text": "In",
+   "start": 0.3,
+   "end": 0.4,
+   "type": "word"
+  },
+  {
+   "text": "nineteen",
+   "start": 0.4,
+   "end": 0.7625,
+   "type": "word"
+  },
+  {
+   "text": "oh",
+   "start": 0.7625,
+   "end": 0.9125,
+   "type": "word"
+  },
+  {
+   "text": "three,",
+   "start": 0.9125,
+   "end": 1.4125,
+   "type": "word"
+  },
+  {
+   "text": "two",
+   "start": 1.4125,
+   "end": 1.65,
+   "type": "word"
+  },
+  {
+   "text": "brothers",
+   "start": 1.65,
+   "end": 2.1375,
+   "type": "word"
+  },
+  {
+   "text": "flew",
+   "start": 2.1375,
+   "end": 2.4625,
+   "type": "word"
+  },
+  {
+   "text": "for",
+   "start": 2.4625,
+   "end": 2.6125,
+   "type": "word"
+  },
+  {
+   "text": "twelve",
+   "start": 2.6125,
+   "end": 3.0375,
+   "type": "word"
+  },
+  {
+   "text": "seconds.",
+   "start": 3.0375,
+   "end": 4.225,
+   "type": "word"
+  },
+  {
+   "text": "Just",
+   "start": 4.225,
+   "end": 4.55,
+   "type": "word"
+  },
+  {
+   "text": "sixty-six",
+   "start": 4.55,
+   "end": 5.275,
+   "type": "word"
+  },
+  {
+   "text": "years",
+   "start": 5.275,
+   "end": 5.5875,
+   "type": "word"
+  },
+  {
+   "text": "later,",
+   "start": 5.5875,
+   "end": 6.0875,
+   "type": "word"
+  },
+  {
+   "text": "humans",
+   "start": 6.0875,
+   "end": 6.6375,
+   "type": "word"
+  },
+  {
+   "text": "walked",
+   "start": 6.6375,
+   "end": 7.0125,
+   "type": "word"
+  },
+  {
+   "text": "on",
+   "start": 7.0125,
+   "end": 7.1375,
+   "type": "word"
+  },
+  {
+   "text": "the",
+   "start": 7.1375,
+   "end": 7.2375,
+   "type": "word"
+  },
+  {
+   "text": "Moon.",
+   "start": 7.2375,
+   "end": 8.15,
+   "type": "word"
+  },
+  {
+   "text": "And",
+   "start": 8.15,
+   "end": 8.325,
+   "type": "word"
+  },
+  {
+   "text": "today,",
+   "start": 8.325,
+   "end": 8.95,
+   "type": "word"
+  },
+  {
+   "text": "the",
+   "start": 8.95,
+   "end": 9.1,
+   "type": "word"
+  },
+  {
+   "text": "phone",
+   "start": 9.1,
+   "end": 9.4375,
+   "type": "word"
+  },
+  {
+   "text": "in",
+   "start": 9.4375,
+   "end": 9.5125,
+   "type": "word"
+  },
+  {
+   "text": "your",
+   "start": 9.5125,
+   "end": 9.6625,
+   "type": "word"
+  },
+  {
+   "text": "pocket",
+   "start": 9.6625,
+   "end": 10.1625,
+   "type": "word"
+  },
+  {
+   "text": "is",
+   "start": 10.1625,
+   "end": 10.375,
+   "type": "word"
+  },
+  {
+   "text": "far",
+   "start": 10.375,
+   "end": 10.725,
+   "type": "word"
+  },
+  {
+   "text": "more",
+   "start": 10.725,
+   "end": 10.9625,
+   "type": "word"
+  },
+  {
+   "text": "powerful",
+   "start": 10.9625,
+   "end": 11.6,
+   "type": "word"
+  },
+  {
+   "text": "than",
+   "start": 11.6,
+   "end": 11.7375,
+   "type": "word"
+  },
+  {
+   "text": "the",
+   "start": 11.7375,
+   "end": 11.825,
+   "type": "word"
+  },
+  {
+   "text": "computer",
+   "start": 11.825,
+   "end": 12.45,
+   "type": "word"
+  },
+  {
+   "text": "that",
+   "start": 12.45,
+   "end": 12.6625,
+   "type": "word"
+  },
+  {
+   "text": "guided",
+   "start": 12.6625,
+   "end": 13.075,
+   "type": "word"
+  },
+  {
+   "text": "Apollo",
+   "start": 13.075,
+   "end": 13.625,
+   "type": "word"
+  },
+  {
+   "text": "eleven",
+   "start": 13.625,
+   "end": 14.05,
+   "type": "word"
+  },
+  {
+   "text": "there.",
+   "start": 14.05,
+   "end": 15.025,
+   "type": "word"
+  }
+ ]
+}

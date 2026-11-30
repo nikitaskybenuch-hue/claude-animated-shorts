@@ -19,14 +19,14 @@ def merged(ws):
         else: out.append(ws[i]); i += 1
     return out
 CFG = {
- 1: dict(tl="src/ep01hq/timeline.json", audio="public/ep01hq/audio.wav", out="ep1", speed=1.04, mood="gentle", title_at=54.6, next_off=55.9,
+ 1: dict(tl="src/ep01hq/timeline.json", audio="public/ep01hq/audio.wav", out="ep1", speed=1.0, mood="gentle", title_at=54.6, next_off=55.9,
    scenes=lambda M, EV, T: [("open", 0.0), ("farm", M["farm"]), ("city", M["city"]), ("press", M["press"]), ("lights", M["lights"]), ("climax", M["climax"]), ("final", M["final"])],
    inserts=[("dark.", "e1A", "cave", {"least": "least", "oldest": "oldest", "painted": "painted"}, {"type": "iris", "x": 540, "y": 860}),
             ("followed.", "e1B", "pyramid", {"pyramid": "Pyramid", "taller": "taller."}, {"type": "wipe", "dir": 1}),
             ("Europe.", "e1C", "steam", {"steam": "steam,", "billion": "billion"}, {"type": "iris", "x": 540, "y": 700}),
             ("spread.", "e1D", "flight", {"flew": "flew", "Moon": "Moon.", "phone": "phone"}, {"type": "wipe", "dir": -1})],
    keys={"e1A": ["45,000", "oldest", "animal", "painting"], "e1B": ["4,500", "pyramid", "taller."], "e1C": ["steam,", "1804", "billion"], "e1D": ["1903", "12", "moon.", "phone", "powerful"], "e1E": ["1980", "smallpox", "eradicated.", "gone."]}),
- 2: dict(tl="src/ep02rome/timeline.json", audio="public/ep02rome/audio.wav", out="ep2", speed=1.07, mood="bright", title_at=None, next_off=0.9,
+ 2: dict(tl="src/ep02rome/timeline.json", audio="public/ep02rome/audio.wav", out="ep2", speed=1.0, mood="bright", title_at=None, next_off=0.9,
    scenes=lambda M, EV, T: [("hook", 0.0), ("trad", M["trad"]), ("repub", M["repub"]), ("legions", M["legions"]), ("hannibal", M["carthage"]), ("battle", EV["crushed"] - 0.2), ("refuse", EV["refused"] - 0.15), ("carthage", EV["y146"] - 0.2), ("gaul", M["caesar"] + 0.3), ("rubicon", EV["y49"] - 0.3), ("civil", EV["civil"] - 0.1), ("ides", EV["until"] - 0.2), ("augustus", M["augustus"]), ("height", M["height"]), ("legacy", M["legacy"]), ("ending", M["ending"])],
    inserts=[("Republic.", "e2A", "tables", {"Tables": "Tables", "read": "read.", "BC": "BC,"}, {"type": "dark"}),
             ("destroyed.", "e2B", "aqueduct", {"aqueduct": "aqueduct,", "roads": "roads", "BC": "BC,"}, {"type": "wipe", "dir": 1}),

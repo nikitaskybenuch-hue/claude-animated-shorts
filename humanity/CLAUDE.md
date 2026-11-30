@@ -23,7 +23,7 @@ same project and MUST follow the permanent visual identity below. Full detail: t
 
 ## Project facts
 - Stack: Remotion + React + SVG. Source in `src/`, timeline in `src/Humanity.tsx`, scenes in `src/scenes/`.
-- Voice: ElevenLabs "Adrian - Cinematic History Storyteller" (`eQ3CIG9xw3bKocVQVkg2`), model `eleven_v4`. Keep it for every episode.
+- Voice: Kokoro-82M (free, open-weight, local TTS), voice `am_liam`, via `tools/kokoro_tts.py` (runs under `/opt/kokoro-venv`, Python 3.11 - the main tooling's Python is too new for Kokoro's deps). Keep it for every episode. `tools/regen_all_voices.py` regenerates every episode's narration word-for-word, preserving each build.py's MERGE/PAUSES/word-index marks. (Through Episode 4, episodes used ElevenLabs "Adrian - Cinematic History Storyteller"; switched to Kokoro once ElevenLabs credits ran out, per user request for a free voice.)
 - Audio pipeline: `tools/build_audio.py` (voice splice, word timings, original score, mix to `public/audio.wav`).
 - Deliverable: `HUMANITY_Episode<N>.mp4`, H.264 High, yuv420p, AAC 256k 48 kHz, `+faststart`, loudness -16 LUFS, peak <= -1.5 dBFS, exactly 60.000 s.
 - Do not rebuild finished episodes unless asked. `out/` and `node_modules/` are gitignored.

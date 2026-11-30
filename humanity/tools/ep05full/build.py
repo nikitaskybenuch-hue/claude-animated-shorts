@@ -6,7 +6,7 @@ import numpy as np
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 os.chdir(ROOT); sys.path.insert(0, os.path.join(ROOT, "tools"))
 from score import make_score
-SR = 44100; SPEED = 1.07; OV = 0.35
+SR = 44100; SPEED = 1.0; OV = 0.35
 CH = "highpass=f=75,equalizer=f=250:t=q:w=1:g=-1.5,equalizer=f=3200:t=q:w=1:g=2,equalizer=f=9500:t=h:w=2000:g=-1.5,acompressor=threshold=0.08:ratio=3:attack=8:release=180:makeup=2"
 T3 = json.load(open("src/ep03voyager/timing.json")); T4 = json.load(open("src/ep04voyager2/timing.json"))
 B3 = json.load(open("src/ep03voyager/beats.json")); B4 = json.load(open("src/ep04voyager2/beats.json"))

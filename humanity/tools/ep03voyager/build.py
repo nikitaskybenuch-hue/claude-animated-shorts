@@ -8,7 +8,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 os.chdir(ROOT)
 SR = 44100
 LEAD = 0.35
-SPEED = 1.08          # gentle pitch-preserving tempo lift (voice take is 75.8 s)
+SPEED = 1.0           # no extra tempo-stretch: the TTS take is already at the intended pace
 END_CARD = 4.2        # seconds after the last word for the "Part 2" end card
 beats = json.load(open("src/ep03voyager/beats.json"))
 raw = json.load(open("tools/ep03voyager/words_raw.json"))

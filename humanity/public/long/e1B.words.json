@@ -1,1 +1,136 @@
-{"words": [{"text": "Around", "type": "word", "start": 0.0, "end": 0.4}, {"text": "forty-five", "type": "word", "start": 0.48, "end": 0.96}, {"text": "hundred", "type": "word", "start": 1.04, "end": 1.28}, {"text": "years", "type": "word", "start": 1.36, "end": 1.6}, {"text": "ago,", "type": "word", "start": 1.68, "end": 2.24}, {"text": "Egyptians", "type": "word", "start": 2.32, "end": 2.88}, {"text": "built", "type": "word", "start": 2.96, "end": 3.12}, {"text": "the", "type": "word", "start": 3.2, "end": 3.28}, {"text": "Great", "type": "word", "start": 3.36, "end": 3.6}, {"text": "Pyramid", "type": "word", "start": 3.68, "end": 4.08}, {"text": "of", "type": "word", "start": 4.16, "end": 4.24}, {"text": "Giza.", "type": "word", "start": 4.32, "end": 5.04}, {"text": "For", "type": "word", "start": 5.28, "end": 5.44}, {"text": "almost", "type": "word", "start": 5.64, "end": 5.84}, {"text": "four", "type": "word", "start": 6.0, "end": 6.16}, {"text": "thousand", "type": "word", "start": 6.4, "end": 6.8}, {"text": "years,", "type": "word", "start": 6.96, "end": 7.6}, {"text": "nothing", "type": "word", "start": 7.68, "end": 8.08}, {"text": "humans", "type": "word", "start": 8.2, "end": 8.48}, {"text": "built", "type": "word", "start": 8.56, "end": 8.8}, {"text": "stood", "type": "word", "start": 8.88, "end": 9.12}, {"text": "taller.", "type": "word", "start": 9.2, "end": 9.92}]}
+{
+ "words": [
+  {
+   "text": "Around",
+   "start": 0.3,
+   "end": 0.6875,
+   "type": "word"
+  },
+  {
+   "text": "forty-five",
+   "start": 0.6875,
+   "end": 1.375,
+   "type": "word"
+  },
+  {
+   "text": "hundred",
+   "start": 1.375,
+   "end": 1.7,
+   "type": "word"
+  },
+  {
+   "text": "years",
+   "start": 1.7,
+   "end": 2.025,
+   "type": "word"
+  },
+  {
+   "text": "ago,",
+   "start": 2.025,
+   "end": 2.6625,
+   "type": "word"
+  },
+  {
+   "text": "Egyptians",
+   "start": 2.6625,
+   "end": 3.4375,
+   "type": "word"
+  },
+  {
+   "text": "built",
+   "start": 3.4375,
+   "end": 3.6875,
+   "type": "word"
+  },
+  {
+   "text": "the",
+   "start": 3.6875,
+   "end": 3.7875,
+   "type": "word"
+  },
+  {
+   "text": "Great",
+   "start": 3.7875,
+   "end": 4.1625,
+   "type": "word"
+  },
+  {
+   "text": "Pyramid",
+   "start": 4.1625,
+   "end": 4.7375,
+   "type": "word"
+  },
+  {
+   "text": "of",
+   "start": 4.7375,
+   "end": 4.8625,
+   "type": "word"
+  },
+  {
+   "text": "Giza.",
+   "start": 4.8625,
+   "end": 5.8875,
+   "type": "word"
+  },
+  {
+   "text": "For",
+   "start": 5.8875,
+   "end": 6.05,
+   "type": "word"
+  },
+  {
+   "text": "almost",
+   "start": 6.05,
+   "end": 6.525,
+   "type": "word"
+  },
+  {
+   "text": "four",
+   "start": 6.525,
+   "end": 6.8625,
+   "type": "word"
+  },
+  {
+   "text": "thousand",
+   "start": 6.8625,
+   "end": 7.35,
+   "type": "word"
+  },
+  {
+   "text": "years,",
+   "start": 7.35,
+   "end": 7.8625,
+   "type": "word"
+  },
+  {
+   "text": "nothing",
+   "start": 7.8625,
+   "end": 8.2875,
+   "type": "word"
+  },
+  {
+   "text": "humans",
+   "start": 8.2875,
+   "end": 8.8125,
+   "type": "word"
+  },
+  {
+   "text": "built",
+   "start": 8.8125,
+   "end": 9.1,
+   "type": "word"
+  },
+  {
+   "text": "stood",
+   "start": 9.1,
+   "end": 9.3875,
+   "type": "word"
+  },
+  {
+   "text": "taller.",
+   "start": 9.3875,
+   "end": 10.55,
+   "type": "word"
+  }
+ ]
+}
