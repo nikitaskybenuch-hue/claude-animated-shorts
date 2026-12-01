@@ -20,7 +20,7 @@ export const SPECS: Record<string, Spec> = {
 };
 const INK = 'transparent'; // v2: flat, outline-free look
 const faceD = (w: number, j: number) => `M300 120C${255 - w + 45 + 0} 120 ${300 - w} 220 ${305 - w} 330C${310 - w} 430 ${300 - j} 520 300 565C${300 + j} 520 ${290 + w} 430 ${295 + w} 330C${300 + w} 220 ${345 + w - 45} 120 300 120Z`.replace(/(\d+)\.0+/g, '$1');
-export const Person: React.FC<{who: string; look?: Partial<Look>; rimL?: string; rimR?: string; shadow?: number; dark?: boolean}> = ({who, look, rimL = '#ff2a3a', rimR = '#2a6bff', shadow = 0, dark = false}) => {
+export const Person: React.FC<{who: string; look?: Partial<Look>; rimL?: string; rimR?: string; shadow?: number; dark?: boolean; full?: boolean; pants?: string}> = ({who, look, rimL = '#ff2a3a', rimR = '#2a6bff', shadow = 0, dark = false, full = false, pants = '#262c3a'}) => {
   const s = SPECS[who]; const k = {...L0, ...look}; const u = useId().replace(/:/g, '');
   const eyeH = 15 * (1 - k.blink) + 1.5; const tx = k.turn * 34;
   const ex = k.lookX * 7, ey = k.lookY * 4; const sm = k.smile;
@@ -70,7 +70,15 @@ export const Person: React.FC<{who: string; look?: Partial<Look>; rimL?: string;
   };
   // ----- body
   const body = () => {
-    const base = <path d="M40 800L84 650Q150 606 235 596L365 596Q450 606 516 650L560 800Z" fill={s.c1} stroke={INK} strokeWidth={5} />;
+    const base = full ? (
+      <g>
+        <rect x={150} y={980} width={135} height={520} rx={40} fill={pants} /><rect x={315} y={980} width={135} height={520} rx={40} fill={pants} />
+        <rect x={160} y={1470} width={125} height={56} rx={26} fill="#0c0e14" /><rect x={315} y={1470} width={125} height={56} rx={26} fill="#0c0e14" />
+        <rect x={30} y={640} width={78} height={440} rx={38} fill={s.c1} /><rect x={492} y={640} width={78} height={440} rx={38} fill={s.c1} />
+        <circle cx={69} cy={1090} r={40} fill={s.skin[1]} /><circle cx={531} cy={1090} r={40} fill={s.skin[2]} />
+        <path d="M84 650Q150 606 235 596L365 596Q450 606 516 650L500 1020L100 1020Z" fill={s.c1} />
+        <rect x={100} y={990} width={400} height={34} fill="#12141c" opacity={0.55} />
+      </g>) : <path d="M40 800L84 650Q150 606 235 596L365 596Q450 606 516 650L560 800Z" fill={s.c1} stroke={INK} strokeWidth={5} />;
     const neck = <path d="M235 515L235 610L365 610L365 515Z" fill={s.skin[2]} stroke={INK} strokeWidth={5} />;
     const nshade = <path d="M235 556Q300 612 365 556L365 616L235 616Z" fill="#000" opacity={0.35} />;
     let det: React.ReactNode = null;
@@ -88,7 +96,7 @@ export const Person: React.FC<{who: string; look?: Partial<Look>; rimL?: string;
   };
   const mouthY = 495 + 6 * sm;
   return (
-    <svg viewBox="0 0 600 800" width="100%" height="100%" style={{overflow: 'visible', filter: dark ? 'brightness(.14) contrast(1.2)' : undefined}}>
+    <svg viewBox={`0 0 600 ${full ? 1560 : 800}`} width="100%" height="100%" style={{overflow: 'visible', filter: dark ? 'brightness(.14) contrast(1.2)' : undefined}}>
       <defs>
         <linearGradient id={`sk${u}`} x1="0" x2="1"><stop offset="0" stopColor={s.skin[0]} /><stop offset=".5" stopColor={s.skin[1]} /><stop offset="1" stopColor={s.skin[2]} /></linearGradient>
         <linearGradient id={`rm${u}`} x1="0" x2="1"><stop offset="0" stopColor={rimL} stopOpacity=".75" /><stop offset=".28" stopColor={rimL} stopOpacity="0" /><stop offset=".72" stopColor={rimR} stopOpacity="0" /><stop offset="1" stopColor={rimR} stopOpacity=".8" /></linearGradient>

@@ -1,17 +1,17 @@
 import React from 'react';
 import {AbsoluteFill, interpolate} from 'remotion';
-import {Actor, Cam, L, Stage, Vignette, useShot} from './fx';
+import {Actor, Cam, In, L, Rays, Stage, Vignette, useShot} from './fx';
 import {Mark, Plate, Tag, TimeTag} from './hud';
 import {Person} from './people';
 import {Canvas, Moon, Stars} from './props';
-import {BarsWindow, Bg, CarNight, Card, Container, Cup, Dossier, Door, IdBadge, LabRoom, Lens, Limb, NightRoad, OldHouse, Pawn, Phone, Plastic, Standing, UiPanel, WarmRoom} from './art';
+import {BarsWindow, Bg, CarNight, Card, Container, Cup, Dossier, Door, Hand, IdBadge, LabDesk, LabRoom, Lens, Limb, NightRoad, OldHouse, Pawn, Phone, Plastic, Standing, UiPanel, WarmRoom} from './art';
 
 export type ShotArgs = {t: number; d: number; vt: (i: number) => number};
 export type ShotDef = {w: number; intro?: 'flash' | 'whip' | 'fade' | 'dip' | 'cut'; render: (a: ShotArgs) => React.ReactNode};
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 type HudT = [string, string] | null;
 /** one shot: straight, slow camera + clock pill + mark. No rotation, no grain. */
-const Sc: React.FC<{t: number; d: number; c0?: Cam; c1?: Cam; hud?: HudT; children: React.ReactNode; bg?: string; dim?: number}> = ({t, d, c0 = {z: 1}, c1 = {z: 1.06}, hud = null, children, bg = '#05060a', dim = 0}) => (
+const Sc: React.FC<{t: number; d: number; c0?: Cam; c1?: Cam; hud?: HudT; children: React.ReactNode; bg?: string; dim?: number}> = ({t, d, c0 = {z: 1, x: -45}, c1 = {z: 1.1, x: 45}, hud = null, children, bg = '#05060a', dim = 0}) => (
   <Stage t={t} dur={d} c0={c0} c1={c1} bg={bg}>{children}
     {dim > 0 && <AbsoluteFill style={{background: `rgba(4,6,12,${dim})`}} />}
     <Vignette k={0.32} />{hud && <><TimeTag time={hud[0]} period={hud[1]} /><Mark /></>}
@@ -29,7 +29,7 @@ const TruckRear: React.FC = () => (
     <rect x={150} y={1180} width={780} height={40} fill="#2a3040" />
   </Canvas>
 );
-const Slats: React.FC<{op?: number}> = ({op = 0.55}) => <Canvas>{[...Array(9)].map((_, i) => <rect key={i} x={0} y={160 + i * 140} width={1080} height={74} fill="#05070c" opacity={op} />)}</Canvas>;
+const Slats: React.FC<{op?: number}> = ({op = 0.55}) => {const c = useShot(); return <Canvas style={{top: c.t * 0.5}}>{[...Array(9)].map((_, i) => <rect key={i} x={0} y={160 + i * 140} width={1080} height={74} fill="#05070c" opacity={op} />)}</Canvas>;};
 const Tape: React.FC = () => <Canvas>{[-12, 9].map((r, i) => <g key={i} transform={`rotate(${r} 540 ${760 + i * 240})`}><rect x={-100} y={730 + i * 240} width={1300} height={80} fill="#f2c81a" />{[...Array(12)].map((_, k) => <text key={k} x={k * 110} y={786 + i * 240} fontFamily="Inter" fontWeight={900} fontSize={44} fill="#161008">ПОЛИЦИЯ</text>)}</g>)}</Canvas>;
 const Bulb: React.FC<{x: number; y: number}> = ({x, y}) => <Canvas><circle cx={x} cy={y} r={200} fill="#ffe9a8" opacity={0.18} /><circle cx={x} cy={y} r={30} fill="#fff3c8" /></Canvas>;
 const Split: React.FC<{k?: number}> = ({k = 1}) => <AbsoluteFill style={{background: `linear-gradient(90deg, rgba(150,16,34,${k}) 0%, #0b0c14 50%, rgba(18,60,160,${k}) 100%)`}} />;
@@ -40,13 +40,13 @@ export const SCENES: ShotDef[][] = [
     {w: 1.6, render: ({t, d}) => (
       <Sc t={t} d={d} c0={{z: 1}} c1={{z: 1.07}} hud={['23:10', 'ночь']} dim={0.35}>
         <L par={0.2}><LabRoom /></L>
-        <L par={0.3} op={0.8}><Canvas><Standing x={830} y={260} h={1500} body="#06080e" legs="#06080e" hair="#06080e" skin="#06080e" back={true} dark={0} /></Canvas></L>
-        <L par={0.7}><Actor who="dexter" x={400} y={470} w={880} look={{smile: 0.7, lookX: 0.2, brow: 0}} rimL="#5a7a9a" rimR="#5a7a9a" /></L>
+        <Rays x={500} y={230} n={4} spread={110} len={1500} op={0.2} angle={-14} color="190,215,255" />
+        <L par={0.7}><In from="left" dur={14} dist={160}><Actor who="dexter" x={400} y={230} w={700} full pants="#232938" look={{smile: 0.7, lookX: 0.2, brow: 0}} rimL="#5a7a9a" rimR="#5a7a9a" /></In></L>
       </Sc>)},
     {w: 1.8, render: ({t, d, vt}) => (
       <Sc t={t} d={d} c0={{z: 1}} c1={{z: 1.06}} hud={['23:41', 'ночь']}>
         <L par={0.1}><Bg a="#1a1410" b="#0e0a08" c="#2a1e14" /></L>
-        <L par={0.6}><Dossier x={190} y={250} w={700} no="ДЕЛО №0001" sub="МАЙАМИ-МЕТРО · ОТДЕЛ УБИЙСТВ" photo={<Photo who="dexter" />} rows={[['ДОЛЖНОСТЬ', 'КРИМИНАЛИСТ'], ['УЛИКИ', 'НЕТ']]} /></L>
+        <L par={0.6}><In from="down" dur={12} dist={500}><Dossier x={190} y={250} w={700} no="ДЕЛО №0001" sub="МАЙАМИ-МЕТРО · ОТДЕЛ УБИЙСТВ" photo={<Photo who="dexter" />} rows={[['ДОЛЖНОСТЬ', 'КРИМИНАЛИСТ'], ['УЛИКИ', 'НЕТ']]} /></In></L>
         <Tag text="убийца" x={580} y={1000} at={Math.max(4, vt(5))} rot={-6} size={96} />
       </Sc>)},
   ],
@@ -54,7 +54,7 @@ export const SCENES: ShotDef[][] = [
   [
     {w: 1.7, render: ({t, d}) => (
       <Sc t={t} d={d} hud={['08:15', 'утро']}>
-        <L par={0.2}><LabRoom /></L><L par={0.6}><Actor who="dexter" x={520} y={520} w={800} look={{smile: 0.5, lookX: -0.2}} rimL="#cfe3ff" rimR="#cfe3ff" /></L>
+        <L par={0.2}><LabRoom /></L><L par={0.6}><Actor who="dexter" x={520} y={330} w={700} full pants="#2a3040" look={{smile: 0.5, lookX: -0.2}} rimL="#cfe3ff" rimR="#cfe3ff" /></L><L par={0.9}><LabDesk /></L>
         <Plate text="Декстер Морган · эксперт" x={540} y={1130} at={6} size={40} />
       </Sc>)},
     {w: 1.5, render: ({t, d}) => (
@@ -65,8 +65,8 @@ export const SCENES: ShotDef[][] = [
       </Sc>)},
     {w: 1.7, render: ({t, d}) => (
       <Sc t={t} d={d} hud={['08:20', 'утро']}>
-        <L par={0.2}><LabRoom /></L><L par={0.6}><Actor who="dexter" x={540} y={520} w={800} look={{smile: 1, brow: 0.5, lookX: 0.3}} rimL="#cfe3ff" rimR="#fff3d6" /></L>
-        <L par={0.9}><Canvas><Cup x={850} y={1290} s={1.4} /></Canvas></L>
+        <L par={0.2}><LabRoom /></L><L par={0.6}><Actor who="dexter" x={540} y={330} w={700} full pants="#2a3040" look={{smile: 1, brow: 0.5, lookX: 0.3}} rimL="#cfe3ff" rimR="#fff3d6" /></L><L par={0.9}><LabDesk /></L>
+        <L par={0.95}><Canvas><Cup x={800} y={1160} s={1.4} /></Canvas></L>
       </Sc>)},
     {w: 1.7, render: ({t, d}) => (
       <Sc t={t} d={d} hud={['23:41', 'ночь']} c0={{z: 1}} c1={{z: 1.1}}>
@@ -77,7 +77,9 @@ export const SCENES: ShotDef[][] = [
   [
     {w: 2.2, render: ({t, d}) => (
       <Sc t={t} d={d} hud={['ТОГДА', '']} dim={0.12}>
-        <L par={0.15}><WarmRoom /></L><L par={0.6}><Actor who="harry" x={540} y={500} w={860} look={{smile: 0.3, lookX: 0.4}} rimL="#ffcf86" rimR="#7a4a2a" turn={0.15} /></L>
+        <L par={0.15}><WarmRoom /></L>
+        <L par={0.6}><In from="left" dur={14} dist={200}><Actor who="harry" x={400} y={250} w={620} full pants="#3a2c22" look={{smile: 0.3, lookX: 0.4}} rimL="#ffcf86" rimR="#7a4a2a" turn={0.15} /></In></L>
+        <L par={0.8}><In from="right" at={6} dur={14} dist={200}><Canvas><Standing x={800} y={1000} h={520} body="#b03a3a" legs="#2a3a5a" hair="#3a2418" skin="#d9a58a" back={false} /></Canvas></In></L>
         <Plate text="Гарри Морган · детектив" x={540} y={1130} at={8} size={40} />
       </Sc>)},
     {w: 2.0, render: ({t, d}) => (
@@ -97,14 +99,14 @@ export const SCENES: ShotDef[][] = [
     {w: 2.6, render: ({t, d}) => (
       <Sc t={t} d={d} hud={['19:30', 'вечер']} dim={0.3}>
         <L par={0.15}><WarmRoom /></L>
-        <L par={0.7}><Phone x={280} y={190} at={4} contacts={[{name: 'Рита', sub: 'девушка', color: '#e8a84a'}, {name: 'Дебра', sub: 'сестра', color: '#4a8ae8'}]} /></L>
+        <L par={0.7}><In from="down" dur={14} dist={700}><Phone x={280} y={190} at={12} contacts={[{name: 'Рита', sub: 'девушка', color: '#e8a84a'}, {name: 'Дебра', sub: 'сестра', color: '#4a8ae8'}]} /></In></L>
       </Sc>)},
     {w: 2.8, render: ({t, d}) => (
       <Sc t={t} d={d} hud={['19:45', 'вечер']}>
         <L par={0.15}><WarmRoom /></L>
         <L par={0.3}><Canvas><Standing x={540} y={260} h={1250} body="#0a0c12" legs="#0a0c12" hair="#0a0c12" skin="#0a0c12" /></Canvas></L>
-        <L par={0.7}><Actor who="rita" x={290} y={520} w={600} look={{smile: 1, lookX: 0.4}} rimL="#ffcf86" rimR="#ffcf86" /></L>
-        <L par={0.7}><Actor who="debra" x={790} y={520} w={600} look={{smile: 0.9, lookX: -0.4}} rimL="#ffcf86" rimR="#ffcf86" /></L>
+        <L par={0.7}><In from="left" dur={12} dist={300}><Actor who="rita" x={290} y={520} w={600} look={{smile: 1, lookX: 0.4}} rimL="#ffcf86" rimR="#ffcf86" /></In></L>
+        <L par={0.7}><In from="right" dur={12} dist={300}><Actor who="debra" x={790} y={520} w={600} look={{smile: 0.9, lookX: -0.4}} rimL="#ffcf86" rimR="#ffcf86" /></In></L>
       </Sc>)},
   ],
   // 5 — Ice Truck Killer
@@ -125,11 +127,12 @@ export const SCENES: ShotDef[][] = [
       <Sc t={t} d={d} hud={['21:15', 'вечер']} c0={{z: 1}} c1={{z: 1.07}}>
         <L par={0.1}><Bg a="#241a12" b="#0e0a08" /></L>
         <L par={0.6}><Dossier x={190} y={250} w={700} no="ПРОФИЛЬ" sub="УБИЙЦА ИЗ ГРУЗОВИКА" photo={<div style={{position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#8fa0b2', font: '900 200px Inter'}}>?</div>} rows={[['ПОЧЕРК', 'ЧИСТЫЙ'], ['ТЕЛА', 'ОХЛАЖДЕНЫ']]} /></L>
+        <L par={0.95}><Canvas><Hand x={760} y={interpolate(t, [10, 32], [2000, 760], clamp)} s={0.9} rot={-18} point /></Canvas></L>
       </Sc>)},
     {w: 3.4, render: ({t, d, vt}) => (
       <Sc t={t} d={d} hud={['09:30', 'утро']} c0={{z: 1}} c1={{z: 1.07}}>
         <L par={0.1}><Bg a="#506680" b="#1c2638" /></L>
-        <L par={0.6}><IdBadge x={260} y={330} title="Отдел убийств" sub="Дебра Морган" who={<Photo who="debra" />} /></L>
+        <L par={0.6}><In from="up" dur={14} dist={900}><IdBadge x={260} y={330} title="Отдел убийств" sub="Дебра Морган" who={<Photo who="debra" />} /></In></L>
         <Tag text="повышение" x={760} y={1000} at={Math.max(5, vt(15))} rot={-5} size={72} color="#1f9d55" />
       </Sc>)},
   ],
@@ -137,12 +140,14 @@ export const SCENES: ShotDef[][] = [
   [
     {w: 1.9, render: ({t, d}) => (
       <Sc t={t} d={d} hud={['00:40', 'ночь']} c0={{z: 1}} c1={{z: 1.18}}>
-        <L par={0.1}><Bg a="#0a0c14" b="#05060a" /></L><L par={0.5}><Canvas><Door x={370} y={420} open={0.55} /><Standing x={190} y={760} h={640} body="#10131c" legs="#0a0c12" hair="#0a0c12" skin="#0a0c12" /></Canvas></L>
+        <L par={0.1}><Bg a="#0a0c14" b="#05060a" /></L><L par={0.5}><Canvas><Door x={370} y={420} open={0.55} /><Standing x={interpolate(t, [0, d], [150, 300])} y={760} h={640} body="#1c2232" legs="#12161f" hair="#12161f" skin="#12161f" /></Canvas></L>
+        <Rays x={430} y={480} n={3} spread={80} len={1300} op={0.22} angle={-10} />
       </Sc>)},
     {w: 1.9, render: ({t, d}) => (
       <Sc t={t} d={d} hud={['00:44', 'ночь']} dim={0.4}>
         <L par={0.15}><WarmRoom lamp={false} /></L>
-        <L par={0.7}><div style={{position: 'absolute', left: 240, top: 360, width: 600, height: 700, background: '#f4ecd6', boxShadow: '0 30px 60px rgba(0,0,0,.6)', borderRadius: 8, padding: 50}}>{[80, 60, 70].map((w, i) => <div key={i} style={{height: 18, width: `${w}%`, background: '#c8c0aa', borderRadius: 9, marginBottom: 34}} />)}<svg width={480} height={300}><path d="M60 230C120 20 380 40 330 190C300 270 130 250 160 130" fill="none" stroke="#b01020" strokeWidth={16} strokeLinecap="round" /></svg></div></L>
+        <L par={0.7}><In from="right" dur={14} dist={800}><div style={{position: 'absolute', left: 240, top: 360, width: 600, height: 700, background: '#f4ecd6', boxShadow: '0 30px 60px rgba(0,0,0,.6)', borderRadius: 8, padding: 50}}>{[80, 60, 70].map((w, i) => <div key={i} style={{height: 18, width: `${w}%`, background: '#c8c0aa', borderRadius: 9, marginBottom: 34}} />)}<svg width={480} height={300}><path d="M60 230C120 20 380 40 330 190C300 270 130 250 160 130" fill="none" stroke="#b01020" strokeWidth={16} strokeLinecap="round" /></svg></div></In></L>
+        <L par={0.95}><Canvas><Hand x={interpolate(t, [0, 14], [2000, 940], clamp)} y={760} s={0.9} rot={-90} /></Canvas></L>
         <Plate text="послание" x={540} y={1130} at={6} size={44} />
       </Sc>)},
     {w: 1.7, render: ({t, d, vt}) => (
@@ -161,7 +166,7 @@ export const SCENES: ShotDef[][] = [
     {w: 2.7, render: ({t, d}) => (
       <Sc t={t} d={d} hud={['11:05', 'утро']} c0={{z: 1}} c1={{z: 1.1}}>
         <L par={0.1}><Bg a="#05060a" b="#05060a" /></L>
-        <L par={0.5}><Lens x={540} y={720} r={440} ring="#14161e"><div style={{position: 'absolute', inset: 0, background: 'linear-gradient(180deg,#a8c4dc,#6a7a90)'}}><Canvas style={{left: -100, top: -280}}><rect x={0} y={1020} width={1080} height={400} fill="#5a6070" /><Standing x={540} y={560} h={640} body="#c8c0b0" legs="#3a4254" hair="#2a1812" skin="#c98f76" back={false} /><g transform="rotate(-10 540 900)"><rect x={-100} y={880} width={1300} height={64} fill="#f2c81a" /></g></Canvas></div></Lens></L>
+        <L par={0.5}><Lens x={540} y={720} r={440} ring="#14161e"><div style={{position: 'absolute', inset: 0, background: 'linear-gradient(180deg,#a8c4dc,#6a7a90)'}}><Canvas style={{left: -100, top: -280}}><rect x={0} y={1020} width={1080} height={400} fill="#5a6070" /><Standing x={interpolate(t, [0, d], [380, 640])} y={560} h={640} body="#c8c0b0" legs="#3a4254" hair="#2a1812" skin="#c98f76" back={false} /><g transform="rotate(-10 540 900)"><rect x={-100} y={880} width={1300} height={64} fill="#f2c81a" /></g></Canvas></div></Lens></L>
         <Plate text="слишком большой интерес" x={540} y={1130} at={8} size={40} />
       </Sc>)},
   ],
@@ -262,7 +267,7 @@ export const SCENES: ShotDef[][] = [
     {w: 2.0, render: ({t, d, vt}) => (
       <Sc t={t} d={d} hud={['04:20', 'ночь']} c0={{z: 1}} c1={{z: 1.12}}>
         <L par={0.1}><Bg a="#05070e" b="#03040a" c="#080b16" /></L>
-        <L par={0.5}><Canvas><rect x={0} y={1200} width={1080} height={720} fill="#0a0e18" /><rect x={110} y={900} width={800} height={290} rx={30} fill="#1a2438" /><path d="M200 900C240 700 420 700 460 900Z" fill="#5a4a3a" /><path d="M170 920C300 800 640 800 840 920L840 1170L170 1170Z" fill="#2a3a58" /><Door x={720} y={300} open={0.6} /><Standing x={860} y={600} h={620} body="#05060a" legs="#05060a" hair="#05060a" skin="#05060a" /></Canvas></L>
+        <L par={0.5}><Canvas><rect x={0} y={1200} width={1080} height={720} fill="#0a0e18" /><rect x={110} y={900} width={800} height={290} rx={30} fill="#1a2438" /><path d="M200 900C240 700 420 700 460 900Z" fill="#5a4a3a" /><path d="M170 920C300 800 640 800 840 920L840 1170L170 1170Z" fill="#2a3a58" /><Door x={720} y={300} open={0.6} /><Standing x={interpolate(t, [0, d], [890, 740])} y={600} h={620} body="#05060a" legs="#05060a" hair="#05060a" skin="#05060a" /></Canvas></L>
         <Tag text="ловушка" x={540} y={1060} at={Math.max(6, vt(8))} rot={-5} size={84} />
       </Sc>)},
     {w: 2.0, render: ({t, d}) => (
@@ -278,7 +283,8 @@ export const SCENES: ShotDef[][] = [
       <Sc t={t} d={d} hud={['09:00', 'утро']} c0={{z: 1}} c1={{z: 1.07}}>
         <L par={0.1}><Bg a="#241a12" b="#0e0a08" /></L>
         <L par={0.6}><Dossier x={190} y={250} w={700} no="ДЕЛО №0001" sub="МАЙАМИ-МЕТРО · ОТДЕЛ УБИЙСТВ" photo={<Photo who="brian" />} rows={[['СТАТУС', 'ЗАКРЫТО']]} /></L>
-        <Tag text="дело закрыто" x={540} y={1000} at={Math.max(4, 6)} rot={-6} size={84} color="#1f9d55" />
+        <L par={0.95}><Canvas><g transform={`translate(0 ${interpolate(t, [0, 9], [-800, 0], clamp)})`}><rect x={410} y={640} width={260} height={150} rx={20} fill="#1b1f2a" /><rect x={470} y={510} width={140} height={150} rx={20} fill="#3a4152" /><Hand x={540} y={380} s={0.8} rot={180} /></g></Canvas></L>
+        <Tag text="дело закрыто" x={540} y={1000} at={10} rot={-6} size={84} color="#1f9d55" />
       </Sc>)},
     {w: 1.8, render: ({t, d}) => (
       <Sc t={t} d={d} hud={['23:50', 'ночь']} c0={{z: 1}} c1={{z: 1.08}}>

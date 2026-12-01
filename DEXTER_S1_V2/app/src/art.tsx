@@ -151,3 +151,15 @@ export const Limb: React.FC<{x: number; y: number; kind: 'leg' | 'arm' | 'hand';
     {kind === 'hand' && <><rect x={-30} y={30} width={60} height={70} rx={18} fill="#e8c6a8" />{[-24, -8, 8, 24].map((dx, i) => <rect key={i} x={dx - 6} y={-30 + (i === 1 || i === 2 ? -10 : 0)} width={12} height={70} rx={6} fill="#e8c6a8" />)}</>}</g>
 );
 export {Grad};
+
+export const Hand: React.FC<{x: number; y: number; s?: number; rot?: number; sleeve?: string; skin?: string; point?: boolean}> = ({x, y, s = 1, rot = 0, sleeve = '#2a3140', skin = '#d9a58a', point = false}) => (
+  <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
+    <rect x={-74} y={150} width={148} height={900} rx={50} fill={sleeve} /><rect x={-80} y={128} width={160} height={46} rx={14} fill="#f1efe8" />
+    <defs><linearGradient id="hskin" x1={0} x2={1}><stop offset={0} stopColor={skin} /><stop offset={1} stopColor="#b98266" /></linearGradient></defs>
+    <rect x={-58} y={0} width={116} height={150} rx={40} fill="url(#hskin)" />
+    {point ? <><rect x={-46} y={-170} width={30} height={190} rx={15} fill="url(#hskin)" /><rect x={-12} y={-20} width={26} height={60} rx={13} fill="url(#hskin)" /><rect x={20} y={-10} width={26} height={60} rx={13} fill="url(#hskin)" /></>
+      : <>{[-45, -15, 15, 45].map((dx, i) => <rect key={i} x={dx - 13} y={-72 - (i === 1 || i === 2 ? 14 : 0)} width={26} height={96} rx={13} fill="url(#hskin)" />)}</>}
+    <rect x={-92} y={44} width={44} height={96} rx={20} fill="url(#hskin)" transform="rotate(-28 -70 90)" />
+  </g>
+);
+export const LabDesk: React.FC = () => (<Canvas><rect x={0} y={1180} width={1080} height={740} fill="#d6dfe4" /><rect x={0} y={1180} width={1080} height={16} fill="#eef3f5" /><rect x={0} y={1196} width={1080} height={724} fill="#aebcc6" opacity={0.35} /></Canvas>);

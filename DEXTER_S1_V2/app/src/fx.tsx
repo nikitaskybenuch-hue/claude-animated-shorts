@@ -33,12 +33,12 @@ export const L: React.FC<{par?: number; zk?: number; blur?: number; op?: number;
   const c = useShot(); const z = 1 + (c.z - 1) * (zk ?? par);
   return <AbsoluteFill style={{transform: `translate(${-c.x * par}px, ${-c.y * par}px) scale(${z})`, transformOrigin: '50% 50%', filter: blur ? `blur(${blur}px)` : undefined, opacity: op, ...style}}>{children}</AbsoluteFill>;
 };
-export const Actor: React.FC<{who: string; x: number; y: number; w: number; flip?: boolean; look?: Record<string, number>; rimL?: string; rimR?: string; dark?: boolean; shadow?: number; rot?: number; breathe?: boolean; op?: number; turn?: number}> = ({who, x, y, w, flip, look, rimL, rimR, dark, shadow, rot = 0, breathe = true, op = 1, turn = 0}) => {
+export const Actor: React.FC<{who: string; x: number; y: number; w: number; flip?: boolean; look?: Record<string, number>; rimL?: string; rimR?: string; dark?: boolean; shadow?: number; rot?: number; breathe?: boolean; op?: number; turn?: number; full?: boolean; pants?: string}> = ({who, x, y, w, flip, look, rimL, rimR, dark, shadow, rot = 0, breathe = true, op = 1, turn = 0, full = false, pants}) => {
   const c = useShot(); const br = breathe ? Math.sin(c.t / 22) * 2 : 0;
   const blinkT = (c.t + (who.length * 17)) % 96; const blink = blinkT > 91 ? 1 : 0;
   return (
-    <div style={{position: 'absolute', left: x - w / 2, top: y + br, width: w, height: w * 4 / 3, transform: `${flip ? 'scaleX(-1)' : ''} rotate(${rot}deg)`, transformOrigin: '50% 40%', opacity: op}}>
-      <Person who={who} look={{blink, turn, ...look}} rimL={rimL} rimR={rimR} dark={dark} shadow={shadow} />
+    <div style={{position: 'absolute', left: x - w / 2, top: y + br, width: w, height: w * (full ? 2.6 : 4 / 3), transform: `${flip ? 'scaleX(-1)' : ''} rotate(${rot}deg)`, transformOrigin: '50% 40%', opacity: op}}>
+      <Person who={who} look={{blink, turn, ...look}} rimL={rimL} rimR={rimR} dark={dark} shadow={shadow} full={full} pants={pants} />
     </div>
   );
 };
@@ -99,4 +99,17 @@ export const Skyline: React.FC<{y: number; color: string; seed?: string; lit?: s
 export const Label: React.FC<{text: string; at: number; x?: number; y?: number; color?: string; size?: number}> = ({text, at, x = 70, y = 300, color = '#fff', size = 52}) => {
   const c = useShot(); const k = interpolate(c.t, [at, at + 8], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   return <div style={{position: 'absolute', left: x, top: y, opacity: k, transform: `translateX(${(1 - k) * -40}px)`, color, font: `800 ${size}px Inter`, letterSpacing: 4, textTransform: 'uppercase', padding: '10px 22px', background: 'rgba(0,0,0,.55)', borderLeft: '8px solid #e01426'}}>{text}</div>;
+};
+
+/** entrance: slide/scale in with ease-out (straight, no wobble) */
+export const In: React.FC<{from?: 'left' | 'right' | 'up' | 'down' | 'scale'; at?: number; dur?: number; dist?: number; children: React.ReactNode}> = ({from = 'down', at = 0, dur = 12, dist = 220, children}) => {
+  const c = useShot(); const k = Easing.out(Easing.cubic)(Math.min(1, Math.max(0, (c.t - at) / dur)));
+  const dx = from === 'left' ? -dist : from === 'right' ? dist : 0, dy = from === 'up' ? -dist : from === 'down' ? dist : 0;
+  return <AbsoluteFill style={{transform: `translate(${dx * (1 - k)}px, ${dy * (1 - k)}px) scale(${from === 'scale' ? 0.8 + 0.2 * k : 1})`, opacity: Math.min(1, k * 2)}}>{children}</AbsoluteFill>;
+};
+/** soft volumetric light shafts */
+export const Rays: React.FC<{x: number; y?: number; n?: number; spread?: number; len?: number; color?: string; op?: number; angle?: number}> = ({x, y = 0, n = 4, spread = 110, len = 1500, color = '255,244,214', op = 0.16, angle = 18}) => {
+  const c = useShot(); const fl = 0.9 + Math.sin(c.t / 17) * 0.06;
+  return <svg width={W} height={H} style={{position: 'absolute', left: 0, top: 0}}><defs><linearGradient id="rayg" x1={0} y1={0} x2={0} y2={1}><stop offset={0} stopColor={`rgb(${color})`} stopOpacity={op * fl} /><stop offset={1} stopColor={`rgb(${color})`} stopOpacity={0} /></linearGradient></defs>
+    {[...Array(n)].map((_, i) => <polygon key={i} points={`${x + i * spread - 30},${y} ${x + i * spread + 40},${y} ${x + i * spread + 40 + angle * len / 20 + 120},${y + len} ${x + i * spread - 30 + angle * len / 20},${y + len}`} fill="url(#rayg)" />)}</svg>;
 };
