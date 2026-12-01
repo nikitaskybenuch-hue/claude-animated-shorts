@@ -18,7 +18,7 @@ export const SPECS: Record<string, Spec> = {
   stew: {id: 'stew', skin: ['#e0ac95', '#f3c9b2', '#cc977f'], hair: 'bob', hairC: '#5a3a26', hairHl: '#8a5a3a', eye: '#4a3a2a', brow: '#4a2e1c', browW: 8, w: 134, j: 92, stubble: 0, lips: '#c4506a', lash: true, cloth: 'cardigan', c1: '#79b4d8', c2: '#ffffff'},
   laguerta: {id: 'laguerta', skin: ['#c9967e', '#e0b098', '#b3806a'], hair: 'wavy', hairC: '#1a0f0e', hairHl: '#5a3a38', eye: '#2a1810', brow: '#150c0a', browW: 9, w: 136, j: 92, stubble: 0, lips: '#c01830', lash: true, earrings: true, cloth: 'suit', c1: '#6a1620', c2: '#f1ebe6'},
 };
-const INK = '#0a0508';
+const INK = 'transparent'; // v2: flat, outline-free look
 const faceD = (w: number, j: number) => `M300 120C${255 - w + 45 + 0} 120 ${300 - w} 220 ${305 - w} 330C${310 - w} 430 ${300 - j} 520 300 565C${300 + j} 520 ${290 + w} 430 ${295 + w} 330C${300 + w} 220 ${345 + w - 45} 120 300 120Z`.replace(/(\d+)\.0+/g, '$1');
 export const Person: React.FC<{who: string; look?: Partial<Look>; rimL?: string; rimR?: string; shadow?: number; dark?: boolean}> = ({who, look, rimL = '#ff2a3a', rimR = '#2a6bff', shadow = 0, dark = false}) => {
   const s = SPECS[who]; const k = {...L0, ...look}; const u = useId().replace(/:/g, '');

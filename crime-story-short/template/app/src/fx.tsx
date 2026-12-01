@@ -34,10 +34,10 @@ export const L: React.FC<{par?: number; zk?: number; blur?: number; op?: number;
   return <AbsoluteFill style={{transform: `translate(${-c.x * par}px, ${-c.y * par}px) scale(${z})`, transformOrigin: '50% 50%', filter: blur ? `blur(${blur}px)` : undefined, opacity: op, ...style}}>{children}</AbsoluteFill>;
 };
 export const Actor: React.FC<{who: string; x: number; y: number; w: number; flip?: boolean; look?: Record<string, number>; rimL?: string; rimR?: string; dark?: boolean; shadow?: number; rot?: number; breathe?: boolean; op?: number; turn?: number}> = ({who, x, y, w, flip, look, rimL, rimR, dark, shadow, rot = 0, breathe = true, op = 1, turn = 0}) => {
-  const c = useShot(); const br = breathe ? Math.sin(c.t / 14) * 5 : 0;
+  const c = useShot(); const br = breathe ? Math.sin(c.t / 22) * 2 : 0;
   const blinkT = (c.t + (who.length * 17)) % 96; const blink = blinkT > 91 ? 1 : 0;
   return (
-    <div style={{position: 'absolute', left: x - w / 2, top: y + br, width: w, height: w * 4 / 3, transform: `${flip ? 'scaleX(-1)' : ''} rotate(${rot + Math.sin(c.t / 40) * 0.8}deg)`, transformOrigin: '50% 40%', opacity: op, filter: 'drop-shadow(0 30px 50px rgba(0,0,0,.65))'}}>
+    <div style={{position: 'absolute', left: x - w / 2, top: y + br, width: w, height: w * 4 / 3, transform: `${flip ? 'scaleX(-1)' : ''} rotate(${rot}deg)`, transformOrigin: '50% 40%', opacity: op}}>
       <Person who={who} look={{blink, turn, ...look}} rimL={rimL} rimR={rimR} dark={dark} shadow={shadow} />
     </div>
   );

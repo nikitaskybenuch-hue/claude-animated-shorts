@@ -1,6 +1,6 @@
 ---
 name: crime-story-short
-description: Make a vertical (1080x1920) animated true-crime / mystery / series-recap short with Russian voice-over, word-synced subtitles and an original synthesized score, entirely with free tools (Remotion + SVG props + Piper CC0 voice + ffmpeg). Prop-driven "evidence board" cartoon style with clock stamps, case folders and rubber stamps. Supports 40 s trial parts and 2-3 minute multi-part episodes. Use when the user asks for a short/series video about a crime, mystery, show recap or true story "in the same style", "part 1/2/3", or says "use the crime story skill".
+description: Make a vertical (1080x1920) animated true-crime / mystery / series-recap short with Russian voice-over, word-synced subtitles and an original synthesized score, entirely with free tools (Remotion + SVG props + Piper CC0 voice + ffmpeg). Clean flat-vector, outline-free cartoon style with clock pill, case folders, tags and stamps (v2). Supports 40 s trial parts and 2-3 minute multi-part episodes. Use when the user asks for a short/series video about a crime, mystery, show recap or true story "in the same style", "part 1/2/3", or says "use the crime story skill".
 ---
 
 # crime-story-short
@@ -49,6 +49,16 @@ Time refs are `[scene, seconds-from-scene-start | "wN" (Nth word of that scene) 
 - `props.tsx`: `Folder`, `Ticket`, `Note`, `Briefcase`, `Cash`, `Glass`, `Parachute(s4)`, `Clock`, `Plane`, `Cabin`, `SeatMap`, `Moon`, `Stars`, `Skyline2`, `Mountains`, `Forest`. Add new props here, flat fills + 5-6 px ink outline `#14101a`.
 - `hud.tsx`: `TimeTag` (top-left "• 23:41 ночь"), `PartTag`, `Stamp` (slams in), `Bubble`.
 Prefer **objects and situations over talking heads**: a case folder with a stamp, a ticket, a briefcase, a clock, a map beat a face every time. Use a face for emotion beats only.
+
+## Look rules (v2, measured on the reference short)
+Reference facts: 85.8 s, **36 shots (avg 2.4 s, 0.9-5.7 s), all hard cuts**, loudness -19.6 LUFS, 196 spoken words, second-person hook.
+- **Clean and straight.** Flat shapes with soft gradients, **no outlines** on people (`people.tsx` `INK` is transparent), no grain, no fog, light vignette only (`k` about 0.3), no rotation or wobble, no blur transitions. The camera only does a slow straight push (`z` 1 -> 1.06) or a few px of pan. Tilt only on deliberate stickers (`Tag`, stamps).
+- **Hard cuts only.** No whips, no dips, no flashes. A new picture every 1.5-3 s; insert shots (a lens on a detail, a phone, an ID badge, a dossier, a door) between face shots.
+- **HUD on every shot:** clock pill (`TimeTag time="23:41" period="ночь"`) top-left, channel mark top-right. Labels as `Tag` (red, tilted), `Plate` (yellow), stamps.
+- **Subtitles:** heavy caps, thick round black stroke, 2-3 word chunks at y 1215-1545, yellow for names/numbers, red for danger words, 8% pop only (no overshoot).
+- **Composition:** art area y 200-1180, subtitles below, bottom 300 px free. Environments are full-frame SVG (`art.tsx`: `LabRoom`, `Plastic`, `WarmRoom`, `NightRoad`, `OldHouse`, `Container`, `BarsWindow`, `CarNight`), people are `Actor` busts or `Standing` figures, details are props (`Dossier`, `Phone`, `Card`, `IdBadge`, `UiPanel`, `Lens`, `Pawn`, `Door`, `Cup`, `Limb`).
+- **Cuts by word, not by index:** `CUTS` entries are the spoken word a shot starts on (`'Ночью'`, `'А#2'` = second "А"); the first shot starts at 0; `'end'` = outro.
+- Do not reproduce the reference's script or scenes. Same craft, own story, own drawings, own HUD mark.
 
 ## Layout rules learned the hard way
 - Subtitles live at y 1215-1545 (Shorts UI covers the bottom ~300 px). Keep labels/big text at y < 1180 or in the top band (y ~230). Never put a prop label under the subtitles.

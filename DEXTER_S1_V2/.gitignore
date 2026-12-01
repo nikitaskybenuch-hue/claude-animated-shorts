@@ -1,0 +1,4 @@
+app/node_modules
+final_video/*.mp4
+voice/mix_pre.wav
+app/public/mix.wav

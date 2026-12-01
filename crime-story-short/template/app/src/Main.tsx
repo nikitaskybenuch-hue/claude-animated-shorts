@@ -32,25 +32,28 @@ const Subs: React.FC = () => {
   const idx = chunks.findIndex((c, i) => t >= c.s - 0.04 && t < (chunks[i + 1] && chunks[i + 1].s - 0.04 < c.e + 0.18 ? chunks[i + 1].s - 0.04 : c.e + 0.18));
   if (idx < 0) return null;
   const c = chunks[idx]; const k = interpolate(t - (c.s - 0.04), [0, 0.14], [0, 1], {extrapolateRight: 'clamp'});
-  const sc = 0.78 + 0.22 * k + Math.sin(k * Math.PI) * 0.07;
+  const sc = 0.92 + 0.08 * k;
   const top = (kw as any).topFrom && c.scene === (kw as any).topFrom.scene && c.s > timeline.scenes[(kw as any).topFrom.scene - 1].start + (kw as any).topFrom.after ? 90 : 1215;
   return (
     <div style={{position: 'absolute', left: 60, width: 960, top, height: 330, display: 'flex', alignItems: 'center', justifyContent: 'center', textAlign: 'center', transform: `scale(${sc})`, opacity: k}}>
-      <div style={{font: '900 92px Inter', lineHeight: 1.08, textTransform: 'uppercase', letterSpacing: 1, WebkitTextStroke: '10px #000', paintOrder: 'stroke fill', textShadow: '0 8px 30px rgba(0,0,0,.85)'}}>
+      <div style={{font: '900 92px Inter', lineHeight: 1.08, textTransform: 'uppercase', letterSpacing: 1, WebkitTextStroke: '11px #000', strokeLinejoin: 'round', paintOrder: 'stroke fill', textShadow: '0 8px 30px rgba(0,0,0,.85)'}}>
         {c.ws.filter((w) => norm(w.w) !== '').map((w, i) => <span key={i} style={{color: colorOf(w.w, false), marginRight: 22, display: 'inline-block'}}>{w.w.replace(/[.,]$/, '')}</span>)}
       </div>
     </div>
   );
 };
 
+const findWord = (ws: Wd[], spec: string, after: number) => {const [w, nth] = spec.split('#'); let need = nth ? parseInt(nth, 10) : 1; const n = norm(w); for (let i = after + 1; i < ws.length; i++) if (norm(ws[i].w) === n && --need === 0) return i; throw new Error('cut word not found: ' + spec);};
 const Scene: React.FC<{n: number; dur: number; voiceOff: number}> = ({n, dur, voiceOff}) => {
   const defs = SCENES[n - 1]; const tot = defs.reduce((a, s) => a + s.w, 0);
   const ws = (words as Record<string, {words: Wd[]}>)[String(n)].words;
   const vt = (i: number) => Math.round((voiceOff + ws[i].s) * FPS);
+  let lastIdx = -1;
   const starts = defs.map((_, i) => {
     if (i === 0) return 0; const c = CUTS[n - 1][i - 1];
     if (c === 'end') return dur - Math.round(((timeline as any).outro ?? 3.0) * FPS);
     if (typeof c === 'number') return Math.max(10, vt(c) - 3);
+    if (typeof c === 'string') {const k = findWord(ws, c, lastIdx); lastIdx = k; return Math.max(10, vt(k) - 3);}
     return Math.round(dur * defs.slice(0, i).reduce((a, x) => a + x.w, 0) / tot);
   });
   return <>{defs.map((s, i) => {
