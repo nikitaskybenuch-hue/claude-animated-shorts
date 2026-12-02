@@ -1,6 +1,9 @@
 import React from 'react';
 import {Composition} from 'remotion';
 import {CharSheet} from './CharSheet';
+import {Episode6Journey} from './ep06journey/Comp';
+import {Episode6Wide} from './ep06journey/CompWide';
+import {TOTAL as TOTAL6} from './ep06journey/timeline';
 import {Episode1Long, TOTAL1L, Episode2Long, TOTAL2L} from './long/LongComp';
 import {Episode5Full, TOTAL as TOTAL5} from './ep05full/Comp';
 import {Humanity} from './Humanity';
@@ -18,6 +21,8 @@ export const Root: React.FC = () => (
     <Composition id="Episode5Full" component={Episode5Full} durationInFrames={Math.round(TOTAL5 * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Episode1Long" component={Episode1Long} durationInFrames={Math.round(TOTAL1L * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Episode2Long" component={Episode2Long} durationInFrames={Math.round(TOTAL2L * 30)} fps={30} width={1080} height={1920} />
+    <Composition id="Episode6Wide" component={Episode6Wide} durationInFrames={Math.round(TOTAL6 * 30)} fps={30} width={1920} height={1080} />
+    <Composition id="Episode6Journey" component={Episode6Journey} durationInFrames={Math.round(TOTAL6 * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Humanity" component={Humanity} durationInFrames={1800} fps={30} width={1080} height={1920} />
     <Composition id="Episode1HQ" component={Episode1HQ} durationInFrames={1800} fps={30} width={1080} height={1920} />
     <Composition id="Episode2Rome" component={Episode2Rome} durationInFrames={(TL2 as any).frames} fps={30} width={1080} height={1920} />

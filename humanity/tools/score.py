@@ -7,6 +7,11 @@ PROG = {  # chord = (bass midi, triad midi tones); each lasts 2 bars
     "gentle": [(43, (62, 67, 71)), (38, (62, 66, 69)), (45, (64, 69, 73)), (47, (62, 66, 71))],      # G  D  A  Bm
 }
 SCALE = (62, 64, 66, 67, 69, 71, 73, 74, 76, 78, 79, 81, 83, 85, 86)   # D major
+# extra moods for long-form films (added for Episode 6; the original two are unchanged)
+PROG["wonder"] = [(38, (62, 66, 69)), (47, (62, 66, 71)), (43, (62, 67, 71)), (45, (61, 64, 69))]    # D  Bm G  A
+PROG["somber"] = [(38, (62, 65, 69)), (46, (62, 65, 70)), (41, (60, 65, 69)), (48, (60, 64, 67))]    # Dm Bb F  C
+PROG["mystery"] = [(45, (64, 69, 72)), (41, (65, 69, 72)), (48, (64, 67, 72)), (43, (62, 67, 71))]   # Am F  C  G
+SCALES = {"somber": (62, 64, 65, 67, 69, 70, 72, 74, 76, 77, 79, 81, 82, 84, 86), "mystery": (60, 62, 64, 65, 67, 69, 71, 72, 74, 76, 77, 79, 81, 83, 84)}
 
 
 def make_score(total, sr, seed=7, mood="bright", bpm=76, hook=True, end_t=None):
@@ -17,7 +22,7 @@ def make_score(total, sr, seed=7, mood="bright", bpm=76, hook=True, end_t=None):
     bar = 4 * beat
     chord_len = 2 * bar
     midi = lambda m: 440 * 2 ** ((m - 69) / 12)
-    prog = PROG[mood]
+    prog = PROG[mood]; SC = SCALES.get(mood, SCALE)
 
     # intensity arc: quiet open, build to ~65 %, long soft landing
     tt = np.linspace(0, 1, 600)
@@ -80,8 +85,8 @@ def make_score(total, sr, seed=7, mood="bright", bpm=76, hook=True, end_t=None):
             tb = t + b * bar
             if tb >= total: break
             idx = {0: (7, 9), 1: (8, 6), 2: (9, 7), 3: (10, 8)}[ci % 4][b]
-            if inten(tb) > .72: idx = min(idx + 2, len(SCALE) - 1)
-            add(bell(midi(SCALE[idx] + 12), 3.0, .13 + .1 * inten(tb)), tb + beat * .5)
+            if inten(tb) > .72: idx = min(idx + 2, len(SC) - 1)
+            add(bell(midi(SC[idx] + 12), 3.0, .13 + .1 * inten(tb)), tb + beat * .5)
         t += chord_len; ci += 1
 
     def chime(f, dur, vel):
