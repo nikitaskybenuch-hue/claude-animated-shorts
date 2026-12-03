@@ -1,0 +1,16 @@
+[
+ {"id": "b1", "tr": "cut", "kw": ["clock.", "Sixty", "twenty-four"], "vo": "Look at any clock. Sixty seconds. Sixty minutes. Twenty-four hours."},
+ {"id": "b2", "tr": "flash", "kw": ["Why?", "ten?", "hundred?"], "vo": "Why? Why not ten? Or a hundred?"},
+ {"id": "b3", "tr": "zoom", "kw": ["four", "thousand", "1793,", "away."], "vo": "The answer is about four thousand years old. And in 1793, one country tried to throw it away. Stay to the end."},
+ {"id": "b4", "tr": "sweep", "kw": ["Mesopotamia.", "sixties.", "Babylonians", "astronomy."], "vo": "It starts in ancient Mesopotamia. The Sumerians counted in sixties. Later, the Babylonians used that same system for their astronomy."},
+ {"id": "b5", "tr": "sweep", "kw": ["sixty?", "divides"], "vo": "Why sixty? Nobody knows for sure. But sixty is a wonderful number to share. It divides by two, three, four, five, six, ten, twelve, fifteen, twenty and thirty."},
+ {"id": "b6", "tr": "zoom", "kw": ["theory", "hands.", "twelve", "five.", "Sixty."], "vo": "One theory says the answer is in your hands. Use your thumb to count the twelve finger segments on one hand. Do it five times, keeping track with the other hand. Twelve times five. Sixty."},
+ {"id": "b7", "tr": "sweep", "kw": ["Egypt,", "night", "twelve", "stars", "shadows."], "vo": "Meanwhile in Egypt, astronomers split the night into twelve parts, each marked by stars rising one after another. The day got twelve parts too, measured by shadows."},
+ {"id": "b8", "tr": "flash", "kw": ["day.", "night.", "twenty-four", "equal."], "vo": "Twelve for the day. Twelve for the night. Many historians trace our twenty-four hours back to that. But those hours were not equal. A summer daytime hour was longer than a winter one."},
+ {"id": "b9", "tr": "sweep", "kw": ["Greek", "circles.", "Ptolemy", "sixty"], "vo": "Then Greek astronomers borrowed the Babylonian sixties to measure circles. In the second century, Ptolemy split each degree into sixty small parts, and each of those into sixty again."},
+ {"id": "b10", "tr": "zoom", "kw": ["Latin,", "minute.", "second.", "words"], "vo": "In Latin, the first small part became the minute. The second small part became the second. That is literally where the words come from."},
+ {"id": "b11", "tr": "sweep", "kw": ["centuries,", "minute", "hand."], "vo": "But for centuries, everyday clocks did not even have a minute hand. Nobody needed one."},
+ {"id": "b12", "tr": "glitch", "kw": ["1793.", "tens.", "ten", "hundred"], "vo": "Then came 1793. Revolutionary France wanted everything in tens. A new clock. Ten hours a day. A hundred minutes an hour. A hundred seconds a minute."},
+ {"id": "b13", "tr": "flash", "kw": ["never", "1795,", "sixty", "won."], "vo": "It never caught on. In April 1795, after less than two years, it stopped being required. The ancient sixty won."},
+ {"id": "b14", "tr": "iris", "kw": ["four-thousand-year-old", "message,", "Babylon.", "again."], "vo": "So every time you check the time, you are reading a four-thousand-year-old message, from people who counted under the stars of Babylon. Now look at your clock again."}
+]

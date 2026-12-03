@@ -1,0 +1,2346 @@
+{
+ "total": 131.56666666666666,
+ "voiceEnd": 128.365,
+ "beats": {
+  "b1": {
+   "a": 0.0,
+   "tr": "cut",
+   "b": 5.39
+  },
+  "b2": {
+   "a": 5.39,
+   "tr": "flash",
+   "b": 8.8
+  },
+  "b3": {
+   "a": 8.8,
+   "tr": "zoom",
+   "b": 17.66
+  },
+  "b4": {
+   "a": 17.66,
+   "tr": "sweep",
+   "b": 27.22
+  },
+  "b5": {
+   "a": 27.22,
+   "tr": "sweep",
+   "b": 37.405
+  },
+  "b6": {
+   "a": 37.405,
+   "tr": "zoom",
+   "b": 49.69
+  },
+  "b7": {
+   "a": 49.69,
+   "tr": "sweep",
+   "b": 60.2
+  },
+  "b8": {
+   "a": 60.2,
+   "tr": "flash",
+   "b": 71.81
+  },
+  "b9": {
+   "a": 71.81,
+   "tr": "sweep",
+   "b": 83.72
+  },
+  "b10": {
+   "a": 83.72,
+   "tr": "zoom",
+   "b": 91.98
+  },
+  "b11": {
+   "a": 91.98,
+   "tr": "sweep",
+   "b": 98.415
+  },
+  "b12": {
+   "a": 98.415,
+   "tr": "glitch",
+   "b": 109.55
+  },
+  "b13": {
+   "a": 109.55,
+   "tr": "flash",
+   "b": 118.66
+  },
+  "b14": {
+   "a": 118.66,
+   "tr": "iris",
+   "b": 131.56666666666666
+  }
+ },
+ "words": [
+  {
+   "w": "Look",
+   "s": 0.31,
+   "e": 0.447,
+   "beat": "b1",
+   "key": false
+  },
+  {
+   "w": "at",
+   "s": 0.447,
+   "e": 0.522,
+   "beat": "b1",
+   "key": false
+  },
+  {
+   "w": "any",
+   "s": 0.522,
+   "e": 0.71,
+   "beat": "b1",
+   "key": false
+  },
+  {
+   "w": "clock.",
+   "s": 0.71,
+   "e": 1.222,
+   "beat": "b1",
+   "key": true
+  },
+  {
+   "w": "Sixty",
+   "s": 1.222,
+   "e": 1.585,
+   "beat": "b1",
+   "key": true
+  },
+  {
+   "w": "seconds.",
+   "s": 1.585,
+   "e": 2.198,
+   "beat": "b1",
+   "key": false
+  },
+  {
+   "w": "Sixty",
+   "s": 2.198,
+   "e": 2.585,
+   "beat": "b1",
+   "key": true
+  },
+  {
+   "w": "minutes.",
+   "s": 2.585,
+   "e": 3.098,
+   "beat": "b1",
+   "key": false
+  },
+  {
+   "w": "Twenty-four",
+   "s": 3.098,
+   "e": 3.647,
+   "beat": "b1",
+   "key": true
+  },
+  {
+   "w": "hours.",
+   "s": 3.647,
+   "e": 4.71,
+   "beat": "b1",
+   "key": false
+  },
+  {
+   "w": "Why?",
+   "s": 5.57,
+   "e": 5.82,
+   "beat": "b2",
+   "key": true
+  },
+  {
+   "w": "Why",
+   "s": 5.82,
+   "e": 5.957,
+   "beat": "b2",
+   "key": true
+  },
+  {
+   "w": "not",
+   "s": 5.957,
+   "e": 6.145,
+   "beat": "b2",
+   "key": false
+  },
+  {
+   "w": "ten?",
+   "s": 6.145,
+   "e": 6.495,
+   "beat": "b2",
+   "key": true
+  },
+  {
+   "w": "Or",
+   "s": 6.495,
+   "e": 6.67,
+   "beat": "b2",
+   "key": false
+  },
+  {
+   "w": "a",
+   "s": 6.67,
+   "e": 6.77,
+   "beat": "b2",
+   "key": false
+  },
+  {
+   "w": "hundred?",
+   "s": 6.77,
+   "e": 7.82,
+   "beat": "b2",
+   "key": true
+  },
+  {
+   "w": "The",
+   "s": 8.98,
+   "e": 9.118,
+   "beat": "b3",
+   "key": false
+  },
+  {
+   "w": "answer",
+   "s": 9.118,
+   "e": 9.53,
+   "beat": "b3",
+   "key": false
+  },
+  {
+   "w": "is",
+   "s": 9.53,
+   "e": 9.642,
+   "beat": "b3",
+   "key": false
+  },
+  {
+   "w": "about",
+   "s": 9.642,
+   "e": 9.955,
+   "beat": "b3",
+   "key": false
+  },
+  {
+   "w": "four",
+   "s": 9.955,
+   "e": 10.268,
+   "beat": "b3",
+   "key": true
+  },
+  {
+   "w": "thousand",
+   "s": 10.268,
+   "e": 10.668,
+   "beat": "b3",
+   "key": true
+  },
+  {
+   "w": "years",
+   "s": 10.668,
+   "e": 10.93,
+   "beat": "b3",
+   "key": false
+  },
+  {
+   "w": "old.",
+   "s": 10.93,
+   "e": 11.68,
+   "beat": "b3",
+   "key": false
+  },
+  {
+   "w": "And",
+   "s": 11.68,
+   "e": 11.817,
+   "beat": "b3",
+   "key": false
+  },
+  {
+   "w": "in",
+   "s": 11.817,
+   "e": 11.955,
+   "beat": "b3",
+   "key": false
+  },
+  {
+   "w": "1793,",
+   "s": 11.955,
+   "e": 13.167,
+   "beat": "b3",
+   "key": true
+  },
+  {
+   "w": "one",
+   "s": 13.167,
+   "e": 13.405,
+   "beat": "b3",
+   "key": false
+  },
+  {
+   "w": "country",
+   "s": 13.405,
+   "e": 13.78,
+   "beat": "b3",
+   "key": false
+  },
+  {
+   "w": "tried",
+   "s": 13.78,
+   "e": 14.042,
+   "beat": "b3",
+   "key": false
+  },
+  {
+   "w": "to",
+   "s": 14.042,
+   "e": 14.167,
+   "beat": "b3",
+   "key": false
+  },
+  {
+   "w": "throw",
+   "s": 14.167,
+   "e": 14.442,
+   "beat": "b3",
+   "key": false
+  },
+  {
+   "w": "it",
+   "s": 14.442,
+   "e": 14.53,
+   "beat": "b3",
+   "key": false
+  },
+  {
+   "w": "away.",
+   "s": 14.53,
+   "e": 15.38,
+   "beat": "b3",
+   "key": true
+  },
+  {
+   "w": "Stay",
+   "s": 15.38,
+   "e": 15.705,
+   "beat": "b3",
+   "key": false
+  },
+  {
+   "w": "to",
+   "s": 15.705,
+   "e": 15.792,
+   "beat": "b3",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 15.792,
+   "e": 15.942,
+   "beat": "b3",
+   "key": false
+  },
+  {
+   "w": "end.",
+   "s": 15.942,
+   "e": 16.88,
+   "beat": "b3",
+   "key": false
+  },
+  {
+   "w": "It",
+   "s": 17.84,
+   "e": 17.965,
+   "beat": "b4",
+   "key": false
+  },
+  {
+   "w": "starts",
+   "s": 17.965,
+   "e": 18.34,
+   "beat": "b4",
+   "key": false
+  },
+  {
+   "w": "in",
+   "s": 18.34,
+   "e": 18.502,
+   "beat": "b4",
+   "key": false
+  },
+  {
+   "w": "ancient",
+   "s": 18.502,
+   "e": 18.915,
+   "beat": "b4",
+   "key": false
+  },
+  {
+   "w": "Mesopotamia.",
+   "s": 18.915,
+   "e": 20.215,
+   "beat": "b4",
+   "key": true
+  },
+  {
+   "w": "The",
+   "s": 20.215,
+   "e": 20.34,
+   "beat": "b4",
+   "key": false
+  },
+  {
+   "w": "Sumerians",
+   "s": 20.34,
+   "e": 20.978,
+   "beat": "b4",
+   "key": false
+  },
+  {
+   "w": "counted",
+   "s": 20.978,
+   "e": 21.415,
+   "beat": "b4",
+   "key": false
+  },
+  {
+   "w": "in",
+   "s": 21.415,
+   "e": 21.577,
+   "beat": "b4",
+   "key": false
+  },
+  {
+   "w": "sixties.",
+   "s": 21.577,
+   "e": 22.64,
+   "beat": "b4",
+   "key": true
+  },
+  {
+   "w": "Later,",
+   "s": 22.64,
+   "e": 23.077,
+   "beat": "b4",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 23.077,
+   "e": 23.165,
+   "beat": "b4",
+   "key": false
+  },
+  {
+   "w": "Babylonians",
+   "s": 23.165,
+   "e": 23.977,
+   "beat": "b4",
+   "key": true
+  },
+  {
+   "w": "used",
+   "s": 23.977,
+   "e": 24.265,
+   "beat": "b4",
+   "key": false
+  },
+  {
+   "w": "that",
+   "s": 24.265,
+   "e": 24.527,
+   "beat": "b4",
+   "key": false
+  },
+  {
+   "w": "same",
+   "s": 24.527,
+   "e": 24.852,
+   "beat": "b4",
+   "key": false
+  },
+  {
+   "w": "system",
+   "s": 24.852,
+   "e": 25.265,
+   "beat": "b4",
+   "key": false
+  },
+  {
+   "w": "for",
+   "s": 25.265,
+   "e": 25.377,
+   "beat": "b4",
+   "key": false
+  },
+  {
+   "w": "their",
+   "s": 25.377,
+   "e": 25.54,
+   "beat": "b4",
+   "key": false
+  },
+  {
+   "w": "astronomy.",
+   "s": 25.54,
+   "e": 26.79,
+   "beat": "b4",
+   "key": true
+  },
+  {
+   "w": "Why",
+   "s": 27.4,
+   "e": 27.613,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "sixty?",
+   "s": 27.613,
+   "e": 28.075,
+   "beat": "b5",
+   "key": true
+  },
+  {
+   "w": "Nobody",
+   "s": 28.075,
+   "e": 28.425,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "knows",
+   "s": 28.425,
+   "e": 28.7,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "for",
+   "s": 28.7,
+   "e": 28.838,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "sure.",
+   "s": 28.838,
+   "e": 29.525,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "But",
+   "s": 29.525,
+   "e": 29.688,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "sixty",
+   "s": 29.688,
+   "e": 30.075,
+   "beat": "b5",
+   "key": true
+  },
+  {
+   "w": "is",
+   "s": 30.075,
+   "e": 30.2,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "a",
+   "s": 30.2,
+   "e": 30.313,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "wonderful",
+   "s": 30.313,
+   "e": 30.775,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "number",
+   "s": 30.775,
+   "e": 31.025,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "to",
+   "s": 31.025,
+   "e": 31.163,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "share.",
+   "s": 31.163,
+   "e": 31.95,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "It",
+   "s": 31.95,
+   "e": 32.062,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "divides",
+   "s": 32.062,
+   "e": 32.45,
+   "beat": "b5",
+   "key": true
+  },
+  {
+   "w": "by",
+   "s": 32.45,
+   "e": 32.662,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "two,",
+   "s": 32.662,
+   "e": 32.95,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "three,",
+   "s": 32.95,
+   "e": 33.237,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "four,",
+   "s": 33.237,
+   "e": 33.525,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "five,",
+   "s": 33.525,
+   "e": 33.9,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "six,",
+   "s": 33.9,
+   "e": 34.225,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "ten,",
+   "s": 34.225,
+   "e": 34.6,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "twelve,",
+   "s": 34.6,
+   "e": 35.0,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "fifteen,",
+   "s": 35.0,
+   "e": 35.5,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "twenty",
+   "s": 35.5,
+   "e": 35.85,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "and",
+   "s": 35.85,
+   "e": 35.988,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "thirty.",
+   "s": 35.988,
+   "e": 36.975,
+   "beat": "b5",
+   "key": false
+  },
+  {
+   "w": "One",
+   "s": 37.585,
+   "e": 37.822,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "theory",
+   "s": 37.822,
+   "e": 38.135,
+   "beat": "b6",
+   "key": true
+  },
+  {
+   "w": "says",
+   "s": 38.135,
+   "e": 38.372,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 38.372,
+   "e": 38.522,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "answer",
+   "s": 38.522,
+   "e": 38.935,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "is",
+   "s": 38.935,
+   "e": 39.085,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "in",
+   "s": 39.085,
+   "e": 39.197,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "your",
+   "s": 39.197,
+   "e": 39.335,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "hands.",
+   "s": 39.335,
+   "e": 40.148,
+   "beat": "b6",
+   "key": true
+  },
+  {
+   "w": "Use",
+   "s": 40.148,
+   "e": 40.348,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "your",
+   "s": 40.348,
+   "e": 40.523,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "thumb",
+   "s": 40.523,
+   "e": 40.76,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "to",
+   "s": 40.76,
+   "e": 40.885,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "count",
+   "s": 40.885,
+   "e": 41.123,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 41.123,
+   "e": 41.21,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "twelve",
+   "s": 41.21,
+   "e": 41.56,
+   "beat": "b6",
+   "key": true
+  },
+  {
+   "w": "finger",
+   "s": 41.56,
+   "e": 41.91,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "segments",
+   "s": 41.91,
+   "e": 42.323,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "on",
+   "s": 42.323,
+   "e": 42.46,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "one",
+   "s": 42.46,
+   "e": 42.685,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "hand.",
+   "s": 42.685,
+   "e": 43.523,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "Do",
+   "s": 43.523,
+   "e": 43.71,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "it",
+   "s": 43.71,
+   "e": 43.873,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "five",
+   "s": 43.873,
+   "e": 44.235,
+   "beat": "b6",
+   "key": true
+  },
+  {
+   "w": "times,",
+   "s": 44.235,
+   "e": 44.685,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "keeping",
+   "s": 44.685,
+   "e": 45.01,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "track",
+   "s": 45.01,
+   "e": 45.297,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "with",
+   "s": 45.297,
+   "e": 45.423,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 45.423,
+   "e": 45.56,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "other",
+   "s": 45.56,
+   "e": 45.81,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "hand.",
+   "s": 45.81,
+   "e": 46.347,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "Twelve",
+   "s": 46.347,
+   "e": 46.685,
+   "beat": "b6",
+   "key": true
+  },
+  {
+   "w": "times",
+   "s": 46.685,
+   "e": 47.072,
+   "beat": "b6",
+   "key": false
+  },
+  {
+   "w": "five.",
+   "s": 47.072,
+   "e": 47.81,
+   "beat": "b6",
+   "key": true
+  },
+  {
+   "w": "Sixty.",
+   "s": 47.81,
+   "e": 48.91,
+   "beat": "b6",
+   "key": true
+  },
+  {
+   "w": "Meanwhile",
+   "s": 49.87,
+   "e": 50.295,
+   "beat": "b7",
+   "key": false
+  },
+  {
+   "w": "in",
+   "s": 50.295,
+   "e": 50.445,
+   "beat": "b7",
+   "key": false
+  },
+  {
+   "w": "Egypt,",
+   "s": 50.445,
+   "e": 50.97,
+   "beat": "b7",
+   "key": true
+  },
+  {
+   "w": "astronomers",
+   "s": 50.97,
+   "e": 51.645,
+   "beat": "b7",
+   "key": false
+  },
+  {
+   "w": "split",
+   "s": 51.645,
+   "e": 51.933,
+   "beat": "b7",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 51.933,
+   "e": 52.02,
+   "beat": "b7",
+   "key": false
+  },
+  {
+   "w": "night",
+   "s": 52.02,
+   "e": 52.258,
+   "beat": "b7",
+   "key": true
+  },
+  {
+   "w": "into",
+   "s": 52.258,
+   "e": 52.47,
+   "beat": "b7",
+   "key": false
+  },
+  {
+   "w": "twelve",
+   "s": 52.47,
+   "e": 52.795,
+   "beat": "b7",
+   "key": true
+  },
+  {
+   "w": "parts,",
+   "s": 52.795,
+   "e": 53.495,
+   "beat": "b7",
+   "key": false
+  },
+  {
+   "w": "each",
+   "s": 53.495,
+   "e": 53.72,
+   "beat": "b7",
+   "key": false
+  },
+  {
+   "w": "marked",
+   "s": 53.72,
+   "e": 54.02,
+   "beat": "b7",
+   "key": false
+  },
+  {
+   "w": "by",
+   "s": 54.02,
+   "e": 54.207,
+   "beat": "b7",
+   "key": false
+  },
+  {
+   "w": "stars",
+   "s": 54.207,
+   "e": 54.645,
+   "beat": "b7",
+   "key": true
+  },
+  {
+   "w": "rising",
+   "s": 54.645,
+   "e": 55.07,
+   "beat": "b7",
+   "key": false
+  },
+  {
+   "w": "one",
+   "s": 55.07,
+   "e": 55.295,
+   "beat": "b7",
+   "key": false
+  },
+  {
+   "w": "after",
+   "s": 55.295,
+   "e": 55.582,
+   "beat": "b7",
+   "key": false
+  },
+  {
+   "w": "another.",
+   "s": 55.582,
+   "e": 56.533,
+   "beat": "b7",
+   "key": false
+  },
+  {
+   "w": "The",
+   "s": 56.533,
+   "e": 56.67,
+   "beat": "b7",
+   "key": false
+  },
+  {
+   "w": "day",
+   "s": 56.67,
+   "e": 56.92,
+   "beat": "b7",
+   "key": false
+  },
+  {
+   "w": "got",
+   "s": 56.92,
+   "e": 57.12,
+   "beat": "b7",
+   "key": false
+  },
+  {
+   "w": "twelve",
+   "s": 57.12,
+   "e": 57.445,
+   "beat": "b7",
+   "key": true
+  },
+  {
+   "w": "parts",
+   "s": 57.445,
+   "e": 57.783,
+   "beat": "b7",
+   "key": false
+  },
+  {
+   "w": "too,",
+   "s": 57.783,
+   "e": 58.12,
+   "beat": "b7",
+   "key": false
+  },
+  {
+   "w": "measured",
+   "s": 58.12,
+   "e": 58.47,
+   "beat": "b7",
+   "key": false
+  },
+  {
+   "w": "by",
+   "s": 58.47,
+   "e": 58.658,
+   "beat": "b7",
+   "key": false
+  },
+  {
+   "w": "shadows.",
+   "s": 58.658,
+   "e": 59.77,
+   "beat": "b7",
+   "key": true
+  },
+  {
+   "w": "Twelve",
+   "s": 60.38,
+   "e": 60.705,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "for",
+   "s": 60.705,
+   "e": 60.83,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 60.83,
+   "e": 60.93,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "day.",
+   "s": 60.93,
+   "e": 61.342,
+   "beat": "b8",
+   "key": true
+  },
+  {
+   "w": "Twelve",
+   "s": 61.342,
+   "e": 61.705,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "for",
+   "s": 61.705,
+   "e": 61.818,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 61.818,
+   "e": 61.905,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "night.",
+   "s": 61.905,
+   "e": 62.617,
+   "beat": "b8",
+   "key": true
+  },
+  {
+   "w": "Many",
+   "s": 62.617,
+   "e": 62.905,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "historians",
+   "s": 62.905,
+   "e": 63.555,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "trace",
+   "s": 63.555,
+   "e": 63.793,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "our",
+   "s": 63.793,
+   "e": 63.93,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "twenty-four",
+   "s": 63.93,
+   "e": 64.48,
+   "beat": "b8",
+   "key": true
+  },
+  {
+   "w": "hours",
+   "s": 64.48,
+   "e": 64.83,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "back",
+   "s": 64.83,
+   "e": 65.105,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "to",
+   "s": 65.105,
+   "e": 65.205,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "that.",
+   "s": 65.205,
+   "e": 65.805,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "But",
+   "s": 65.805,
+   "e": 65.955,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "those",
+   "s": 65.955,
+   "e": 66.242,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "hours",
+   "s": 66.242,
+   "e": 66.655,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "were",
+   "s": 66.655,
+   "e": 66.78,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "not",
+   "s": 66.78,
+   "e": 67.03,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "equal.",
+   "s": 67.03,
+   "e": 67.867,
+   "beat": "b8",
+   "key": true
+  },
+  {
+   "w": "A",
+   "s": 67.867,
+   "e": 68.005,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "summer",
+   "s": 68.005,
+   "e": 68.38,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "daytime",
+   "s": 68.38,
+   "e": 68.892,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "hour",
+   "s": 68.892,
+   "e": 69.255,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "was",
+   "s": 69.255,
+   "e": 69.443,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "longer",
+   "s": 69.443,
+   "e": 69.83,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "than",
+   "s": 69.83,
+   "e": 69.943,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "a",
+   "s": 69.943,
+   "e": 70.03,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "winter",
+   "s": 70.03,
+   "e": 70.355,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "one.",
+   "s": 70.355,
+   "e": 71.18,
+   "beat": "b8",
+   "key": false
+  },
+  {
+   "w": "Then",
+   "s": 71.99,
+   "e": 72.203,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "Greek",
+   "s": 72.203,
+   "e": 72.452,
+   "beat": "b9",
+   "key": true
+  },
+  {
+   "w": "astronomers",
+   "s": 72.452,
+   "e": 73.202,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "borrowed",
+   "s": 73.202,
+   "e": 73.553,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 73.553,
+   "e": 73.64,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "Babylonian",
+   "s": 73.64,
+   "e": 74.327,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "sixties",
+   "s": 74.327,
+   "e": 74.865,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "to",
+   "s": 74.865,
+   "e": 74.99,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "measure",
+   "s": 74.99,
+   "e": 75.327,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "circles.",
+   "s": 75.327,
+   "e": 76.477,
+   "beat": "b9",
+   "key": true
+  },
+  {
+   "w": "In",
+   "s": 76.477,
+   "e": 76.602,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 76.602,
+   "e": 76.702,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "second",
+   "s": 76.702,
+   "e": 77.065,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "century,",
+   "s": 77.065,
+   "e": 77.852,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "Ptolemy",
+   "s": 77.852,
+   "e": 78.29,
+   "beat": "b9",
+   "key": true
+  },
+  {
+   "w": "split",
+   "s": 78.29,
+   "e": 78.615,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "each",
+   "s": 78.615,
+   "e": 78.84,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "degree",
+   "s": 78.84,
+   "e": 79.24,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "into",
+   "s": 79.24,
+   "e": 79.515,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "sixty",
+   "s": 79.515,
+   "e": 79.915,
+   "beat": "b9",
+   "key": true
+  },
+  {
+   "w": "small",
+   "s": 79.915,
+   "e": 80.24,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "parts,",
+   "s": 80.24,
+   "e": 80.915,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "and",
+   "s": 80.915,
+   "e": 81.078,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "each",
+   "s": 81.078,
+   "e": 81.328,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "of",
+   "s": 81.328,
+   "e": 81.415,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "those",
+   "s": 81.415,
+   "e": 81.69,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "into",
+   "s": 81.69,
+   "e": 81.953,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "sixty",
+   "s": 81.953,
+   "e": 82.365,
+   "beat": "b9",
+   "key": true
+  },
+  {
+   "w": "again.",
+   "s": 82.365,
+   "e": 83.29,
+   "beat": "b9",
+   "key": false
+  },
+  {
+   "w": "In",
+   "s": 83.9,
+   "e": 84.025,
+   "beat": "b10",
+   "key": false
+  },
+  {
+   "w": "Latin,",
+   "s": 84.025,
+   "e": 84.45,
+   "beat": "b10",
+   "key": true
+  },
+  {
+   "w": "the",
+   "s": 84.45,
+   "e": 84.588,
+   "beat": "b10",
+   "key": false
+  },
+  {
+   "w": "first",
+   "s": 84.588,
+   "e": 84.875,
+   "beat": "b10",
+   "key": false
+  },
+  {
+   "w": "small",
+   "s": 84.875,
+   "e": 85.225,
+   "beat": "b10",
+   "key": false
+  },
+  {
+   "w": "part",
+   "s": 85.225,
+   "e": 85.5,
+   "beat": "b10",
+   "key": false
+  },
+  {
+   "w": "became",
+   "s": 85.5,
+   "e": 85.862,
+   "beat": "b10",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 85.862,
+   "e": 85.95,
+   "beat": "b10",
+   "key": false
+  },
+  {
+   "w": "minute.",
+   "s": 85.95,
+   "e": 86.75,
+   "beat": "b10",
+   "key": true
+  },
+  {
+   "w": "The",
+   "s": 86.75,
+   "e": 86.888,
+   "beat": "b10",
+   "key": false
+  },
+  {
+   "w": "second",
+   "s": 86.888,
+   "e": 87.25,
+   "beat": "b10",
+   "key": true
+  },
+  {
+   "w": "small",
+   "s": 87.25,
+   "e": 87.6,
+   "beat": "b10",
+   "key": false
+  },
+  {
+   "w": "part",
+   "s": 87.6,
+   "e": 87.875,
+   "beat": "b10",
+   "key": false
+  },
+  {
+   "w": "became",
+   "s": 87.875,
+   "e": 88.237,
+   "beat": "b10",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 88.237,
+   "e": 88.338,
+   "beat": "b10",
+   "key": false
+  },
+  {
+   "w": "second.",
+   "s": 88.338,
+   "e": 89.088,
+   "beat": "b10",
+   "key": true
+  },
+  {
+   "w": "That",
+   "s": 89.088,
+   "e": 89.35,
+   "beat": "b10",
+   "key": false
+  },
+  {
+   "w": "is",
+   "s": 89.35,
+   "e": 89.513,
+   "beat": "b10",
+   "key": false
+  },
+  {
+   "w": "literally",
+   "s": 89.513,
+   "e": 89.95,
+   "beat": "b10",
+   "key": false
+  },
+  {
+   "w": "where",
+   "s": 89.95,
+   "e": 90.088,
+   "beat": "b10",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 90.088,
+   "e": 90.175,
+   "beat": "b10",
+   "key": false
+  },
+  {
+   "w": "words",
+   "s": 90.175,
+   "e": 90.5,
+   "beat": "b10",
+   "key": true
+  },
+  {
+   "w": "come",
+   "s": 90.5,
+   "e": 90.75,
+   "beat": "b10",
+   "key": false
+  },
+  {
+   "w": "from.",
+   "s": 90.75,
+   "e": 91.55,
+   "beat": "b10",
+   "key": false
+  },
+  {
+   "w": "But",
+   "s": 92.16,
+   "e": 92.285,
+   "beat": "b11",
+   "key": false
+  },
+  {
+   "w": "for",
+   "s": 92.285,
+   "e": 92.447,
+   "beat": "b11",
+   "key": false
+  },
+  {
+   "w": "centuries,",
+   "s": 92.447,
+   "e": 93.16,
+   "beat": "b11",
+   "key": true
+  },
+  {
+   "w": "everyday",
+   "s": 93.16,
+   "e": 93.647,
+   "beat": "b11",
+   "key": false
+  },
+  {
+   "w": "clocks",
+   "s": 93.647,
+   "e": 94.06,
+   "beat": "b11",
+   "key": false
+  },
+  {
+   "w": "did",
+   "s": 94.06,
+   "e": 94.198,
+   "beat": "b11",
+   "key": false
+  },
+  {
+   "w": "not",
+   "s": 94.198,
+   "e": 94.348,
+   "beat": "b11",
+   "key": false
+  },
+  {
+   "w": "even",
+   "s": 94.348,
+   "e": 94.585,
+   "beat": "b11",
+   "key": false
+  },
+  {
+   "w": "have",
+   "s": 94.585,
+   "e": 94.772,
+   "beat": "b11",
+   "key": false
+  },
+  {
+   "w": "a",
+   "s": 94.772,
+   "e": 94.835,
+   "beat": "b11",
+   "key": false
+  },
+  {
+   "w": "minute",
+   "s": 94.835,
+   "e": 95.235,
+   "beat": "b11",
+   "key": true
+  },
+  {
+   "w": "hand.",
+   "s": 95.235,
+   "e": 96.06,
+   "beat": "b11",
+   "key": true
+  },
+  {
+   "w": "Nobody",
+   "s": 96.06,
+   "e": 96.485,
+   "beat": "b11",
+   "key": false
+  },
+  {
+   "w": "needed",
+   "s": 96.485,
+   "e": 96.81,
+   "beat": "b11",
+   "key": false
+  },
+  {
+   "w": "one.",
+   "s": 96.81,
+   "e": 97.685,
+   "beat": "b11",
+   "key": false
+  },
+  {
+   "w": "Then",
+   "s": 98.595,
+   "e": 98.795,
+   "beat": "b12",
+   "key": false
+  },
+  {
+   "w": "came",
+   "s": 98.795,
+   "e": 99.045,
+   "beat": "b12",
+   "key": false
+  },
+  {
+   "w": "1793.",
+   "s": 99.045,
+   "e": 100.633,
+   "beat": "b12",
+   "key": true
+  },
+  {
+   "w": "Revolutionary",
+   "s": 100.633,
+   "e": 101.432,
+   "beat": "b12",
+   "key": false
+  },
+  {
+   "w": "France",
+   "s": 101.432,
+   "e": 101.845,
+   "beat": "b12",
+   "key": false
+  },
+  {
+   "w": "wanted",
+   "s": 101.845,
+   "e": 102.17,
+   "beat": "b12",
+   "key": false
+  },
+  {
+   "w": "everything",
+   "s": 102.17,
+   "e": 102.62,
+   "beat": "b12",
+   "key": false
+  },
+  {
+   "w": "in",
+   "s": 102.62,
+   "e": 102.77,
+   "beat": "b12",
+   "key": false
+  },
+  {
+   "w": "tens.",
+   "s": 102.77,
+   "e": 103.633,
+   "beat": "b12",
+   "key": true
+  },
+  {
+   "w": "A",
+   "s": 103.633,
+   "e": 103.745,
+   "beat": "b12",
+   "key": false
+  },
+  {
+   "w": "new",
+   "s": 103.745,
+   "e": 103.932,
+   "beat": "b12",
+   "key": false
+  },
+  {
+   "w": "clock.",
+   "s": 103.932,
+   "e": 104.583,
+   "beat": "b12",
+   "key": false
+  },
+  {
+   "w": "Ten",
+   "s": 104.583,
+   "e": 104.845,
+   "beat": "b12",
+   "key": true
+  },
+  {
+   "w": "hours",
+   "s": 104.845,
+   "e": 105.195,
+   "beat": "b12",
+   "key": false
+  },
+  {
+   "w": "a",
+   "s": 105.195,
+   "e": 105.295,
+   "beat": "b12",
+   "key": false
+  },
+  {
+   "w": "day.",
+   "s": 105.295,
+   "e": 105.758,
+   "beat": "b12",
+   "key": false
+  },
+  {
+   "w": "A",
+   "s": 105.758,
+   "e": 105.845,
+   "beat": "b12",
+   "key": false
+  },
+  {
+   "w": "hundred",
+   "s": 105.845,
+   "e": 106.208,
+   "beat": "b12",
+   "key": true
+  },
+  {
+   "w": "minutes",
+   "s": 106.208,
+   "e": 106.482,
+   "beat": "b12",
+   "key": false
+  },
+  {
+   "w": "an",
+   "s": 106.482,
+   "e": 106.582,
+   "beat": "b12",
+   "key": false
+  },
+  {
+   "w": "hour.",
+   "s": 106.582,
+   "e": 107.082,
+   "beat": "b12",
+   "key": false
+  },
+  {
+   "w": "A",
+   "s": 107.082,
+   "e": 107.17,
+   "beat": "b12",
+   "key": false
+  },
+  {
+   "w": "hundred",
+   "s": 107.17,
+   "e": 107.545,
+   "beat": "b12",
+   "key": true
+  },
+  {
+   "w": "seconds",
+   "s": 107.545,
+   "e": 107.883,
+   "beat": "b12",
+   "key": false
+  },
+  {
+   "w": "a",
+   "s": 107.883,
+   "e": 107.945,
+   "beat": "b12",
+   "key": false
+  },
+  {
+   "w": "minute.",
+   "s": 107.945,
+   "e": 108.87,
+   "beat": "b12",
+   "key": false
+  },
+  {
+   "w": "It",
+   "s": 109.73,
+   "e": 109.88,
+   "beat": "b13",
+   "key": false
+  },
+  {
+   "w": "never",
+   "s": 109.88,
+   "e": 110.18,
+   "beat": "b13",
+   "key": true
+  },
+  {
+   "w": "caught",
+   "s": 110.18,
+   "e": 110.455,
+   "beat": "b13",
+   "key": false
+  },
+  {
+   "w": "on.",
+   "s": 110.455,
+   "e": 111.093,
+   "beat": "b13",
+   "key": false
+  },
+  {
+   "w": "In",
+   "s": 111.093,
+   "e": 111.23,
+   "beat": "b13",
+   "key": false
+  },
+  {
+   "w": "April",
+   "s": 111.23,
+   "e": 111.58,
+   "beat": "b13",
+   "key": false
+  },
+  {
+   "w": "1795,",
+   "s": 111.58,
+   "e": 112.78,
+   "beat": "b13",
+   "key": true
+  },
+  {
+   "w": "after",
+   "s": 112.78,
+   "e": 113.055,
+   "beat": "b13",
+   "key": false
+  },
+  {
+   "w": "less",
+   "s": 113.055,
+   "e": 113.28,
+   "beat": "b13",
+   "key": false
+  },
+  {
+   "w": "than",
+   "s": 113.28,
+   "e": 113.467,
+   "beat": "b13",
+   "key": false
+  },
+  {
+   "w": "two",
+   "s": 113.467,
+   "e": 113.68,
+   "beat": "b13",
+   "key": false
+  },
+  {
+   "w": "years,",
+   "s": 113.68,
+   "e": 114.042,
+   "beat": "b13",
+   "key": false
+  },
+  {
+   "w": "it",
+   "s": 114.042,
+   "e": 114.18,
+   "beat": "b13",
+   "key": false
+  },
+  {
+   "w": "stopped",
+   "s": 114.18,
+   "e": 114.53,
+   "beat": "b13",
+   "key": false
+  },
+  {
+   "w": "being",
+   "s": 114.53,
+   "e": 114.78,
+   "beat": "b13",
+   "key": false
+  },
+  {
+   "w": "required.",
+   "s": 114.78,
+   "e": 115.83,
+   "beat": "b13",
+   "key": false
+  },
+  {
+   "w": "The",
+   "s": 115.83,
+   "e": 115.992,
+   "beat": "b13",
+   "key": false
+  },
+  {
+   "w": "ancient",
+   "s": 115.992,
+   "e": 116.405,
+   "beat": "b13",
+   "key": false
+  },
+  {
+   "w": "sixty",
+   "s": 116.405,
+   "e": 116.755,
+   "beat": "b13",
+   "key": true
+  },
+  {
+   "w": "won.",
+   "s": 116.755,
+   "e": 117.68,
+   "beat": "b13",
+   "key": true
+  },
+  {
+   "w": "So",
+   "s": 118.84,
+   "e": 119.027,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "every",
+   "s": 119.027,
+   "e": 119.34,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "time",
+   "s": 119.34,
+   "e": 119.615,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "you",
+   "s": 119.615,
+   "e": 119.752,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "check",
+   "s": 119.752,
+   "e": 120.015,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 120.015,
+   "e": 120.115,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "time,",
+   "s": 120.115,
+   "e": 120.615,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "you",
+   "s": 120.615,
+   "e": 120.765,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "are",
+   "s": 120.765,
+   "e": 120.915,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "reading",
+   "s": 120.915,
+   "e": 121.215,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "a",
+   "s": 121.215,
+   "e": 121.353,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "four-thousand-year-old",
+   "s": 121.353,
+   "e": 122.59,
+   "beat": "b14",
+   "key": true
+  },
+  {
+   "w": "message,",
+   "s": 122.59,
+   "e": 123.415,
+   "beat": "b14",
+   "key": true
+  },
+  {
+   "w": "from",
+   "s": 123.415,
+   "e": 123.59,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "people",
+   "s": 123.59,
+   "e": 123.903,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "who",
+   "s": 123.903,
+   "e": 124.052,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "counted",
+   "s": 124.052,
+   "e": 124.49,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "under",
+   "s": 124.49,
+   "e": 124.677,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 124.677,
+   "e": 124.778,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "stars",
+   "s": 124.778,
+   "e": 125.203,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "of",
+   "s": 125.203,
+   "e": 125.29,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "Babylon.",
+   "s": 125.29,
+   "e": 126.415,
+   "beat": "b14",
+   "key": true
+  },
+  {
+   "w": "Now",
+   "s": 126.415,
+   "e": 126.665,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "look",
+   "s": 126.665,
+   "e": 126.827,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "at",
+   "s": 126.827,
+   "e": 126.903,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "your",
+   "s": 126.903,
+   "e": 127.015,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "clock",
+   "s": 127.015,
+   "e": 127.315,
+   "beat": "b14",
+   "key": false
+  },
+  {
+   "w": "again.",
+   "s": 127.315,
+   "e": 128.265,
+   "beat": "b14",
+   "key": true
+  }
+ ]
+}
