@@ -3,6 +3,8 @@ import {Composition} from 'remotion';
 import {CharSheet} from './CharSheet';
 import {Episode7Time, Ep7Cover} from './ep07time/Comp';
 import {TOTAL as TOTAL7} from './ep07time/timeline';
+import {Episode8Night, Ep8Cover} from './ep08night/Comp';
+import {TOTAL as TOTAL8} from './ep08night/timeline';
 import {Episode6Journey} from './ep06journey/Comp';
 import {Episode6Wide} from './ep06journey/CompWide';
 import {TOTAL as TOTAL6} from './ep06journey/timeline';
@@ -28,6 +30,8 @@ export const Root: React.FC = () => (
     <Composition id="Episode7Time" component={Episode7Time} durationInFrames={Math.round(TOTAL7 * 30)} fps={30} width={1080} height={1920} />
     <Composition id="Ep7Cover" component={Ep7Cover} durationInFrames={1} fps={30} width={1080} height={1920} />
     <Composition id="Ep7CoverWide" component={Ep7Cover} defaultProps={{wide: true}} durationInFrames={1} fps={30} width={1280} height={720} />
+    <Composition id="Episode8Night" component={Episode8Night} durationInFrames={Math.round(TOTAL8 * 30)} fps={30} width={1920} height={1080} />
+    <Composition id="Ep8Cover" component={Ep8Cover} durationInFrames={1} fps={30} width={1280} height={720} />
     <Composition id="Humanity" component={Humanity} durationInFrames={1800} fps={30} width={1080} height={1920} />
     <Composition id="Episode1HQ" component={Episode1HQ} durationInFrames={1800} fps={30} width={1080} height={1920} />
     <Composition id="Episode2Rome" component={Episode2Rome} durationInFrames={(TL2 as any).frames} fps={30} width={1080} height={1920} />

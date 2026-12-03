@@ -3,3 +3,5 @@ out
 __pycache__/
 public/ep06journey/audio.wav
 public/ep07time/audio.wav
+public/ep08night/audio.wav
+public/ep08night/voice_concat.wav

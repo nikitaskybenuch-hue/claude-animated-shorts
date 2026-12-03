@@ -27,3 +27,4 @@ not a measured fact). It is not changed. If it is ever republished or monetised,
 | 5 | VOYAGER: THE FULL STORY (long cut, 3:26) | Episode5Full, src/ep05full/, tools/ep05full/ | delivered |
 | 6 | ep06-journey | 12 MOMENTS THAT MADE HUMANITY (15 min) | history/science/society | twelve little-known turning points, chapters with cliffhangers | rendered (16:9, 15:01) | 2026-12-02 |
 | 7 | ep07-time | WHY IS A MINUTE 60 SECONDS? (2:12 Short) | history/science | base 60 from Sumer/Babylon to your watch; 1793 decimal time twist | rendered (9:16, 2:12) | 2026-12-03 |
+| 8 | ep08-night | HOW HUMANS CONQUERED THE NIGHT (30 min) | history/science/society | the history of artificial light, fire to LED, and the stars we lost; 3 mysteries tracked in a HUD | rendered (16:9, 29:53) | 2026-12-03 |

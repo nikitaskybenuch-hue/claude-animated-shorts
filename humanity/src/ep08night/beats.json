@@ -1,0 +1,1927 @@
+[
+ {
+  "id": "b001",
+  "ch": 0,
+  "tr": "cut",
+  "sc": {
+   "type": "sky",
+   "glow": 0,
+   "person": true,
+   "label": ""
+  },
+  "vo": "Tonight, when the sun goes down, you will do something no human could do for almost all of history. You will reach for a switch, and the dark will disappear."
+ },
+ {
+  "id": "b002",
+  "ch": 0,
+  "tr": "flash",
+  "sc": {
+   "type": "street",
+   "era": "modern",
+   "light": "led",
+   "event": "switchon",
+   "cue": "disappear"
+  },
+  "vo": "One small click. A whole room fills with light. We do it without thinking."
+ },
+ {
+  "id": "b003",
+  "ch": 0,
+  "tr": "dip",
+  "sc": {
+   "type": "fire",
+   "people": 3,
+   "act": "sit",
+   "dark": 1,
+   "label": "FOR MOST OF HISTORY"
+  },
+  "vo": "But for most of the time humans have existed, night meant one thing. Darkness. Real darkness. The kind where you cannot see your own hand."
+ },
+ {
+  "id": "b004",
+  "ch": 0,
+  "tr": "zoom",
+  "sc": {
+   "type": "cost",
+   "label": "ONE HOUR OF READING LIGHT",
+   "big": "~40 HOURS OF WORK",
+   "sub": "BABYLON, ABOUT 1750 BC (NORDHAUS ESTIMATE)"
+  },
+  "vo": "And light was expensive. The economist William Nordhaus estimated that in ancient Babylon, one hour of light from a sesame oil lamp, bright enough to read by, cost around forty hours of work."
+ },
+ {
+  "id": "b005",
+  "ch": 0,
+  "tr": "whip",
+  "sc": {
+   "type": "stat",
+   "big": "SECONDS",
+   "label": "TODAY",
+   "sub": "THE SAME LIGHT, A TINY FRACTION OF THE WORK"
+  },
+  "vo": "Today, the same light costs you a few seconds of work. Maybe less. How did that happen? That is the story of this film."
+ },
+ {
+  "id": "b006",
+  "ch": 0,
+  "tr": "glitch",
+  "sc": {
+   "type": "question",
+   "n": 1,
+   "text": "WHY DID PEOPLE WAKE UP IN THE MIDDLE OF THE NIGHT?"
+  },
+  "vo": "And along the way, we will solve three mysteries. First. Why did people in old Europe often wake up in the middle of the night, and then go back to sleep, as if it were normal?"
+ },
+ {
+  "id": "b007",
+  "ch": 0,
+  "tr": "glitch",
+  "sc": {
+   "type": "question",
+   "n": 2,
+   "text": "WHY HAS ONE BULB BEEN GLOWING SINCE 1901?"
+  },
+  "vo": "Second. Why has one small light bulb in a California fire station been glowing, almost without a break, since 1901?"
+ },
+ {
+  "id": "b008",
+  "ch": 0,
+  "tr": "glitch",
+  "sc": {
+   "type": "question",
+   "n": 3,
+   "text": "WHAT HAVE WE LOST?"
+  },
+  "vo": "And third. What have we lost, without even noticing? Something your ancestors saw every single night of their lives."
+ },
+ {
+  "id": "b009",
+  "ch": 0,
+  "tr": "iris",
+  "sc": {
+   "type": "title",
+   "label": "HOW HUMANS CONQUERED THE NIGHT"
+  },
+  "vo": "This is the story of how humans conquered the night. And what it cost us. Stay until the end, because the last answer is right above your head."
+ },
+ {
+  "id": "b010",
+  "ch": 1,
+  "tr": "dip",
+  "sc": {
+   "type": "sky",
+   "glow": 0,
+   "savanna": true,
+   "label": "OVER A MILLION YEARS AGO"
+  },
+  "vo": "Our story begins long before cities, long before writing. On the open land of Africa, the night was dangerous. Predators hunted in the dark. Our ancestors could not."
+ },
+ {
+  "id": "b011",
+  "ch": 1,
+  "tr": "cut",
+  "sc": {
+   "type": "sky",
+   "glow": 0,
+   "savanna": true,
+   "eyes": true,
+   "label": "HUMANS ARE DAYTIME ANIMALS"
+  },
+  "vo": "Imagine a night with no fire at all. No moon. Every sound in the grass could be danger. Your eyes adjust, but only a little. Humans are daytime animals. In the dark, we are almost blind."
+ },
+ {
+  "id": "b012",
+  "ch": 1,
+  "tr": "zoom",
+  "sc": {
+   "type": "cave",
+   "mode": "wonderwerk",
+   "label": "WONDERWERK CAVE, SOUTH AFRICA"
+  },
+  "vo": "In a cave in South Africa called Wonderwerk, archaeologists found burned bones and plant ash about one million years old. Many researchers see it as the earliest strong evidence of fire used by our human relatives."
+ },
+ {
+  "id": "b013",
+  "ch": 1,
+  "tr": "cut",
+  "sc": {
+   "type": "stat",
+   "big": "~1,000,000",
+   "label": "YEARS AGO",
+   "sub": "EARLIEST STRONG EVIDENCE OF FIRE (DEBATED)"
+  },
+  "vo": "Not everyone agrees on what it means. Was it controlled? Was it used every day? Scientists still debate it."
+ },
+ {
+  "id": "b014",
+  "ch": 1,
+  "tr": "whip",
+  "sc": {
+   "type": "fire",
+   "people": 5,
+   "act": "arrive",
+   "label": "HABITUAL FIRE: ~400,000 YEARS AGO"
+  },
+  "vo": "But by around four hundred thousand years ago, the evidence is much clearer. At sites like Qesem Cave in Israel, people returned to the same hearths again and again. Fire had become part of daily life."
+ },
+ {
+  "id": "b015",
+  "ch": 1,
+  "tr": "cut",
+  "sc": {
+   "type": "fire",
+   "people": 4,
+   "act": "cook",
+   "label": "FIRE GAVE US"
+  },
+  "vo": "Fire gave us warmth. It cooked food, making it easier to eat. It kept animals away. But it also did something less obvious."
+ },
+ {
+  "id": "b016",
+  "ch": 1,
+  "tr": "zoom",
+  "sc": {
+   "type": "fire",
+   "people": 6,
+   "act": "sit",
+   "clock": true,
+   "label": "THE DAY GOT LONGER"
+  },
+  "vo": "It made the day longer. For the first time, the end of sunlight was not the end of everything. There were a few more hours. Hours of light, in the middle of the dark."
+ },
+ {
+  "id": "b017",
+  "ch": 1,
+  "tr": "cut",
+  "sc": {
+   "type": "fire",
+   "people": 5,
+   "act": "sit",
+   "dark": 0.5,
+   "label": "A CIRCLE OF LIGHT"
+  },
+  "vo": "Picture it. A small circle of orange light. Faces you know, all around it. And beyond the circle, the whole black night. Inside the circle, you are safe. Outside, you are not."
+ },
+ {
+  "id": "b018",
+  "ch": 1,
+  "tr": "flash",
+  "sc": {
+   "type": "fire",
+   "people": 6,
+   "act": "story",
+   "label": "WHAT DID THEY DO WITH THEM?"
+  },
+  "vo": "And what did people do with those hours? We cannot travel back to ask them. But one modern study offers a clue."
+ },
+ {
+  "id": "b019",
+  "ch": 1,
+  "tr": "dip",
+  "sc": {
+   "type": "fire",
+   "people": 7,
+   "act": "story",
+   "label": "THE JU/'HOANSI, KALAHARI"
+  },
+  "vo": "In the 1970s, the anthropologist Polly Wiessner recorded conversations among the [Ju'hoansi](/ʤuːˈhwɑːnsi/) people of the Kalahari, who lived by hunting and gathering. Decades later, she compared how they talked by day, and how they talked by firelight."
+ },
+ {
+  "id": "b020",
+  "ch": 1,
+  "tr": "cut",
+  "sc": {
+   "type": "compare",
+   "label": "WHAT PEOPLE TALKED ABOUT",
+   "bars": [
+    [
+     "DAY",
+     "practical",
+     0.3,
+     "WORK, PLANS, COMPLAINTS"
+    ],
+    [
+     "NIGHT",
+     "stories",
+     0.81,
+     "81% INVOLVED STORIES"
+    ]
+   ]
+  },
+  "vo": "By day, talk was mostly practical. Work, plans, arguments, complaints. But at night, around the fire, eighty one percent of conversations involved stories."
+ },
+ {
+  "id": "b021",
+  "ch": 1,
+  "tr": "zoom",
+  "sc": {
+   "type": "fire",
+   "people": 7,
+   "act": "story",
+   "shadows": true,
+   "label": "STORIES BY FIRELIGHT"
+  },
+  "vo": "Stories about people far away. About ancestors. About spirits. About the world beyond the fire. Wiessner argued that firelight talk helped people understand minds and relationships beyond their own small group."
+ },
+ {
+  "id": "b022",
+  "ch": 1,
+  "tr": "cut",
+  "sc": {
+   "type": "fire",
+   "people": 7,
+   "act": "listen",
+   "label": "ONE STUDY, ONE PEOPLE"
+  },
+  "vo": "It is one study, of one people, in modern times. We should be careful. But it hints at something beautiful. The first artificial light may have given us the first long evenings of storytelling."
+ },
+ {
+  "id": "b023",
+  "ch": 1,
+  "tr": "iris",
+  "sc": {
+   "type": "cave",
+   "mode": "enter",
+   "label": "BUT A FIRE CANNOT MOVE"
+  },
+  "vo": "Still, a campfire has one big problem. It stays where it is. You cannot carry it deep into a cave. Or can you?"
+ },
+ {
+  "id": "b024",
+  "ch": 2,
+  "tr": "dip",
+  "sc": {
+   "type": "cave",
+   "mode": "lascaux",
+   "paint": 0,
+   "label": "LASCAUX, FRANCE"
+  },
+  "vo": "In 1940, four teenagers in southern France found a hole in the ground. It led into a cave covered in paintings. Horses. Bulls. Deer. Hundreds of animals, painted deep underground, where daylight never reaches."
+ },
+ {
+  "id": "b025",
+  "ch": 2,
+  "tr": "zoom",
+  "sc": {
+   "type": "cave",
+   "mode": "lascaux",
+   "paint": 1,
+   "label": "~17,000 YEARS OLD"
+  },
+  "vo": "This is [Lascaux](/læskˈoʊ/). Its paintings are roughly seventeen thousand years old. And here is the question. How did the artists see what they were painting?"
+ },
+ {
+  "id": "b026",
+  "ch": 2,
+  "tr": "cut",
+  "sc": {
+   "type": "exhibit",
+   "obj": "stone",
+   "label": "A STONE LAMP",
+   "sub": "LASCAUX, ABOUT 17,000 YEARS AGO"
+  },
+  "vo": "The answer was found inside the cave. Over a hundred stone lamps. The finest one is carved from red sandstone, with a small bowl and a handle."
+ },
+ {
+  "id": "b027",
+  "ch": 2,
+  "tr": "cut",
+  "sc": {
+   "type": "exhibit",
+   "obj": "stone",
+   "lit": 1,
+   "label": "ANIMAL FAT + A WICK",
+   "sub": "RESIDUE POINTS TO A JUNIPER WICK"
+  },
+  "vo": "Scientists studied the residue inside it. The fuel was animal fat. And the wick was most likely made from juniper. Put fat in the bowl, light the wick, and you have a small, steady flame you can hold in your hand."
+ },
+ {
+  "id": "b028",
+  "ch": 2,
+  "tr": "zoom",
+  "sc": {
+   "type": "cave",
+   "mode": "lascaux",
+   "paint": 1,
+   "lamp": true,
+   "label": "LIGHT YOU COULD CARRY"
+  },
+  "vo": "Imagine standing there. Total darkness, except for one little flame. The animals on the wall seem to move as the flame flickers. For the first time, light could go wherever people went."
+ },
+ {
+  "id": "b029",
+  "ch": 2,
+  "tr": "whip",
+  "sc": {
+   "type": "timeline",
+   "items": [
+    [
+     -15000,
+     "STONE LAMPS"
+    ],
+    [
+     -3000,
+     "CLAY OIL LAMPS"
+    ],
+    [
+     -1750,
+     "BABYLON"
+    ],
+    [
+     100,
+     "ROMAN LAMPS"
+    ]
+   ],
+   "hi": 1,
+   "label": "THE LAMP SPREADS"
+  },
+  "vo": "Thousands of years later, as people built farms and towns, the lamp changed. Stone became clay. Animal fat was joined by plant oils."
+ },
+ {
+  "id": "b030",
+  "ch": 2,
+  "tr": "cut",
+  "sc": {
+   "type": "exhibit",
+   "obj": "clay",
+   "lit": 1,
+   "label": "CLAY OIL LAMP",
+   "sub": "MESOPOTAMIA"
+  },
+  "vo": "In Mesopotamia, people burned sesame oil in small clay lamps. Simple, cheap to make, but the oil itself was precious. It was food. Every evening of light was a little bit of dinner, burned away."
+ },
+ {
+  "id": "b031",
+  "ch": 2,
+  "tr": "zoom",
+  "sc": {
+   "type": "cost",
+   "label": "THE PRICE OF ONE HOUR OF LIGHT",
+   "big": "~40 HOURS",
+   "sub": "BABYLONIAN SESAME OIL LAMP (NORDHAUS)"
+  },
+  "vo": "This is why the number from the beginning matters. Around forty hours of work for one hour of good reading light. A whole week of labor. So most people did not read at night. They went to bed."
+ },
+ {
+  "id": "b032",
+  "ch": 2,
+  "tr": "dip",
+  "sc": {
+   "type": "lighthouse",
+   "label": "ALEXANDRIA, ABOUT 280 BC"
+  },
+  "vo": "Light also began to guide travelers. Around 280 BC, in Egypt, the Greeks of Alexandria built a giant tower on the island of Pharos. It became one of the Seven Wonders of the ancient world."
+ },
+ {
+  "id": "b033",
+  "ch": 2,
+  "tr": "zoom",
+  "sc": {
+   "type": "lighthouse",
+   "fire": true,
+   "label": "A FIRE ON TOP"
+  },
+  "vo": "Later writers, like the Roman Pliny the Elder, describe fires burning at its top at night, warning ships away from dangerous waters. A light, not to read by, but to come home by."
+ },
+ {
+  "id": "b034",
+  "ch": 2,
+  "tr": "cut",
+  "sc": {
+   "type": "street",
+   "era": "roman",
+   "light": "none",
+   "event": "walk",
+   "label": "ROME"
+  },
+  "vo": "Then came Rome. And Rome did what Rome did best. It turned the lamp into a product."
+ },
+ {
+  "id": "b035",
+  "ch": 2,
+  "tr": "cut",
+  "sc": {
+   "type": "exhibit",
+   "obj": "roman",
+   "lit": 1,
+   "label": "FIRMALAMPEN, \"FACTORY LAMPS\"",
+   "sub": "MASS-PRODUCED CLAY LAMPS"
+  },
+  "vo": "Workshops pressed clay lamps from molds, in huge numbers. Historians call them factory lamps. They were among the first mass produced goods in history."
+ },
+ {
+  "id": "b036",
+  "ch": 2,
+  "tr": "zoom",
+  "sc": {
+   "type": "exhibit",
+   "obj": "roman",
+   "lit": 1,
+   "stamp": "FORTIS",
+   "label": "FORTIS",
+   "sub": "A BRAND NAME, COPIED ACROSS THE EMPIRE"
+  },
+  "vo": "One workshop stamped its name on the bottom of every lamp. FORTIS. It became so famous that other workshops copied the stamp, across the empire. A fake brand name, two thousand years ago."
+ },
+ {
+  "id": "b037",
+  "ch": 2,
+  "tr": "cut",
+  "sc": {
+   "type": "street",
+   "era": "roman",
+   "light": "lamps",
+   "event": "walk",
+   "label": "OLIVE OIL"
+  },
+  "vo": "Romans filled their lamps mostly with olive oil, often the cheap, bitter kind that was not good enough to eat. Homes, shops and temples glowed with thousands of tiny flames."
+ },
+ {
+  "id": "b038",
+  "ch": 2,
+  "tr": "dip",
+  "sc": {
+   "type": "street",
+   "era": "roman",
+   "light": "none",
+   "event": "empty",
+   "label": "STILL, THE STREETS WERE DARK"
+  },
+  "vo": "But step outside, and the city was dark. A lamp could light a table. It could not light a street. For that, humanity would wait more than a thousand years."
+ },
+ {
+  "id": "b039",
+  "ch": 2,
+  "tr": "iris",
+  "sc": {
+   "type": "exhibit",
+   "obj": "candle",
+   "lit": 1,
+   "label": "MEANWHILE...",
+   "sub": ""
+  },
+  "vo": "In the meantime, a new kind of light was spreading. One that needed no lamp at all."
+ },
+ {
+  "id": "b040",
+  "ch": 3,
+  "tr": "dip",
+  "sc": {
+   "type": "exhibit",
+   "obj": "candle",
+   "lit": 1,
+   "label": "THE CANDLE"
+  },
+  "vo": "The candle. A wick, surrounded by solid fuel. It does not spill. It is easy to carry. And it was known to the Romans too."
+ },
+ {
+  "id": "b041",
+  "ch": 3,
+  "tr": "cut",
+  "sc": {
+   "type": "compare",
+   "label": "TWO KINDS OF CANDLE",
+   "bars": [
+    [
+     "TALLOW",
+     "animal fat",
+     0.4,
+     "CHEAP, SMOKY, SMELLY"
+    ],
+    [
+     "BEESWAX",
+     "wax",
+     0.9,
+     "CLEAN, BRIGHT, EXPENSIVE"
+    ]
+   ]
+  },
+  "vo": "But there were two very different candles. Tallow candles were made from animal fat. They were cheap, but they smoked, they dripped, and they smelled like burning meat."
+ },
+ {
+  "id": "b042",
+  "ch": 3,
+  "tr": "cut",
+  "sc": {
+   "type": "exhibit",
+   "obj": "beeswax",
+   "lit": 1,
+   "label": "BEESWAX",
+   "sub": "FOR CHURCHES AND THE RICH"
+  },
+  "vo": "Beeswax candles burned clean and bright, with a sweet smell. They were expensive. For centuries, they were used mostly in churches, and in the homes of the rich."
+ },
+ {
+  "id": "b043",
+  "ch": 3,
+  "tr": "zoom",
+  "sc": {
+   "type": "room",
+   "mode": "poor",
+   "label": "A POOR HOME AT NIGHT"
+  },
+  "vo": "For an ordinary family, even a tallow candle was a luxury. Many evenings were lit only by the fire in the hearth. People worked by its glow, spinning, mending, talking, until it was time for bed."
+ },
+ {
+  "id": "b044",
+  "ch": 3,
+  "tr": "cut",
+  "sc": {
+   "type": "exhibit",
+   "obj": "rush",
+   "lit": 1,
+   "label": "THE RUSHLIGHT",
+   "sub": "RUSH PITH DIPPED IN FAT"
+  },
+  "vo": "The poorest families had an even cheaper light. The rushlight. You peeled a rush plant, leaving the soft white pith, and dipped it in kitchen fat. In 1789, the naturalist Gilbert White wrote that a poor family could get about five and a half hours of light for a farthing, one of the smallest coins."
+ },
+ {
+  "id": "b045",
+  "ch": 3,
+  "tr": "cut",
+  "sc": {
+   "type": "room",
+   "mode": "rush",
+   "label": "DIM, SMOKY, BUT CHEAP"
+  },
+  "vo": "The flame was small and smoky, and it burned quickly. But it was light. And for many people, it was the only light they could afford."
+ },
+ {
+  "id": "b046",
+  "ch": 3,
+  "tr": "cut",
+  "sc": {
+   "type": "room",
+   "mode": "chandler",
+   "label": "THE CHANDLER"
+  },
+  "vo": "Candle makers, called chandlers, melted fat in big pots and dipped wicks again and again, layer after layer. The smell was so bad that some towns tried to keep them away from the center."
+ },
+ {
+  "id": "b047",
+  "ch": 3,
+  "tr": "whip",
+  "sc": {
+   "type": "stat",
+   "big": "1709 - 1831",
+   "label": "BRITAIN TAXED CANDLES",
+   "sub": "MAKING CANDLES AT HOME NEEDED A LICENCE"
+  },
+  "vo": "Light was so valuable that governments taxed it. In 1709, Britain put a tax on candles. You were not even allowed to make your own at home without a licence. The tax lasted until 1831."
+ },
+ {
+  "id": "b048",
+  "ch": 3,
+  "tr": "cut",
+  "sc": {
+   "type": "room",
+   "mode": "secret",
+   "label": "SOME MADE THEM IN SECRET"
+  },
+  "vo": "Some families made candles in secret anyway, out of sight of the tax men. Imagine hiding a pot of melted fat, just to see at night."
+ },
+ {
+  "id": "b049",
+  "ch": 3,
+  "tr": "zoom",
+  "sc": {
+   "type": "sea",
+   "label": "THE HUNT FOR BRIGHTER LIGHT"
+  },
+  "vo": "And the search for better light went to strange places. In the 1700s and 1800s, ships sailed across the oceans hunting whales. One of the main reasons was light."
+ },
+ {
+  "id": "b050",
+  "ch": 3,
+  "tr": "cut",
+  "sc": {
+   "type": "exhibit",
+   "obj": "whale",
+   "lit": 1,
+   "label": "WHALE OIL & SPERMACETI",
+   "sub": "BRIGHTER, CLEANER... AND COSTLY"
+  },
+  "vo": "Whale oil burned in lamps across America and Europe. And from the head of the sperm whale came a waxy substance called spermaceti, which made candles that burned brighter and cleaner than tallow."
+ },
+ {
+  "id": "b051",
+  "ch": 3,
+  "tr": "cut",
+  "sc": {
+   "type": "compare",
+   "label": "WHO COULD AFFORD IT?",
+   "bars": [
+    [
+     "RICH",
+     "best oil",
+     0.9,
+     "SPERMACETI CANDLES"
+    ],
+    [
+     "MOST FAMILIES",
+     "cheap oil",
+     0.3,
+     "LOWER GRADES, OR NOTHING"
+    ]
+   ]
+  },
+  "vo": "But again, the best light belonged to the rich. Most households could only afford the cheaper oils, or none at all."
+ },
+ {
+  "id": "b052",
+  "ch": 3,
+  "tr": "iris",
+  "sc": {
+   "type": "street",
+   "era": "medieval",
+   "light": "none",
+   "event": "empty",
+   "label": "AND OUTSIDE?"
+  },
+  "vo": "So inside, the night was a little brighter. But what about outside? What happened in a city after dark, before street lights existed? The answer is a little frightening."
+ },
+ {
+  "id": "b053",
+  "ch": 4,
+  "tr": "dip",
+  "sc": {
+   "type": "street",
+   "era": "medieval",
+   "light": "none",
+   "event": "curfew",
+   "label": "THE CURFEW BELL"
+  },
+  "vo": "In many medieval towns, a bell rang every evening. It was a signal to cover the fires for the night. In old French, that was called covre-feu. Cover the fire. In English, it became a word you still know. Curfew."
+ },
+ {
+  "id": "b054",
+  "ch": 4,
+  "tr": "cut",
+  "sc": {
+   "type": "street",
+   "era": "medieval",
+   "light": "none",
+   "event": "cover",
+   "label": "\"COVER THE FIRE\""
+  },
+  "vo": "The reason was simple. Houses were built of wood and straw. One forgotten flame could burn down a whole street. So at night, fires were covered with ashes, kept smoldering until morning."
+ },
+ {
+  "id": "b055",
+  "ch": 4,
+  "tr": "zoom",
+  "sc": {
+   "type": "street",
+   "era": "medieval",
+   "light": "moon",
+   "event": "watchman",
+   "label": "THE NIGHT WATCH"
+  },
+  "vo": "And then the town went dark. Gates were closed. Watchmen walked the streets with lanterns, calling out the hour. Anyone outside without a good reason could be stopped and questioned."
+ },
+ {
+  "id": "b056",
+  "ch": 4,
+  "tr": "cut",
+  "sc": {
+   "type": "street",
+   "era": "london",
+   "light": "none",
+   "event": "linkboy",
+   "label": "LONDON: THE LINK-BOY"
+  },
+  "vo": "Later, in cities like London, if you had to walk at night, you could hire a link-boy. A boy carrying a burning torch, called a link, who would light your way home for a small coin."
+ },
+ {
+  "id": "b057",
+  "ch": 4,
+  "tr": "zoom",
+  "sc": {
+   "type": "street",
+   "era": "london",
+   "light": "none",
+   "event": "walk",
+   "fog": true,
+   "label": "IMAGINE WALKING HOME"
+  },
+  "vo": "Imagine it. London, a winter evening, three hundred years ago. No street lamps. Mud under your feet. Fog. Somewhere, footsteps behind you. And the only light is a flickering torch, held by a stranger you paid a coin."
+ },
+ {
+  "id": "b058",
+  "ch": 4,
+  "tr": "cut",
+  "sc": {
+   "type": "street",
+   "era": "london",
+   "light": "none",
+   "event": "linkboy2",
+   "label": "FRIEND OR THIEF?"
+  },
+  "vo": "But people did not fully trust them. There were fears that some link-boys worked with thieves, and might lead you into a dark alley, then suddenly put out the torch."
+ },
+ {
+  "id": "b059",
+  "ch": 4,
+  "tr": "zoom",
+  "sc": {
+   "type": "exhibit",
+   "obj": "snuffer",
+   "label": "LINK EXTINGUISHERS",
+   "sub": "STILL ON SOME LONDON DOORWAYS"
+  },
+  "vo": "If you walk past some old houses in London today, you can still see big metal cones beside the doors. They were used to put out the torches. Small reminders of a city that had no lights."
+ },
+ {
+  "id": "b060",
+  "ch": 4,
+  "tr": "dip",
+  "sc": {
+   "type": "bed",
+   "phase": "sleep",
+   "label": "AND AT HOME?"
+  },
+  "vo": "And now, our first mystery. Because the darkness did not only change the streets. It may have changed the way people slept."
+ },
+ {
+  "id": "b061",
+  "ch": 4,
+  "tr": "cut",
+  "sc": {
+   "type": "question",
+   "n": 1,
+   "text": "WHY DID PEOPLE WAKE UP IN THE MIDDLE OF THE NIGHT?",
+   "active": true
+  },
+  "vo": "Why did people in old Europe wake up in the middle of the night?"
+ },
+ {
+  "id": "b062",
+  "ch": 4,
+  "tr": "zoom",
+  "sc": {
+   "type": "bed",
+   "phase": "sleep",
+   "clock": true,
+   "label": "\"FIRST SLEEP\""
+  },
+  "vo": "The historian Roger Ekirch spent years reading old diaries, letters, court records and books. Again and again, he found two strange phrases. First sleep. And second sleep."
+ },
+ {
+  "id": "b063",
+  "ch": 4,
+  "tr": "cut",
+  "sc": {
+   "type": "bed",
+   "phase": "wake",
+   "label": "THE WAKING HOUR"
+  },
+  "vo": "His argument is this. Before artificial light was cheap, many people went to bed soon after dark. They slept for a few hours. Then, sometime after midnight, they woke up. Naturally."
+ },
+ {
+  "id": "b064",
+  "ch": 4,
+  "tr": "cut",
+  "sc": {
+   "type": "bed",
+   "phase": "awake",
+   "label": "AN HOUR AWAKE"
+  },
+  "vo": "And they stayed awake for a while. They prayed. They talked quietly. They thought about their dreams. Some got up to tend the fire, or check on the animals."
+ },
+ {
+  "id": "b065",
+  "ch": 4,
+  "tr": "zoom",
+  "sc": {
+   "type": "bed",
+   "phase": "second",
+   "label": "\"SECOND SLEEP\""
+  },
+  "vo": "Then they lay down again, for their second sleep, until morning. Ekirch says he found thousands of references to this pattern, going back to ancient writing."
+ },
+ {
+  "id": "b066",
+  "ch": 4,
+  "tr": "cut",
+  "sc": {
+   "type": "question",
+   "n": 1,
+   "text": "SEGMENTED SLEEP",
+   "solved": true,
+   "sub": "A THEORY - STILL DEBATED BY HISTORIANS"
+  },
+  "vo": "So that is the first answer. Long nights without cheap light may have split sleep into two parts. Not every historian agrees how common it was. But when light became cheap and evenings became longer, the waking hour slowly disappeared."
+ },
+ {
+  "id": "b067",
+  "ch": 4,
+  "tr": "dip",
+  "sc": {
+   "type": "street",
+   "era": "paris",
+   "light": "none",
+   "event": "walk",
+   "label": "PARIS, 1667"
+  },
+  "vo": "Back to the streets. In 1667, King Louis the Fourteenth made a man named Gabriel Nicolas de La Reynie the first chief of police of Paris. His job was to make the city safer."
+ },
+ {
+  "id": "b068",
+  "ch": 4,
+  "tr": "cut",
+  "sc": {
+   "type": "street",
+   "era": "paris",
+   "light": "lantern",
+   "event": "hang",
+   "cue": "lanterns",
+   "label": "THOUSANDS OF LANTERNS"
+  },
+  "vo": "One of his ideas was light. Lanterns with candles inside were hung across the streets. One count from that time lists more than two thousand seven hundred of them, on over nine hundred streets."
+ },
+ {
+  "id": "b069",
+  "ch": 4,
+  "tr": "zoom",
+  "sc": {
+   "type": "street",
+   "era": "paris",
+   "light": "lantern",
+   "event": "walk",
+   "label": "\"CITY OF LIGHT\"?"
+  },
+  "vo": "They burned only for a few hours, and only part of the year. But for a city of the 1600s, it was remarkable. Some say this is one of the roots of Paris being called the City of Light."
+ },
+ {
+  "id": "b070",
+  "ch": 4,
+  "tr": "iris",
+  "sc": {
+   "type": "street",
+   "era": "london",
+   "light": "lantern",
+   "event": "empty",
+   "label": "STILL DIM. STILL SMOKY."
+  },
+  "vo": "Still, candles in glass boxes are not much light. The night was waiting for something much brighter. And it would come from coal."
+ },
+ {
+  "id": "b071",
+  "ch": 5,
+  "tr": "dip",
+  "sc": {
+   "type": "lab",
+   "dev": "gas",
+   "label": "REDRUTH, CORNWALL, 1792"
+  },
+  "vo": "In 1792, in the town of Redruth, in Cornwall, an engineer named William Murdoch was experimenting with coal. If you heat coal in a closed container, it gives off a gas. And that gas burns."
+ },
+ {
+  "id": "b072",
+  "ch": 5,
+  "tr": "cut",
+  "sc": {
+   "type": "house",
+   "mode": "murdoch",
+   "cue": "lit",
+   "label": "THE FIRST GAS-LIT HOME"
+  },
+  "vo": "Murdoch piped the gas through his house, and lit it. He is generally credited as the first person to light a home with coal gas."
+ },
+ {
+  "id": "b073",
+  "ch": 5,
+  "tr": "whip",
+  "sc": {
+   "type": "street",
+   "era": "london",
+   "light": "gas",
+   "event": "switchon",
+   "cue": "gas,",
+   "label": "PALL MALL, LONDON, 1807"
+  },
+  "vo": "Then, in 1807, a businessman named Frederick Winsor did something even bolder. He lit a London street with gas. Pall Mall. Crowds came to stare at the bright, steady flames."
+ },
+ {
+  "id": "b074",
+  "ch": 5,
+  "tr": "cut",
+  "sc": {
+   "type": "station",
+   "mode": "gasworks",
+   "label": "GAS LIGHT AND COKE COMPANY, 1812"
+  },
+  "vo": "Winsor's big idea was not the flame. It was the network. Make the gas in one central place, and send it through pipes under the city to thousands of lamps. In 1812, his company received its charter."
+ },
+ {
+  "id": "b075",
+  "ch": 5,
+  "tr": "zoom",
+  "sc": {
+   "type": "street",
+   "era": "gas",
+   "light": "gas",
+   "event": "lamplighter",
+   "label": "THE LAMPLIGHTER"
+  },
+  "vo": "And a new job appeared. The lamplighter. Every evening at dusk, he walked his route with a long pole, lighting lamp after lamp. Every morning, he came back to put them out."
+ },
+ {
+  "id": "b076",
+  "ch": 5,
+  "tr": "cut",
+  "sc": {
+   "type": "street",
+   "era": "gas",
+   "light": "gas",
+   "event": "crowd",
+   "label": "THE NIGHT OPENS UP"
+  },
+  "vo": "Gas light spread to city after city. Shops stayed open later. Theaters became brighter. People began to go out after dark. Not just to get home safely, but for fun."
+ },
+ {
+  "id": "b077",
+  "ch": 5,
+  "tr": "cut",
+  "sc": {
+   "type": "factory",
+   "label": "THE LONGER WORKDAY"
+  },
+  "vo": "Gas also lit the new factories of the industrial age. Machines no longer had to stop at sunset. For many workers, that meant longer hours, starting before dawn and ending long after dark. Light was not always a gift."
+ },
+ {
+  "id": "b078",
+  "ch": 5,
+  "tr": "cut",
+  "sc": {
+   "type": "stat",
+   "big": "GAS",
+   "label": "BUT GAS HAD A DARK SIDE",
+   "sub": "SOOT, HEAT, FUMES, AND EXPLOSIONS"
+  },
+  "vo": "But gas had problems. It made rooms hot. It left soot on ceilings. It could leak. And sometimes, it exploded."
+ },
+ {
+  "id": "b079",
+  "ch": 5,
+  "tr": "dip",
+  "sc": {
+   "type": "farm",
+   "mode": "kerosene",
+   "label": "AND THE COUNTRYSIDE?"
+  },
+  "vo": "And gas pipes only reached cities. In villages and farms, people still lived by candle and oil lamp. That was about to change, too."
+ },
+ {
+  "id": "b080",
+  "ch": 5,
+  "tr": "cut",
+  "sc": {
+   "type": "lab",
+   "dev": "kerosene",
+   "label": "LVIV, 1853"
+  },
+  "vo": "In the 1850s, a pharmacist in Lviv, named Ignacy [Lukasiewicz](/wˌukɐʃˈɛvɪʧ/), learned to refine kerosene from crude oil. Together with a tinsmith, he built a new kind of lamp to burn it."
+ },
+ {
+  "id": "b081",
+  "ch": 5,
+  "tr": "zoom",
+  "sc": {
+   "type": "surgery",
+   "label": "A HOSPITAL, AT NIGHT"
+  },
+  "vo": "In the summer of 1853, his lamps were used to light a hospital in Lviv. According to the story told in Poland, they made it possible to perform an operation at night."
+ },
+ {
+  "id": "b082",
+  "ch": 5,
+  "tr": "cut",
+  "sc": {
+   "type": "exhibit",
+   "obj": "kerosene",
+   "lit": 1,
+   "label": "THE KEROSENE LAMP",
+   "sub": "CHEAP LIGHT, ANYWHERE"
+  },
+  "vo": "Kerosene lamps were cheap, bright, and could go anywhere. They spread around the world. In fact, oil wells in the 1800s were drilled mainly for lighting, not for cars."
+ },
+ {
+  "id": "b083",
+  "ch": 5,
+  "tr": "cut",
+  "sc": {
+   "type": "recap",
+   "label": "SO FAR",
+   "items": [
+    "FIRE",
+    "STONE LAMP",
+    "CANDLE",
+    "GAS",
+    "KEROSENE"
+   ]
+  },
+  "vo": "So far, every light in this story has been a flame. Fire, fat, wax, gas and oil. For a million years, light meant burning something. Still ahead: a bulb that has not gone out in over a hundred years, and the thing we lost without noticing."
+ },
+ {
+  "id": "b084",
+  "ch": 5,
+  "tr": "iris",
+  "sc": {
+   "type": "lab",
+   "dev": "arc",
+   "spark": true,
+   "label": "BUT SOMEONE WAS PLAYING WITH LIGHTNING"
+  },
+  "vo": "But while the world was burning oil and gas, a few scientists were working with something far more powerful. Something like captured lightning."
+ },
+ {
+  "id": "b085",
+  "ch": 6,
+  "tr": "dip",
+  "sc": {
+   "type": "lab",
+   "dev": "battery",
+   "label": "LONDON, ROYAL INSTITUTION"
+  },
+  "vo": "In London, at the Royal Institution, the chemist Humphry Davy had access to one of the most powerful batteries in the world. Around 1808, he connected it to two sticks of carbon."
+ },
+ {
+  "id": "b086",
+  "ch": 6,
+  "tr": "flash",
+  "sc": {
+   "type": "lab",
+   "dev": "arc",
+   "spark": true,
+   "label": "THE ARC LAMP"
+  },
+  "vo": "When he pulled the tips slightly apart, electricity jumped across the gap, as a blinding arc of light. Brighter than any flame anyone had ever seen."
+ },
+ {
+  "id": "b087",
+  "ch": 6,
+  "tr": "cut",
+  "sc": {
+   "type": "stat",
+   "big": "TOO BRIGHT",
+   "label": "THE PROBLEM",
+   "sub": "AND IT NEEDED HUGE BATTERIES"
+  },
+  "vo": "There was just one problem. It was far too bright for a room, and it needed enormous batteries. For decades, the arc lamp was a wonder for lectures, not for homes."
+ },
+ {
+  "id": "b088",
+  "ch": 6,
+  "tr": "whip",
+  "sc": {
+   "type": "street",
+   "era": "wabash",
+   "light": "arc",
+   "event": "switchon",
+   "cue": "lamps",
+   "label": "WABASH, INDIANA, 1880"
+  },
+  "vo": "Then generators made electricity cheaper. On March 31, 1880, the small town of Wabash in Indiana switched on four powerful arc lamps on top of its courthouse."
+ },
+ {
+  "id": "b089",
+  "ch": 6,
+  "tr": "zoom",
+  "sc": {
+   "type": "street",
+   "era": "wabash",
+   "light": "arc",
+   "event": "crowd",
+   "label": "\"FIRST ELECTRICALLY LIGHTED CITY\""
+  },
+  "vo": "Thousands came to watch. Wabash still calls itself the first electrically lighted city in the world, although historians note that the lamps really lit the courthouse square, not every street."
+ },
+ {
+  "id": "b090",
+  "ch": 6,
+  "tr": "dip",
+  "sc": {
+   "type": "lab",
+   "dev": "bulb",
+   "label": "THE REAL CHALLENGE"
+  },
+  "vo": "But arc lights were for squares and factories. The real prize was a small, gentle light for every room. A light you could switch on with your hand. And many inventors were racing to make it."
+ },
+ {
+  "id": "b091",
+  "ch": 6,
+  "tr": "cut",
+  "sc": {
+   "type": "lab",
+   "dev": "bulb",
+   "who": "swan",
+   "label": "JOSEPH SWAN, NEWCASTLE"
+  },
+  "vo": "In England, Joseph Swan was working on a lamp with a carbon thread inside a glass bulb. In 1880, he lit a lecture room in Newcastle with his lamps."
+ },
+ {
+  "id": "b092",
+  "ch": 6,
+  "tr": "cut",
+  "sc": {
+   "type": "lab",
+   "dev": "bulb",
+   "who": "edison",
+   "label": "THOMAS EDISON, MENLO PARK"
+  },
+  "vo": "In America, Thomas Edison and his team at Menlo Park tested thousands of materials. Metals. Paper. Plant fibers. The problem was always the same. The glowing thread burned out."
+ },
+ {
+  "id": "b093",
+  "ch": 6,
+  "tr": "cut",
+  "sc": {
+   "type": "lab",
+   "dev": "bulb",
+   "who": "edison",
+   "many": true,
+   "label": "MANY INVENTORS, ONE RACE"
+  },
+  "vo": "Edison was not the first to make a bulb glow. Many inventors before him had done it. But their bulbs were weak, or burned out quickly. The race was not to make light. It was to make light that lasted, and that ordinary people could afford."
+ },
+ {
+  "id": "b094",
+  "ch": 6,
+  "tr": "zoom",
+  "sc": {
+   "type": "lab",
+   "dev": "bulb",
+   "who": "edison",
+   "on": true,
+   "counter": "13.5",
+   "label": "OCTOBER 1879"
+  },
+  "vo": "In October 1879, they tried a thread of carbonized material inside a bulb with almost all the air pumped out. It glowed. And it kept glowing. For about thirteen and a half hours."
+ },
+ {
+  "id": "b095",
+  "ch": 6,
+  "tr": "cut",
+  "sc": {
+   "type": "stat",
+   "big": "1,200 HOURS",
+   "label": "BAMBOO",
+   "sub": "EDISON'S LATER CARBONIZED BAMBOO FILAMENT"
+  },
+  "vo": "Soon after, they found that carbonized bamboo could last more than one thousand two hundred hours. Now, the light bulb was practical."
+ },
+ {
+  "id": "b096",
+  "ch": 6,
+  "tr": "cut",
+  "sc": {
+   "type": "theater",
+   "label": "THE SAVOY THEATRE, LONDON, 1881"
+  },
+  "vo": "In London, in 1881, the new Savoy Theatre opened, lit by about one thousand two hundred of Swan's lamps. It is often called the first public building in the world lit entirely by electricity."
+ },
+ {
+  "id": "b097",
+  "ch": 6,
+  "tr": "zoom",
+  "sc": {
+   "type": "theater",
+   "lit": true,
+   "label": "NO FLAME. NO SMOKE."
+  },
+  "vo": "Imagine the audience. No smoke. No heat from hundreds of gas jets. Just clean, steady light. People had never seen anything like it."
+ },
+ {
+  "id": "b098",
+  "ch": 6,
+  "tr": "iris",
+  "sc": {
+   "type": "station",
+   "mode": "dark",
+   "label": "BUT A BULB NEEDS POWER"
+  },
+  "vo": "But a light bulb on its own is useless. It needs electricity. And in 1880, almost no building in the world had any. Someone had to bring the power. Into every street. Into every home."
+ },
+ {
+  "id": "b099",
+  "ch": 7,
+  "tr": "dip",
+  "sc": {
+   "type": "station",
+   "mode": "pearl",
+   "label": "PEARL STREET, NEW YORK, 1882"
+  },
+  "vo": "On September 4, 1882, Edison's Pearl Street Station in Lower Manhattan started its generators. Copper cables under the streets carried electricity to nearby buildings."
+ },
+ {
+  "id": "b100",
+  "ch": 7,
+  "tr": "cut",
+  "sc": {
+   "type": "station",
+   "mode": "pearl",
+   "wires": true,
+   "cue": "lamps",
+   "label": "~400 LAMPS"
+  },
+  "vo": "On the first day, around four hundred lamps lit up, for several dozen customers. Within two years, the station was serving more than five hundred customers and over ten thousand lamps."
+ },
+ {
+  "id": "b101",
+  "ch": 7,
+  "tr": "whip",
+  "sc": {
+   "type": "vs",
+   "label": "THE WAR OF THE CURRENTS"
+  },
+  "vo": "But Edison's system used direct current, and it could only send power a short distance. Another system, alternating current, could travel much farther. It was backed by George Westinghouse, using ideas from the inventor Nikola Tesla."
+ },
+ {
+  "id": "b102",
+  "ch": 7,
+  "tr": "cut",
+  "sc": {
+   "type": "vs",
+   "fight": true,
+   "label": "DC vs AC"
+  },
+  "vo": "The fight between them became known as the War of the Currents. It was bitter, public, and sometimes ugly. And in the end, alternating current won."
+ },
+ {
+  "id": "b103",
+  "ch": 7,
+  "tr": "cut",
+  "sc": {
+   "type": "niagara",
+   "label": "NIAGARA FALLS, 1896"
+  },
+  "vo": "In November 1896, alternating current from a new power plant at Niagara Falls reached the city of Buffalo, about twenty five miles away. The power of a waterfall, sent down a wire, to light a city."
+ },
+ {
+  "id": "b104",
+  "ch": 7,
+  "tr": "zoom",
+  "sc": {
+   "type": "fair",
+   "label": "CHICAGO, 1893"
+  },
+  "vo": "The turning point was 1893, at the World's Fair in Chicago. Westinghouse won the contract to light it. On opening day, the president pressed a button."
+ },
+ {
+  "id": "b105",
+  "ch": 7,
+  "tr": "flash",
+  "sc": {
+   "type": "fair",
+   "on": true,
+   "label": "~100,000 LAMPS"
+  },
+  "vo": "Around a hundred thousand electric lamps lit up the fair. Its gleaming white palaces were nicknamed the White City, and at night they glowed. For many visitors, it was the first time they saw a whole city shining with electric light."
+ },
+ {
+  "id": "b106",
+  "ch": 7,
+  "tr": "cut",
+  "sc": {
+   "type": "map",
+   "mode": "usa",
+   "label": "THE GRID GROWS"
+  },
+  "vo": "Power stations multiplied. Lines stretched between towns. Cities glowed brighter every year."
+ },
+ {
+  "id": "b107",
+  "ch": 7,
+  "tr": "zoom",
+  "sc": {
+   "type": "farm",
+   "mode": "dark",
+   "label": "BUT NOT EVERYONE"
+  },
+  "vo": "But in 1935 in the United States, only about one farm in ten had electricity. City people had electric light. Many farm families still worked by kerosene lamps, and carried water by hand."
+ },
+ {
+  "id": "b108",
+  "ch": 7,
+  "tr": "cut",
+  "sc": {
+   "type": "farm",
+   "mode": "wire",
+   "cue": "lit",
+   "label": "RURAL ELECTRIFICATION"
+  },
+  "vo": "That year, the government created the Rural Electrification Administration, to bring power lines to the countryside. Farm by farm, the lines arrived. And one evening, a family flipped a switch for the first time, and their house was lit."
+ },
+ {
+  "id": "b109",
+  "ch": 7,
+  "tr": "dip",
+  "sc": {
+   "type": "question",
+   "n": 2,
+   "text": "WHY HAS ONE BULB BEEN GLOWING SINCE 1901?",
+   "active": true
+  },
+  "vo": "Which brings us to our second mystery. The bulb that never goes out."
+ },
+ {
+  "id": "b110",
+  "ch": 7,
+  "tr": "cut",
+  "sc": {
+   "type": "firehouse",
+   "label": "LIVERMORE, CALIFORNIA"
+  },
+  "vo": "In Livermore, California, in a fire station, a small bulb hangs from the ceiling. It is known as the Centennial Light. It has been burning since 1901, with only a few short breaks."
+ },
+ {
+  "id": "b111",
+  "ch": 7,
+  "tr": "zoom",
+  "sc": {
+   "type": "firehouse",
+   "counter": true,
+   "label": "OVER ONE MILLION HOURS"
+  },
+  "vo": "Guinness World Records lists it as the longest burning light bulb. In 2015, it passed one million hours. It has its own webcam, and people around the world watch it glow."
+ },
+ {
+  "id": "b112",
+  "ch": 7,
+  "tr": "cut",
+  "sc": {
+   "type": "exhibit",
+   "obj": "carbonbulb",
+   "lit": 0.5,
+   "label": "A 4-WATT CARBON FILAMENT",
+   "sub": "MADE IN SHELBY, OHIO, LATE 1890s"
+  },
+  "vo": "So why does it last? It is a hand-made bulb with a carbon filament, made in Ohio in the 1890s. And today it glows very dimly, at about four watts, like a night light."
+ },
+ {
+  "id": "b113",
+  "ch": 7,
+  "tr": "cut",
+  "sc": {
+   "type": "question",
+   "n": 2,
+   "text": "GENTLE POWER, RARELY SWITCHED",
+   "solved": true,
+   "sub": "THE USUAL EXPLANATION"
+  },
+  "vo": "The usual explanation is simple. Bulbs often fail when they are switched on and off, heating and cooling again and again. This one is almost never switched off, and it runs at very low power. So the filament is barely stressed. That is the second answer."
+ },
+ {
+  "id": "b114",
+  "ch": 7,
+  "tr": "iris",
+  "sc": {
+   "type": "cost",
+   "label": "MEANWHILE, THE PRICE OF LIGHT...",
+   "big": "?",
+   "sub": ""
+  },
+  "vo": "And while that one bulb kept glowing, something even bigger was happening to light everywhere else. Its price was collapsing."
+ },
+ {
+  "id": "b115",
+  "ch": 8,
+  "tr": "dip",
+  "sc": {
+   "type": "compare",
+   "label": "BRITAIN: PRICE OF LIGHT",
+   "log": true,
+   "bars": [
+    [
+     "1800",
+     "candle",
+     1.0,
+     "100%"
+    ],
+    [
+     "2000",
+     "electric",
+     0.03,
+     "LESS THAN 1/3000"
+    ]
+   ]
+  },
+  "vo": "Economists Roger Fouquet and Peter Pearson studied the price of light in Britain over centuries. Between 1800 and 2000, the real price of light fell around three thousand times."
+ },
+ {
+  "id": "b116",
+  "ch": 8,
+  "tr": "cut",
+  "sc": {
+   "type": "stat",
+   "big": "6,500 ×",
+   "label": "LIGHT USED PER PERSON",
+   "sub": "BRITAIN, 2000 vs 1800 (FOUQUET & PEARSON)"
+  },
+  "vo": "And as light got cheaper, people used more of it. Much more. By the year 2000, a person in Britain used about six thousand five hundred times as much light as in 1800."
+ },
+ {
+  "id": "b117",
+  "ch": 8,
+  "tr": "zoom",
+  "sc": {
+   "type": "room",
+   "mode": "compare",
+   "label": "1800 vs 2000"
+  },
+  "vo": "Think about that. One person in 1800 might have a candle or two in the evening. Today, a single room can have more light than a whole village had then."
+ },
+ {
+  "id": "b118",
+  "ch": 8,
+  "tr": "cut",
+  "sc": {
+   "type": "street",
+   "era": "neon",
+   "light": "neon",
+   "event": "switchon",
+   "cue": "neon",
+   "label": "PARIS, 1910: NEON"
+  },
+  "vo": "And light became colorful. In 1910, at the Paris Motor Show, a French engineer named Georges Claude showed long glass tubes glowing bright red. Neon. Soon, neon signs were shining over shops in Paris, and then across the world."
+ },
+ {
+  "id": "b119",
+  "ch": 8,
+  "tr": "cut",
+  "sc": {
+   "type": "exhibit",
+   "obj": "fluor",
+   "lit": 1,
+   "label": "FLUORESCENT LIGHT",
+   "sub": "OFFICES, FACTORIES, SCHOOLS"
+  },
+  "vo": "Then fluorescent tubes filled offices, factories and schools with a cool, even light. Night shifts became normal. Some cities started to never really sleep."
+ },
+ {
+  "id": "b120",
+  "ch": 8,
+  "tr": "cut",
+  "sc": {
+   "type": "bed",
+   "phase": "screen",
+   "label": "LIGHT AND THE BODY"
+  },
+  "vo": "But our bodies evolved with dark nights. Light at night can suppress melatonin, a hormone that helps us sleep. And blue rich light, like many screens and white LEDs give off, has an especially strong effect. That is why doctors suggest dimming the lights before bed."
+ },
+ {
+  "id": "b121",
+  "ch": 8,
+  "tr": "dip",
+  "sc": {
+   "type": "lab",
+   "dev": "led",
+   "label": "THE MISSING COLOR"
+  },
+  "vo": "But the biggest change was still to come. Red and green light emitting diodes, LEDs, already existed. But to make white light, you also need blue. And blue was extremely hard."
+ },
+ {
+  "id": "b122",
+  "ch": 8,
+  "tr": "cut",
+  "sc": {
+   "type": "lab",
+   "dev": "led",
+   "blue": true,
+   "label": "NAGOYA & TOKUSHIMA, EARLY 1990s"
+  },
+  "vo": "For about thirty years, researchers struggled. Then, in the early 1990s, in Japan, Isamu Akasaki and Hiroshi Amano, and separately Shuji Nakamura, finally made bright, efficient blue LEDs."
+ },
+ {
+  "id": "b123",
+  "ch": 8,
+  "tr": "flash",
+  "sc": {
+   "type": "stat",
+   "big": "NOBEL PRIZE 2014",
+   "label": "AKASAKI · AMANO · NAKAMURA",
+   "sub": "FOR EFFICIENT BLUE LEDs"
+  },
+  "vo": "In 2014, they shared the Nobel Prize in Physics. The prize committee said their invention made bright, energy saving white light possible."
+ },
+ {
+  "id": "b124",
+  "ch": 8,
+  "tr": "cut",
+  "sc": {
+   "type": "compare",
+   "label": "ENERGY FOR THE SAME LIGHT",
+   "bars": [
+    [
+     "INCANDESCENT",
+     "old",
+     1.0,
+     "100%"
+    ],
+    [
+     "LED",
+     "new",
+     0.25,
+     "AT LEAST 75% LESS"
+    ]
+   ]
+  },
+  "vo": "And it matters. According to the US Department of Energy, home LED bulbs use at least seventy five percent less energy than old incandescent bulbs, and can last up to twenty five times longer."
+ },
+ {
+  "id": "b125",
+  "ch": 8,
+  "tr": "zoom",
+  "sc": {
+   "type": "stat",
+   "big": "~1/4",
+   "label": "OF THE WORLD'S ELECTRICITY",
+   "sub": "WAS USED FOR LIGHTING (NOBEL COMMITTEE, 2014)"
+  },
+  "vo": "When the Nobel Prize was given, the committee noted that about one fourth of the world's electricity was used for lighting. Cheaper light was also saving power."
+ },
+ {
+  "id": "b126",
+  "ch": 8,
+  "tr": "cut",
+  "sc": {
+   "type": "cost",
+   "label": "ONE HOUR OF READING LIGHT",
+   "big": "SECONDS",
+   "sub": "TODAY"
+  },
+  "vo": "So here we are. In Babylon, an hour of reading light cost about a week of work. Today, it costs seconds. It may be one of the greatest price drops in human history."
+ },
+ {
+  "id": "b127",
+  "ch": 8,
+  "tr": "iris",
+  "sc": {
+   "type": "earth",
+   "mode": "rise",
+   "label": "AND THEN WE LOOKED BACK"
+  },
+  "vo": "And then, from space, we looked back at our own planet at night. And we saw what we had done."
+ },
+ {
+  "id": "b128",
+  "ch": 9,
+  "tr": "dip",
+  "sc": {
+   "type": "earth",
+   "mode": "night",
+   "label": "EARTH AT NIGHT"
+  },
+  "vo": "From orbit, the night side of Earth is no longer dark. Satellites see coastlines traced in gold. Rivers of light along highways. Cities shining like spilled embers."
+ },
+ {
+  "id": "b129",
+  "ch": 9,
+  "tr": "zoom",
+  "sc": {
+   "type": "map",
+   "mode": "lights",
+   "label": "YOU CAN SEE HUMANITY"
+  },
+  "vo": "You can see where people live just by looking at the lights. You can see wealth and poverty. You can even see borders, where one country is bright and its neighbor is almost dark."
+ },
+ {
+  "id": "b130",
+  "ch": 9,
+  "tr": "cut",
+  "sc": {
+   "type": "turtles",
+   "label": "TURTLES LOST ON THE BEACH"
+  },
+  "vo": "And it is not only us. Baby sea turtles hatch at night, and crawl toward the brightest horizon, which used to be the moonlit sea. Now, beach lights can pull them the wrong way, inland. In Florida, wildlife officials say this kills thousands of hatchlings every year."
+ },
+ {
+  "id": "b131",
+  "ch": 9,
+  "tr": "cut",
+  "sc": {
+   "type": "birds",
+   "label": "LIGHTS AND MIGRATING BIRDS"
+  },
+  "vo": "Many migrating birds travel at night, too. Bright city lights can draw them off course, toward buildings and windows. That is why some cities now ask skyscrapers to switch off their lights during migration season."
+ },
+ {
+  "id": "b132",
+  "ch": 9,
+  "tr": "cut",
+  "sc": {
+   "type": "stat",
+   "big": "+2.2% / YEAR",
+   "label": "ARTIFICIALLY LIT AREA",
+   "sub": "SATELLITE DATA, 2012-2016 (KYBA ET AL., 2017)"
+  },
+  "vo": "And it keeps growing. A study using satellite data found that between 2012 and 2016, the lit area of Earth at night grew by about two percent every year."
+ },
+ {
+  "id": "b133",
+  "ch": 9,
+  "tr": "cut",
+  "sc": {
+   "type": "stat",
+   "big": "+9.6% / YEAR",
+   "label": "SKY BRIGHTNESS",
+   "sub": "51,351 CITIZEN OBSERVATIONS, 2011-2022 (KYBA ET AL., 2023)"
+  },
+  "vo": "Another study used something simpler. Ordinary people around the world, going outside and counting stars. More than fifty thousand observations. It found that the night sky was getting brighter by almost ten percent per year."
+ },
+ {
+  "id": "b134",
+  "ch": 9,
+  "tr": "zoom",
+  "sc": {
+   "type": "sky",
+   "glow": 0.2,
+   "to": 0.8,
+   "count": true,
+   "label": "250 STARS → 100 STARS"
+  },
+  "vo": "The researchers gave an example. A child born in a place where two hundred and fifty stars are visible might be able to see only about one hundred by the time they turn eighteen."
+ },
+ {
+  "id": "b135",
+  "ch": 9,
+  "tr": "dip",
+  "sc": {
+   "type": "blackout",
+   "dir": "off",
+   "label": "AUGUST 14, 2003"
+  },
+  "vo": "But sometimes, the lights go out. On August 14, 2003, a chain of failures in the power grid caused a massive blackout in the northeastern United States and Canada."
+ },
+ {
+  "id": "b136",
+  "ch": 9,
+  "tr": "cut",
+  "sc": {
+   "type": "blackout",
+   "dir": "dark",
+   "label": "~50-55 MILLION PEOPLE"
+  },
+  "vo": "Around fifty million people lost power. Subways stopped. Traffic lights went dark. People walked home across bridges, by the thousands."
+ },
+ {
+  "id": "b137",
+  "ch": 9,
+  "tr": "zoom",
+  "sc": {
+   "type": "sky",
+   "glow": 0.05,
+   "city": true,
+   "person": true,
+   "label": "A SKY THEY HAD NEVER SEEN"
+  },
+  "vo": "And that night, in the darkened cities, many people looked up. Some said they saw a sky they had never seen before. Full of stars."
+ },
+ {
+  "id": "b138",
+  "ch": 9,
+  "tr": "iris",
+  "sc": {
+   "type": "question",
+   "n": 3,
+   "text": "WHAT HAVE WE LOST?",
+   "active": true
+  },
+  "vo": "Which brings us to our final mystery. What have we lost, without noticing?"
+ },
+ {
+  "id": "b139",
+  "ch": 10,
+  "tr": "dip",
+  "sc": {
+   "type": "sky",
+   "glow": 0,
+   "milky": true,
+   "label": "THE MILKY WAY"
+  },
+  "vo": "Look at this. A soft, glowing river across the whole sky. This is our own galaxy, the Milky Way. Hundreds of billions of stars, seen from the inside."
+ },
+ {
+  "id": "b140",
+  "ch": 10,
+  "tr": "cut",
+  "sc": {
+   "type": "sky",
+   "glow": 0,
+   "milky": true,
+   "person": true,
+   "fire": true,
+   "label": "EVERY NIGHT, FOR ALL OF HISTORY"
+  },
+  "vo": "For almost all of human history, every person on Earth could see it on a clear, moonless night. The hunters by the fire saw it. The farmers saw it. The Babylonian astronomers saw it."
+ },
+ {
+  "id": "b141",
+  "ch": 10,
+  "tr": "cut",
+  "sc": {
+   "type": "constellations",
+   "label": "MAPS, MYTHS, CALENDARS"
+  },
+  "vo": "People used the stars to tell stories, to make calendars, to know when to plant, and to find their way across deserts and oceans."
+ },
+ {
+  "id": "b142",
+  "ch": 10,
+  "tr": "dip",
+  "sc": {
+   "type": "sky",
+   "glow": 0.1,
+   "to": 0.9,
+   "milky": true,
+   "fade": true,
+   "label": "AND THEN..."
+  },
+  "vo": "And now? In 2016, scientists published a world atlas of artificial night sky brightness. Its findings were striking."
+ },
+ {
+  "id": "b143",
+  "ch": 10,
+  "tr": "zoom",
+  "sc": {
+   "type": "stat",
+   "big": "1 IN 3",
+   "label": "PEOPLE CANNOT SEE THE MILKY WAY",
+   "sub": "FALCHI ET AL., WORLD ATLAS, 2016"
+  },
+  "vo": "The Milky Way is now hidden from more than one third of humanity. In Europe, about sixty percent of people cannot see it from where they live. In North America, almost eighty percent."
+ },
+ {
+  "id": "b144",
+  "ch": 10,
+  "tr": "cut",
+  "sc": {
+   "type": "question",
+   "n": 3,
+   "text": "THE NIGHT SKY ITSELF",
+   "solved": true,
+   "sub": "HIDDEN FROM 1 IN 3 PEOPLE"
+  },
+  "vo": "That is the third answer. What we lost, without noticing, is the night sky itself. The view that every one of our ancestors shared. Many children today have never seen it. Not once."
+ },
+ {
+  "id": "b145",
+  "ch": 10,
+  "tr": "cut",
+  "sc": {
+   "type": "stat",
+   "big": "99%",
+   "label": "OF PEOPLE IN THE US AND EUROPE",
+   "sub": "LIVE UNDER LIGHT-POLLUTED SKIES (FALCHI ET AL.)"
+  },
+  "vo": "The same atlas found that more than ninety nine percent of people in the United States and Europe live under light polluted skies."
+ },
+ {
+  "id": "b146",
+  "ch": 10,
+  "tr": "zoom",
+  "sc": {
+   "type": "park",
+   "label": "NATURAL BRIDGES, UTAH, 2007"
+  },
+  "vo": "But this story has a hopeful turn. In 2007, Natural Bridges National Monument in Utah became the world's first International Dark Sky Park. A place protected not for its mountains or forests, but for its darkness."
+ },
+ {
+  "id": "b147",
+  "ch": 10,
+  "tr": "cut",
+  "sc": {
+   "type": "street",
+   "era": "modern",
+   "light": "shielded",
+   "event": "walk",
+   "label": "LIGHT, POINTED DOWN"
+  },
+  "vo": "Many towns now use shielded lights that point down, instead of up into the sky. Warmer colors. Lights that turn off when nobody needs them. The night can come back. Faster than we think."
+ },
+ {
+  "id": "b148",
+  "ch": 10,
+  "tr": "dip",
+  "sc": {
+   "type": "timeline",
+   "items": [
+    [
+     -1000000,
+     "FIRE"
+    ],
+    [
+     -17000,
+     "STONE LAMP"
+    ],
+    [
+     1807,
+     "GAS"
+    ],
+    [
+     1879,
+     "BULB"
+    ],
+    [
+     1994,
+     "BLUE LED"
+    ]
+   ],
+   "hi": 4,
+   "label": "FROM ONE FLAME..."
+  },
+  "vo": "So think about the journey. A fire in a cave. A lamp of fat and juniper. A candle that was taxed. Gas under the streets. A thread of carbon in a glass bulb. A blue LED."
+ },
+ {
+  "id": "b149",
+  "ch": 10,
+  "tr": "zoom",
+  "sc": {
+   "type": "earth",
+   "mode": "night",
+   "label": "...TO A PLANET THAT GLOWS"
+  },
+  "vo": "In about a million years, we went from fearing the dark to lighting up a whole planet. We won the war against the night."
+ },
+ {
+  "id": "b150",
+  "ch": 11,
+  "tr": "cut",
+  "sc": {
+   "type": "fire",
+   "people": 6,
+   "act": "story",
+   "label": "THE FIRST GIFT OF LIGHT"
+  },
+  "vo": "And remember what the first fire gave us. Not just warmth. Not just safety. It gave us evenings. Time to sit together. To tell stories. To look up."
+ },
+ {
+  "id": "b151",
+  "ch": 11,
+  "tr": "zoom",
+  "sc": {
+   "type": "sky",
+   "glow": 0,
+   "milky": true,
+   "person": true,
+   "fire": true,
+   "label": "TONIGHT..."
+  },
+  "vo": "So tonight, if you can, find a dark place. Switch off the light. Give your eyes time to adjust, at least twenty minutes if you can. Put your phone away. And look up."
+ },
+ {
+  "id": "b152",
+  "ch": 11,
+  "tr": "flash",
+  "sc": {
+   "type": "sky",
+   "glow": 0,
+   "milky": true,
+   "person": true,
+   "final": true,
+   "label": "LOOK UP"
+  },
+  "vo": "Those are the same stars your ancestors saw around the very first fire, a million years ago. They are still there. They always were. We just have to turn off the lights to see them."
+ }
+]
